@@ -5,13 +5,13 @@ The [Yajurveda API](https://vedicscriptures.github.io/yajurveda/) opens with the
 | GET endpoint | Contents |
 | --- | --- |
 | [/yajurveda/](https://vedicscriptures.github.io/yajurveda/) | Available editions |
-| [/yajurveda/madhyandina/](https://vedicscriptures.github.io/yajurveda/madhyandina/) | Edition, chapter counts and source revisions |
+| [/yajurveda/madhyandina/](https://vedicscriptures.github.io/yajurveda/madhyandina/) | Edition and chapter counts |
 | [/yajurveda/madhyandina/1/](https://vedicscriptures.github.io/yajurveda/madhyandina/1/) | The first adhyaya with all 31 mantras |
-| [/yajurveda/madhyandina/1/1/](https://vedicscriptures.github.io/yajurveda/madhyandina/1/1/) | One mantra with its source and license |
+| [/yajurveda/madhyandina/1/1/](https://vedicscriptures.github.io/yajurveda/madhyandina/1/1/) | One Sanskrit mantra |
 
 ## Source and license
 
-The Devanagari transcription is by the [Sanskrit Wikisource contributors](https://sa.wikisource.org/wiki/शुक्लयजुर्वेदः) and is redistributed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Each chapter names its contributors, gives a permanent revision link and describes the changes. The API includes this attribution with each mantra.
+The Devanagari transcription is by the [Sanskrit Wikisource contributors](https://sa.wikisource.org/wiki/शुक्लयजुर्वेदः) and is redistributed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Each chapter file in this repository names its contributors, links to its source revision and describes the changes.
 
 The import selects the Saṃhitā passages from the edition presented with Uvaṭa’s and Mahīdhara’s commentaries. It retains the wording, Vedic accent marks where present, and printed verse endings. It removes commentary, editorial footnotes and margin whitespace. The [source manifest](scripts/madhyandina_sources.json) gives the page, revision ID and one-based inclusive line range of every mantra in reading order.
 
