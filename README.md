@@ -1,6 +1,16 @@
-# Yajurveda
+<a href="https://vedicscriptures.github.io/docs/yajurveda/"><img align="right" width="250" src="https://vedicscriptures.github.io/assets/images/covers/yajurveda.webp" alt="Offering ladles beside a brick altar"></a>
+
+# Yajurveda API
 
 The [Yajurveda API](https://vedicscriptures.github.io/yajurveda/) opens with the **Madhyandina recension of the Vajasaneyi Samhita**, part of the Shukla (White) Yajurveda. The dataset contains the Sanskrit text of all 40 adhyayas and 1,975 mantras. Addresses include the recension so other Yajurveda traditions can retain their own structure.
+
+[Reader & API reference](https://vedicscriptures.github.io/docs/yajurveda/) · [JSON index](https://vedicscriptures.github.io/yajurveda/) · [Playground](https://vedicscriptures.github.io/?resource=yajurveda/madhyandina/1/1#playground) · [Kaggle download](https://www.kaggle.com/datasets/ptprashanttripathi/yajurveda-api-database)
+
+**Read the first Madhyandina mantra**
+
+```sh
+curl -fsSL https://vedicscriptures.github.io/yajurveda/madhyandina/1/1/
+```
 
 | GET endpoint | Contents |
 | --- | --- |
