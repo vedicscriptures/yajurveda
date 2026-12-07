@@ -29,7 +29,7 @@ Some readings are unusual in the transcription. The source uses the Latin charac
 
 ## Reproduce the data
 
-Run `python3 scripts/import_yajurveda.py` with Python 3.9 or later and an internet connection. Optionally pass `--cache /path/to/cache` to reuse the pinned revisions on subsequent imports. The chapter JSON in [editions/madhyandina/chapters](editions/madhyandina/chapters) is what the website reads at build time.
+Maintainers can refresh this dataset using a sibling checkout of the private `scaraper` repository. From this dataset checkout, run `python3 ../scaraper/scripts/import_yajurveda.py`. Optionally pass `--cache /path/to/cache` to reuse the pinned revisions on subsequent imports. The chapter JSON in [editions/madhyandina/chapters](editions/madhyandina/chapters) is what the website reads at build time.
 
 ## Regenerating IAST
 
