@@ -21,7 +21,7 @@ curl -fsSL https://vedicscriptures.github.io/yajurveda/madhyandina/1/1/
 
 ## Source and license
 
-The Devanagari transcription is by the [Sanskrit Wikisource contributors](https://sa.wikisource.org/wiki/शुक्लयजुर्वेदः) and is redistributed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Each chapter file in this repository names its contributors, links to its source revision and describes the changes.
+*Vājasaneyi Saṃhitā*, Mādhyaṃdina recension. [Dataset license](LICENSE)
 
 The import selects the Saṃhitā passages from the edition presented with Uvaṭa’s and Mahīdhara’s commentaries. It retains the wording, Vedic accent marks where present, and printed verse endings. It removes commentary, editorial footnotes and margin whitespace. The [source manifest](scripts/madhyandina_sources.json) gives the page, revision ID and one-based inclusive line range of every mantra in reading order.
 
