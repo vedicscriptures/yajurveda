@@ -20,3 +20,7 @@ Some readings are unusual in the transcription. The source uses the Latin charac
 ## Reproduce the data
 
 Run `python3 scripts/import_yajurveda.py` with Python 3.9 or later and an internet connection. Optionally pass `--cache /path/to/cache` to reuse the pinned revisions on subsequent imports. The chapter JSON in [editions/madhyandina/chapters](editions/madhyandina/chapters) is what the website reads at build time.
+
+## Regenerating IAST
+
+The `iast` field gives the Roman reading of each numbered Sanskrit passage. After importing Sanskrit, run `python scripts/update_iast.py ../yajurveda` from a sibling website checkout with `indic-transliteration==2.3.110` installed. Add `--check` to verify every field against its source. [Generator and conventions](https://github.com/vedicscriptures/vedicscriptures.github.io#languages-and-translation-editions)
