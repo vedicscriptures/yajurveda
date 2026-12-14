@@ -12,16 +12,20 @@ The [Yajurveda API](https://vedicscriptures.github.io/yajurveda/) opens with the
 curl -fsSL https://vedicscriptures.github.io/yajurveda/madhyandina/1/1/
 ```
 
-| GET endpoint | Contents |
-| --- | --- |
-| [/yajurveda/](https://vedicscriptures.github.io/yajurveda/) | Available editions |
-| [/yajurveda/madhyandina/](https://vedicscriptures.github.io/yajurveda/madhyandina/) | Edition and chapter counts |
-| [/yajurveda/madhyandina/1/](https://vedicscriptures.github.io/yajurveda/madhyandina/1/) | The first adhyaya with all 31 mantras |
-| [/yajurveda/madhyandina/1/1/](https://vedicscriptures.github.io/yajurveda/madhyandina/1/1/) | One Sanskrit mantra |
+| GET endpoint                                                                                | Contents                              |
+| ------------------------------------------------------------------------------------------- | ------------------------------------- |
+| [/yajurveda/](https://vedicscriptures.github.io/yajurveda/)                                 | Available editions                    |
+| [/yajurveda/madhyandina/](https://vedicscriptures.github.io/yajurveda/madhyandina/)         | Edition and chapter counts            |
+| [/yajurveda/madhyandina/1/](https://vedicscriptures.github.io/yajurveda/madhyandina/1/)     | The first adhyaya with all 31 mantras |
+| [/yajurveda/madhyandina/1/1/](https://vedicscriptures.github.io/yajurveda/madhyandina/1/1/) | One Sanskrit mantra                   |
+
+## Dataset layout
+
+`data/madhyandina/<adhyaya>/index.json` contains one adhyaya’s metadata. Each mantra is stored in its own `<mantra>/index.json` under that adhyaya.
 
 ## Source and license
 
-*Vājasaneyi Saṃhitā*, Mādhyaṃdina recension. [Dataset license](LICENSE)
+_Vājasaneyi Saṃhitā_, Mādhyaṃdina recension. [Dataset license](LICENSE)
 
 The import selects the Saṃhitā passages from the edition presented with Uvaṭa’s and Mahīdhara’s commentaries. It retains the wording, Vedic accent marks where present, and printed verse endings. It removes commentary, editorial footnotes and margin whitespace. The [source manifest](scripts/madhyandina_sources.json) gives the page title and one-based inclusive line range of every mantra in reading order.
 
