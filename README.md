@@ -25,9 +25,9 @@ curl -fsSL https://vedicscriptures.github.io/yajurveda/madhyandina/1/1/
 
 ## Source and license
 
-_Vājasaneyi Saṃhitā_, Mādhyaṃdina recension. [Dataset license](LICENSE)
+_Vājasaneyi Saṃhitā_, Mādhyaṃdina recension. [Dataset license](LICENSE) · [Transcription notice](NOTICE.md)
 
-The import selects the Saṃhitā passages from the edition presented with Uvaṭa’s and Mahīdhara’s commentaries. It retains the wording, Vedic accent marks where present, and printed verse endings. It removes commentary, editorial footnotes and margin whitespace. The [source manifest](scripts/madhyandina_sources.json) gives the page title and one-based inclusive line range of every mantra in reading order.
+The import selects the Saṃhitā passages from the edition presented with Uvaṭa’s and Mahīdhara’s commentaries. It retains the wording, Vedic accent marks where present, and printed verse endings. It removes commentary, editorial footnotes and margin whitespace.
 
 Some readings are unusual in the transcription. The source uses the Latin character `j` in 4.6 and 4.13, gives a second reading of 16.37, prints 20.15 without accents and identifies 24.25 by its heading. The JSON explains each case in a `source_note`. The first accented reading is used for 16.37. Chapter 40 follows this edition’s 17-mantra numbering.
 
