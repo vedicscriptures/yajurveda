@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 34
+    },
     "number": 34,
     "text": "वाज॑: पु॒रस्ता॑दु॒त म॑ध्य॒तो नो॒ वाजो॑ दे॒वान् ह॒विषा॑ वर्धयाति ।\nवाजो॒ हि मा॒ सर्व॑वीरं च॒कार॒ सर्वा॒ आशा॒ वाज॑पतिर्भवेयम् ।। ३४ ।।",
     "iast": "vāja̭: pu̱rastā̭du̱ta ma̭dhya̱to no̱ vājo̭ de̱vān ha̱viṣā̭ vardhayāti |\nvājo̱ hi mā̱ sarva̭vīraṃ ca̱kāra̱ sarvā̱ āśā̱ vāja̭patirbhaveyam || 34 ||"

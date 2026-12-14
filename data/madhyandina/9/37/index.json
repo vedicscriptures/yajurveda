@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 9,
+        "mantra": 37
+    },
     "number": 37,
     "text": "अग्ने॒ सह॑स्व॒ पृत॑ना अ॒भिमा॑ती॒रपा॑स्य । दु॒ष्टर॒स्तर॒न्नरा॑ती॒र्वर्चो॑ धा य॒ज्ञवा॑हसि ।। ३७ ।।",
     "iast": "agne̱ saha̭sva̱ pṛta̭nā a̱bhimā̭tī̱rapā̭sya | du̱ṣṭara̱stara̱nnarā̭tī̱rvarco̭ dhā ya̱jñavā̭hasi || 37 ||"

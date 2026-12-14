@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 83
+    },
     "number": 83,
     "text": "ता न॒ आ वो॑ढमश्विना र॒यिं पि॒शङ्ग॑संदृशम् ।\nधिष्ण्या॑ वरिवो॒विद॑म् ।। ८३ ।।",
     "iast": "tā na̱ ā vo̭ḍhamaśvinā ra̱yiṃ pi̱śaṅga̭saṃdṛśam |\ndhiṣṇyā̭ varivo̱vida̭m || 83 ||"

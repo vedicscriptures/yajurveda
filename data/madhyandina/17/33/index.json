@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 33
+    },
     "number": 33,
     "text": "आ॒शुः शिशा॑नो वृष॒भो न भी॒मो घ॑नाघ॒नः क्षोभ॑णश्चर्षणी॒नाम् ।\nसं॒क्रन्द॑नोऽनिमि॒ष ए॑कवी॒रः श॒तᳪं᳭ सेना॑ अजयत् सा॒कमिन्द्र॑: ।। ३३ ।।",
     "iast": "ā̱śuḥ śiśā̭no vṛṣa̱bho na bhī̱mo gha̭nāgha̱naḥ kṣobha̭ṇaścarṣaṇī̱nām |\nsa̱ṃkranda̭no'nimi̱ṣa ḙkavī̱raḥ śa̱taᳪṃ᳭ senā̭ ajayat sā̱kamindra̭: || 33 ||"

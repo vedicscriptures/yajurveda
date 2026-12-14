@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 39,
+        "mantra": 12
+    },
     "number": 12,
     "text": "तप॑से॒ स्वाहा॒ तप्य॑ते॒ स्वाहा॒ तप्य॑मानाय॒ स्वाहा॑ त॒प्ताय॒ स्वाहा॑ घ॒र्माय॒ स्वाहा॑ ।\nनिष्कृ॑त्यै॒ स्वाहा॒ प्राय॑श्चित्त्यै॒ स्वाहा॑ भेष॒जाय॒ स्वाहा॑ ।। १२ ।।",
     "iast": "tapa̭se̱ svāhā̱ tapya̭te̱ svāhā̱ tapya̭mānāya̱ svāhā̭ ta̱ptāya̱ svāhā̭ gha̱rmāya̱ svāhā̭ |\nniṣkṛ̭tyai̱ svāhā̱ prāya̭ścittyai̱ svāhā̭ bheṣa̱jāya̱ svāhā̭ || 12 ||"

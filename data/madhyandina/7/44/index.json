@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 44
+    },
     "number": 44,
     "text": "अ॒यं नो॑ अ॒ग्निर्वरि॑वस्कृणोत्व॒यं मृध॑: पु॒र ए॑तु प्रभि॒न्दन् ।\nअ॒यं वाजा॑ञ्जयतु॒ वाज॑साताव॒यᳪं᳭ शत्रू॑ञ्जयतु॒ जर्हृ॑षाण॒: स्वाहा॑ ।। ४४ ।।",
     "iast": "a̱yaṃ no̭ a̱gnirvari̭vaskṛṇotva̱yaṃ mṛdha̭: pu̱ra ḙtu prabhi̱ndan |\na̱yaṃ vājā̭ñjayatu̱ vāja̭sātāva̱yaᳪṃ᳭ śatrṷ̄ñjayatu̱ jarhṛ̭ṣāṇa̱: svāhā̭ || 44 ||"

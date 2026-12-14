@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 30,
+        "mantra": 19
+    },
     "number": 19,
     "text": "प्र॒ति॒श्रुत्का॑या अर्त॒नं घोषा॑य भ॒षमन्ता॑य बहुवा॒दिन॑मन॒न्ताय॒ मूक॒ᳪं᳭ शब्दा॑याडम्बराघा॒तं मह॑से वीणावा॒दं क्रोशा॑य तूणव॒ध्मम॑वरस्प॒राय॑ शङ्ख॒ध्मं वना॑य वन॒पम॒न्यतो॑रण्याय दाव॒पम् ।। १९ ।।",
     "iast": "pra̱ti̱śrutkā̭yā arta̱naṃ ghoṣā̭ya bha̱ṣamantā̭ya bahuvā̱dina̭mana̱ntāya̱ mūka̱ᳪṃ᳭ śabdā̭yāḍambarāghā̱taṃ maha̭se vīṇāvā̱daṃ krośā̭ya tūṇava̱dhmama̭varaspa̱rāya̭ śaṅkha̱dhmaṃ vanā̭ya vana̱pama̱nyato̭raṇyāya dāva̱pam || 19 ||"

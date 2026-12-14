@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 39
+    },
     "number": 39,
     "text": "सं ते॑ वा॒युर्मा॑त॒रिश्वा॑ दधातूत्ता॒नाया॒ हृद॑यं॒ यद्विक॑स्तम् ।\nयो दे॒वानां॒ चर॑सि प्रा॒णथे॑न॒ कस्मै॑ देव॒ वष॑डस्तु॒ तुभ्य॑म् ।। ३९ ।।",
     "iast": "saṃ tḙ vā̱yurmā̭ta̱riśvā̭ dadhātūttā̱nāyā̱ hṛda̭ya̱ṃ yadvika̭stam |\nyo de̱vānā̱ṃ cara̭si prā̱ṇathḙna̱ kasmai̭ deva̱ vaṣa̭ḍastu̱ tubhya̭m || 39 ||"

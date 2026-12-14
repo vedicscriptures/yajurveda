@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 44
+    },
     "number": 44,
     "text": "वि न॑ इन्द्र॒ मृधो॑ जहि नी॒चा य॑च्छ पृतन्य॒तः ।\nयो अ॒स्माँ२ अ॑भि॒दास॒त्यध॑रं गमया॒ तम॑: ।\nउ॒प॒या॒मगृ॑हीतो॒ऽसीन्द्रा॑य त्वा वि॒मृधे॑ ए॒ष ते॒ योनि॒रिन्द्रा॑य त्वा वि॒मृधे॑ ।। ४४ ।।",
     "iast": "vi na̭ indra̱ mṛdho̭ jahi nī̱cā ya̭ccha pṛtanya̱taḥ |\nyo a̱smām̐2 a̭bhi̱dāsa̱tyadha̭raṃ gamayā̱ tama̭: |\nu̱pa̱yā̱magṛ̭hīto̱'sīndrā̭ya tvā vi̱mṛdhḙ e̱ṣa te̱ yoni̱rindrā̭ya tvā vi̱mṛdhḙ || 44 ||"

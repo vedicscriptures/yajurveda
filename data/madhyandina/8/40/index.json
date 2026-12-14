@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 40
+    },
     "number": 40,
     "text": "अदृ॑श्रमस्य के॒तवो॒ वि र॒श्मयो॒ जनाँ॒२ अनु॑ । भ्राज॑न्तो अ॒ग्नयो॑ यथा ।\nउ॒प॒या॒मगृ॑हीतोऽसि॒ सूर्या॑य त्वा भ्रा॒जायै॒ष ते॒ योनि॒: सूर्या॑य त्वा भ्रा॒जाय॑ ।\nसूर्य॑ भ्राजिष्ठ॒ भ्राजि॑ष्ठ॒स्त्वं दे॒वेष्वसि॒ भ्राजि॑ष्ठो॒ऽहं म॑नु॒ष्ये॒षु भूयासम् ।। ४० ।।",
     "iast": "adṛ̭śramasya ke̱tavo̱ vi ra̱śmayo̱ janā̱m̐2 anṷ | bhrāja̭nto a̱gnayo̭ yathā |\nu̱pa̱yā̱magṛ̭hīto'si̱ sūryā̭ya tvā bhrā̱jāyai̱ṣa te̱ yoni̱: sūryā̭ya tvā bhrā̱jāya̭ |\nsūrya̭ bhrājiṣṭha̱ bhrāji̭ṣṭha̱stvaṃ de̱veṣvasi̱ bhrāji̭ṣṭho̱'haṃ ma̭nu̱ṣye̱ṣu bhūyāsam || 40 ||"

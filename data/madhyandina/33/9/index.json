@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒ग्निर्वृ॒त्राणि॑ जङ्घनद्द्रविण॒स्युर्वि॑प॒न्यया॑ । समि॑द्धः शु॒क्र आहु॑तः ।। ९ ।।",
     "iast": "a̱gnirvṛ̱trāṇi̭ jaṅghanaddraviṇa̱syurvi̭pa̱nyayā̭ | sami̭ddhaḥ śu̱kra āhṷtaḥ || 9 ||"

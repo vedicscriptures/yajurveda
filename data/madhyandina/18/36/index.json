@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 36
+    },
     "number": 36,
     "text": "पय॑: पृथि॒व्यां पय॒ ओष॑धीषु॒ पयो॑ दि॒व्यन्तरि॑क्षे॒ पयो॑ धाः ।\nपय॑स्वतीः प्र॒दिश॑: सन्तु॒ मह्य॑म् ।। ३६ ।।",
     "iast": "paya̭: pṛthi̱vyāṃ paya̱ oṣa̭dhīṣu̱ payo̭ di̱vyantari̭kṣe̱ payo̭ dhāḥ |\npaya̭svatīḥ pra̱diśa̭: santu̱ mahya̭m || 36 ||"

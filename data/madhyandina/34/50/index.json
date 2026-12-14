@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 50
+    },
     "number": 50,
     "text": "आ॒यु॒ष्यं॒ वर्च॒स्य॒ᳪं᳭ रा॒यस्पोष॒मौद्भि॑दम् । इ॒दᳪं᳭ हिर॑ण्यं॒ वर्च॑स्व॒ जैत्रा॒यावि॑शतादु॒ माम् ।। ५० ।।",
     "iast": "ā̱yu̱ṣya̱ṃ varca̱sya̱ᳪṃ᳭ rā̱yaspoṣa̱maudbhi̭dam | i̱daᳪṃ᳭ hira̭ṇya̱ṃ varca̭sva̱ jaitrā̱yāvi̭śatādu̱ mām || 50 ||"

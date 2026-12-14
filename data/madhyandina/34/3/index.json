@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यत्प्र॒ज्ञान॑मु॒त चेतो॒ धृति॑श्च॒ यज्ज्योति॑र॒न्तर॒मृतं॑ प्र॒जासु॑ ।\nयस्मा॒न्न ऋ॒ते किं च॒न कर्म॑ क्रि॒यते॒ तन्मे॒ मन॑: शि॒वस॑ङ्कल्पमस्तु ।। ३ ।।",
     "iast": "yatpra̱jñāna̭mu̱ta ceto̱ dhṛti̭śca̱ yajjyoti̭ra̱ntara̱mṛta̭ṃ pra̱jāsṷ |\nyasmā̱nna ṛ̱te kiṃ ca̱na karma̭ kri̱yate̱ tanme̱ mana̭: śi̱vasa̭ṅkalpamastu || 3 ||"

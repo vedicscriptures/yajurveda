@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 22
+    },
     "number": 22,
     "text": "यज्ञ॑ य॒ज्ञं ग॑च्छ य॒ज्ञपतिं॑ गच्छ॒ स्वां योनिं॑ गच्छ॒ स्वाहा॑ ।\nए॒ष ते॑ य॒ज्ञो य॑ज्ञपते स॒हसू॑क्तवाक॒: सर्व॑वीर॒स्तं जु॑षस्व॒ स्वाहा॑ ।। २२ ।।",
     "iast": "yajña̭ ya̱jñaṃ ga̭ccha ya̱jñapati̭ṃ gaccha̱ svāṃ yoni̭ṃ gaccha̱ svāhā̭ |\ne̱ṣa tḙ ya̱jño ya̭jñapate sa̱hasṷ̄ktavāka̱: sarva̭vīra̱staṃ jṷṣasva̱ svāhā̭ || 22 ||"

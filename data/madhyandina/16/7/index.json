@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 7
+    },
     "number": 7,
     "text": "असौ॒ यो॑ऽव॒सर्प॑ति॒ नील॑ग्रीवो॒ विलो॑हितः । उ॒तैनं॑ गो॒पा अ॑दृश्र॒न्नदृ॑श्रन्नुदहा॒र्यः स दृ॒ष्टो मृ॑डयाति नः ।। ७ ।।",
     "iast": "asau̱ yo̭'va̱sarpa̭ti̱ nīla̭grīvo̱ vilo̭hitaḥ | u̱taina̭ṃ go̱pā a̭dṛśra̱nnadṛ̭śrannudahā̱ryaḥ sa dṛ̱ṣṭo mṛ̭ḍayāti naḥ || 7 ||"

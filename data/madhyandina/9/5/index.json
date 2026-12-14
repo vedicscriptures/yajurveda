@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 9,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इन्द्र॑स्य॒ वज्रो॑ऽसि वाज॒सास्त्वया॒यं वाज॑ᳪं᳭ से॑त् । वाज॑स्य॒ नु प्र॑स॒वे मा॒तरं॑ म॒हीमदि॑तिं॒ नाम॒ वच॑सा करामहे ।\nयस्या॑मि॒दं विश्वं॒ भुव॑नमावि॒वेश॒ तस्यां॑ नो दे॒वः स॑वि॒ता घर्मं॑ साविषत् ।। ५ ।।",
     "iast": "indra̭sya̱ vajro̭'si vāja̱sāstvayā̱yaṃ vāja̭ᳪṃ᳭ sḙt | vāja̭sya̱ nu pra̭sa̱ve mā̱tara̭ṃ ma̱hīmadi̭ti̱ṃ nāma̱ vaca̭sā karāmahe |\nyasyā̭mi̱daṃ viśva̱ṃ bhuva̭namāvi̱veśa̱ tasyā̭ṃ no de̱vaḥ sa̭vi̱tā gharma̭ṃ sāviṣat || 5 ||"

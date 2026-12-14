@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 9
+    },
     "number": 9,
     "text": "ऊर्क् च॑ मे सू॒नृता॑ च मे॒ पय॑श्च मे॒ रस॑श्च मे घृ॒तं च॑ मे॒ मधु॑ च मे॒ सग्धि॑श्च मे॒ सपी॑तिश्च मे कृ॒षिश्च॑ मे॒ वृष्टि॑श्च मे॒ जैत्रं॑ च म॒ औद्भि॑द्यं च मे य॒ज्ञेन॑ कल्पन्ताम् ।। ९ ।।",
     "iast": "ūrk ca̭ me sū̱nṛtā̭ ca me̱ paya̭śca me̱ rasa̭śca me ghṛ̱taṃ ca̭ me̱ madhṷ ca me̱ sagdhi̭śca me̱ sapī̭tiśca me kṛ̱ṣiśca̭ me̱ vṛṣṭi̭śca me̱ jaitra̭ṃ ca ma̱ audbhi̭dyaṃ ca me ya̱jñena̭ kalpantām || 9 ||"

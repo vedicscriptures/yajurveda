@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 36,
+        "mantra": 12
+    },
     "number": 12,
     "text": "शं नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑ ।\nशं योर॒भि स्र॑वन्तु नः ।। १२ ।।",
     "iast": "śaṃ no̭ de̱vīra̱bhiṣṭa̭ya̱ āpo̭ bhavantu pī̱tayḙ |\nśaṃ yora̱bhi sra̭vantu naḥ || 12 ||"

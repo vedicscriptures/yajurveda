@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 65
+    },
     "number": 65,
     "text": "प्रजा॑पते॒ न त्वदे॒तान्य॒न्यो विश्वा॑ रू॒पाणि॒ परि॒ ता ब॑भूव ।\nयत्का॑मास्ते जुहु॒मस्तन्नो॑ अस्तु व॒यᳪं᳭ स्या॑म॒ पत॑यो रयी॒णाम् ।। ६ ५ ।।",
     "iast": "prajā̭pate̱ na tvade̱tānya̱nyo viśvā̭ rū̱pāṇi̱ pari̱ tā ba̭bhūva |\nyatkā̭māste juhu̱mastanno̭ astu va̱yaᳪṃ᳭ syā̭ma̱ pata̭yo rayī̱ṇām || 6 5 ||"

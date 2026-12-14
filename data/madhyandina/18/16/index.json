@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अ॒ग्निश्च॑ म॒ इन्द्र॑श्च मे॒ सोम॑श्च म॒ इन्द्र॑श्च मे सवि॒ता च॑ म॒ इन्द्र॑श्च मे॒ सर॑स्वती च म॒ इन्द्र॑श्च मे पू॒षा च॑ म॒ इन्द्र॑श्च मे॒ बृह॒स्पति॑श्च म॒ इन्द्र॑श्च मे य॒ज्ञेन॑ कल्पन्ताम् ।। १६ ।।",
     "iast": "a̱gniśca̭ ma̱ indra̭śca me̱ soma̭śca ma̱ indra̭śca me savi̱tā ca̭ ma̱ indra̭śca me̱ sara̭svatī ca ma̱ indra̭śca me pū̱ṣā ca̭ ma̱ indra̭śca me̱ bṛha̱spati̭śca ma̱ indra̭śca me ya̱jñena̭ kalpantām || 16 ||"

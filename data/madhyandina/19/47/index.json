@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 47
+    },
     "number": 47,
     "text": "द्वे सृ॒ती अ॑शृणवं पितॄ॒णाम॒हं दे॒वाना॑मु॒त मर्त्या॑नाम् ।\nताभ्या॑मि॒दं विश्व॒मेज॒त्समे॑ति॒ यद॑न्त॒रा पि॒तरं॑ मा॒तरं॑ च ।। ४७ ।।",
     "iast": "dve sṛ̱tī a̭śṛṇavaṃ pitṝ̱ṇāma̱haṃ de̱vānā̭mu̱ta martyā̭nām |\ntābhyā̭mi̱daṃ viśva̱meja̱tsamḙti̱ yada̭nta̱rā pi̱tara̭ṃ mā̱tara̭ṃ ca || 47 ||"

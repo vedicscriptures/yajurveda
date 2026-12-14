@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 8
+    },
     "number": 8,
     "text": "आ नो॑ मित्रावरुणा घृतै॒र्गव्यू॑तिमुक्षतम् ।\nमध्वा॒ रजा॑ᳪं᳭सि सुक्रतू ।। ८ ।।",
     "iast": "ā no̭ mitrāvaruṇā ghṛtai̱rgavyṷ̄timukṣatam |\nmadhvā̱ rajā̭ᳪṃ᳭si sukratū || 8 ||"

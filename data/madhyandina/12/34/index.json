@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 34
+    },
     "number": 34,
     "text": "प्र-प्रा॒यम॒ग्निर्भ॑र॒तस्य॑ शृण्वे॒ वि यत्सूर्यो॒ न रोच॑ते बृ॒हद्भाः ।\nअ॒भि यः पू॒रुं पृत॑नासु त॒स्थौ दी॒दाय दैव्यो॒ अति॑थिः शि॒वो न॑: ।। ३४ ।।",
     "iast": "pra-prā̱yama̱gnirbha̭ra̱tasya̭ śṛṇve̱ vi yatsūryo̱ na roca̭te bṛ̱hadbhāḥ |\na̱bhi yaḥ pū̱ruṃ pṛta̭nāsu ta̱sthau dī̱dāya daivyo̱ ati̭thiḥ śi̱vo na̭: || 34 ||"

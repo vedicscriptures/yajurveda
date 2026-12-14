@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 19
+    },
     "number": 19,
     "text": "अ॒यमु॒पर्य॒र्वाग्व॑सु॒स्तस्य॑ सेन॒जिच्च॑ सु॒षेण॑श्च सेनानीग्राम॒ण्यौ॒ ।\nउ॒र्वशी॑ च पू॒र्वचि॑त्तिश्चाप्स॒रसा॑वव॒स्फूर्ज॑न् हे॒तिर्वि॒द्युत्प्रहे॑ति॒स्तेभ्यो॒ नमो॑ अस्तु॒ ते नो॑ऽवन्तु॒ ते नो॑ मृडयन्तु॒ ते यं द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तमे॑षां॒ जम्भे॑ दध्मः ।। १९ ।।",
     "iast": "a̱yamu̱parya̱rvāgva̭su̱stasya̭ sena̱jicca̭ su̱ṣeṇa̭śca senānīgrāma̱ṇyau̱ |\nu̱rvaśī̭ ca pū̱rvaci̭ttiścāpsa̱rasā̭vava̱sphūrja̭n he̱tirvi̱dyutprahḙti̱stebhyo̱ namo̭ astu̱ te no̭'vantu̱ te no̭ mṛḍayantu̱ te yaṃ dvi̱ṣmo yaśca̭ no̱ dveṣṭi̱ tamḙṣā̱ṃ jambhḙ dadhmaḥ || 19 ||"

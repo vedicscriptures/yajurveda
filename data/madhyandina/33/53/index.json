@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 53
+    },
     "number": 53,
     "text": "विश्वे॑ देवाः शृणु॒तेमᳪं᳭ हवं॑ मे॒ ये अ॒न्तरि॑क्षे॒ य उप॒ द्यवि॒ष्ठ ।\nये अ॑ग्निजि॒ह्वा उ॒त वा॒ यज॑त्रा आ॒सद्या॒स्मिन्ब॒र्हिषि॑ मादयध्वम् ।। ५३ ।।",
     "iast": "viśvḙ devāḥ śṛṇu̱temaᳪṃ᳭ hava̭ṃ me̱ ye a̱ntari̭kṣe̱ ya upa̱ dyavi̱ṣṭha |\nye a̭gniji̱hvā u̱ta vā̱ yaja̭trā ā̱sadyā̱sminba̱rhiṣi̭ mādayadhvam || 53 ||"

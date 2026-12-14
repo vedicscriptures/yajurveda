@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 19
+    },
     "number": 19,
     "text": "प्र॒जाप॑तिश्च॒रति॒ गर्भे॑ अ॒न्तरजा॑यमानो बहु॒धा वि जा॑यते ।\nतस्य॒ योनिं॒ परि॑ पश्यन्ति॒ धीरा॒स्तस्मि॑न् ह तस्थु॒र्भुव॑नानि॒ विश्वा॑ ।। १९ ।।",
     "iast": "pra̱jāpa̭tiśca̱rati̱ garbhḙ a̱ntarajā̭yamāno bahu̱dhā vi jā̭yate |\ntasya̱ yoni̱ṃ pari̭ paśyanti̱ dhīrā̱stasmi̭n ha tasthu̱rbhuva̭nāni̱ viśvā̭ || 19 ||"

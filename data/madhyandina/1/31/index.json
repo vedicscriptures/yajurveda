@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 1,
+        "mantra": 31
+    },
     "number": 31,
     "text": "स॒वि॒तुस्त्वा॑ प्रस॒व उत्पु॑ना॒म्यच्छि॑द्रेण प॒वित्रे॑ण॒ सूर्य॑स्य र॒श्मिभि॑: ।\nस॒वि॒तुर्व॑: प्रस॒व उत्पु॑ना॒म्यच्छि॑द्रेण प॒वित्रे॑ण॒  वसोः॒ सूर्य॑स्य र॒श्मिभि॑: ।\nतेजो॑ऽसि शु॒क्रम॑स्य॒मृत॑मसि धाम॒ नामा॑सि प्रि॒यं दे॒वाना॒मना॑धृष्टं देव॒यज॑नमसि ।। ३१ ।।",
     "iast": "sa̱vi̱tustvā̭ prasa̱va utpṷnā̱myacchi̭dreṇa pa̱vitrḙṇa̱ sūrya̭sya ra̱śmibhi̭: |\nsa̱vi̱turva̭: prasa̱va utpṷnā̱myacchi̭dreṇa pa̱vitrḙṇa̱  vaso̱ḥ sūrya̭sya ra̱śmibhi̭: |\ntejo̭'si śu̱krama̭sya̱mṛta̭masi dhāma̱ nāmā̭si pri̱yaṃ de̱vānā̱manā̭dhṛṣṭaṃ deva̱yaja̭namasi || 31 ||"

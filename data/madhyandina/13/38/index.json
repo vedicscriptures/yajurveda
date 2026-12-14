@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 13,
+        "mantra": 38
+    },
     "number": 38,
     "text": "स॒म्यक् स्र॑वन्ति स॒रितो॒ न धेना॑ अ॒न्तर्हृ॒दा मन॑सा पू॒यमा॑नाः ।\nघृ॒तस्य॒ धारा॑ अ॒भि चा॑कशीमि हिर॒ण्ययो॑ वेत॒सो मध्ये॑ अ॒ग्नेः ।। ३८ ।।",
     "iast": "sa̱myak sra̭vanti sa̱rito̱ na dhenā̭ a̱ntarhṛ̱dā mana̭sā pū̱yamā̭nāḥ |\nghṛ̱tasya̱ dhārā̭ a̱bhi cā̭kaśīmi hira̱ṇyayo̭ veta̱so madhyḙ a̱gneḥ || 38 ||"

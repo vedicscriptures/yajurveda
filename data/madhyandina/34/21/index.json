@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 21
+    },
     "number": 21,
     "text": "सोमो॑ धे॒नुᳪं᳭ सोमो॒ अर्व॑न्तमा॒शुᳪं᳭ सोमो॑ वी॒रं क॑र्म॒ण्यं॒ ददाति ।\nसा॒द॒न्यं॒ विद॒थ्य॒ᳪं᳭ स॒भेयं॑ पितृ॒श्रव॑णं॒ यो ददा॑शदस्मै ।। २१ ।।",
     "iast": "somo̭ dhe̱nuᳪṃ᳭ somo̱ arva̭ntamā̱śuᳪṃ᳭ somo̭ vī̱raṃ ka̭rma̱ṇya̱ṃ dadāti |\nsā̱da̱nya̱ṃ vida̱thya̱ᳪṃ᳭ sa̱bheya̭ṃ pitṛ̱śrava̭ṇa̱ṃ yo dadā̭śadasmai || 21 ||"

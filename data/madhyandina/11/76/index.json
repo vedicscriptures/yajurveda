@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 76
+    },
     "number": 76,
     "text": "नाभा॑ पृथि॒व्याः स॑मिधा॒ने अग्नौ रा॒यस्पोषा॑य बृह॒ते ह॑वामहे ।\nइ॒र॒म्म॒दं बृ॒हदु॑क्थ्यं॒ यज॑त्रं॒ जेता॑रम॒ग्निं पृत॑नासु सास॒हिम् ।। ७६ ।।",
     "iast": "nābhā̭ pṛthi̱vyāḥ sa̭midhā̱ne agnau rā̱yaspoṣā̭ya bṛha̱te ha̭vāmahe |\ni̱ra̱mma̱daṃ bṛ̱hadṷkthya̱ṃ yaja̭tra̱ṃ jetā̭rama̱gniṃ pṛta̭nāsu sāsa̱him || 76 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 3
+    },
     "number": 3,
     "text": "शु॒द्धवा॑लः स॒र्वशु॑द्धवालो मणि॒वाल॒स्त आ॑श्वि॒नाः श्येत॑: श्येता॒क्षो॒ऽरु॒णस्ते रु॒द्राय॑ पशु॒पत॑ये क॒र्णा या॒मा अ॑वलि॒प्ता रौ॒द्रा नभो॑रूपाः पार्ज॒न्याः ।। ३ ।।",
     "iast": "śu̱ddhavā̭laḥ sa̱rvaśṷddhavālo maṇi̱vāla̱sta ā̭śvi̱nāḥ śyeta̭: śyetā̱kṣo̱'ru̱ṇaste ru̱drāya̭ paśu̱pata̭ye ka̱rṇā yā̱mā a̭vali̱ptā rau̱drā nabho̭rūpāḥ pārja̱nyāḥ || 3 ||"

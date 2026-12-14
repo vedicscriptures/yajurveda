@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 15
+    },
     "number": 15,
     "text": "समि॑न्द्र णो॒ मन॑सा नेषि॒ गोभि॒: सᳪं᳭  सू॒रिभि॑र्मघव॒न्त्सᳪं᳭  स्व॒स्त्या ।\nसं ब्रह्म॑णा दे॒वकृ॑तं॒ यदस्ति॒ सं दे॒वाना॑ᳪं᳭  सुम॒तौ य॒ज्ञिया॑ना॒ᳪं᳭  स्वाहा॑ ।। १५ ।।",
     "iast": "sami̭ndra ṇo̱ mana̭sā neṣi̱ gobhi̱: saᳪṃ᳭  sū̱ribhi̭rmaghava̱ntsaᳪṃ᳭  sva̱styā |\nsaṃ brahma̭ṇā de̱vakṛ̭ta̱ṃ yadasti̱ saṃ de̱vānā̭ᳪṃ᳭  suma̱tau ya̱jñiyā̭nā̱ᳪṃ᳭  svāhā̭ || 15 ||"

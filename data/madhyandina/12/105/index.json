@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 105
+    },
     "number": 105,
     "text": "इष॒मूर्ज॑म॒हमि॒त आद॑मृ॒तस्य॒ योनिं॑ महि॒षस्य॒ धारा॑म् ।\nआ मा॒ गोषु॑ विश॒त्वा त॒नूषु॒ जहा॑मि से॒दिमनि॑रा॒ममी॑वाम् ।। १०५ ।।",
     "iast": "iṣa̱mūrja̭ma̱hami̱ta āda̭mṛ̱tasya̱ yoni̭ṃ mahi̱ṣasya̱ dhārā̭m |\nā mā̱ goṣṷ viśa̱tvā ta̱nūṣu̱ jahā̭mi se̱dimani̭rā̱mamī̭vām || 105 ||"

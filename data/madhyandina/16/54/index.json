@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 54
+    },
     "number": 54,
     "text": "असं॑ख्याता स॒हस्रा॑णि॒ ये रु॒द्रा अधि॒ भूम्या॑म् । तेषा॑ᳪं᳭ सहस्रयोज॒नेऽव॒ धन्वा॑नि तन्मसि ।। ५४ ।।",
     "iast": "asa̭ṃkhyātā sa̱hasrā̭ṇi̱ ye ru̱drā adhi̱ bhūmyā̭m | teṣā̭ᳪṃ᳭ sahasrayoja̱ne'va̱ dhanvā̭ni tanmasi || 54 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 34
+    },
     "number": 34,
     "text": "क॒दा च॒न स्त॒रीर॑सि॒ नेन्द्र॑ सश्चसि दा॒शुषे॑ । उ॒पोपेन्नु म॑घव॒न् भूय॒ इन्नु ते॒ दानं॑ दे॒वस्य॑ पृच्यते ।। ३४ ।।",
     "iast": "ka̱dā ca̱na sta̱rīra̭si̱ nendra̭ saścasi dā̱śuṣḙ | u̱popennu ma̭ghava̱n bhūya̱ innu te̱ dāna̭ṃ de̱vasya̭ pṛcyate || 34 ||"

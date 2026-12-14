@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 26
+    },
     "number": 26,
     "text": "यस्ते॑ द्र॒प्स स्कन्द॑ति॒ यस्ते॑ अ॒ᳪं᳭शुर्ग्राव॑च्युतो धि॒षण॑योरु॒पस्था॑त् ।\nअ॒ध्व॒र्योर्वा॒ परि॑ वा॒ यः प॒वित्रा॒त्तं ते॑ जु॑होमि॒ मन॑सा॒ वष॑ट्कृत॒ᳪं᳭ स्वाहा॑ दे॒वाना॑मु॒त्क्रम॑णमसि ।। २६ ।।",
     "iast": "yastḙ dra̱psa skanda̭ti̱ yastḙ a̱ᳪṃ᳭śurgrāva̭cyuto dhi̱ṣaṇa̭yoru̱pasthā̭t |\na̱dhva̱ryorvā̱ pari̭ vā̱ yaḥ pa̱vitrā̱ttaṃ tḙ jṷhomi̱ mana̭sā̱ vaṣa̭ṭkṛta̱ᳪṃ᳭ svāhā̭ de̱vānā̭mu̱tkrama̭ṇamasi || 26 ||"

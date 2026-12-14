@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 71
+    },
     "number": 71,
     "text": "अग्ने॑ सहस्राक्ष शतमूर्धञ्छ॒तं ते॑ प्रा॒णाः स॒हस्रं॑ व्या॒नाः ।\nत्वᳪं᳭ सा॑ह॒स्रस्य॑ रा॒य ई॑शिषे॒ तस्मै॑ ते विधेम॒ वाजा॑य॒ स्वाहा॑ ।। ७१ ।।",
     "iast": "agnḙ sahasrākṣa śatamūrdhañcha̱taṃ tḙ prā̱ṇāḥ sa̱hasra̭ṃ vyā̱nāḥ |\ntvaᳪṃ᳭ sā̭ha̱srasya̭ rā̱ya ī̭śiṣe̱ tasmai̭ te vidhema̱ vājā̭ya̱ svāhā̭ || 71 ||"

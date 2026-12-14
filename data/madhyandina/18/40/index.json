@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 40
+    },
     "number": 40,
     "text": "सु॒षु॒म्णः सूर्य॑रश्मिश्च॒न्द्रमा॑ गन्ध॒र्वस्तस्य॒ नक्ष॑त्राण्यप्स॒रसो॑ भे॒कुर॑यो॒ नाम॑ ।\nस न॑ इ॒दं ब्रह्म॑ क्ष॒त्रं पा॑तु॒ तस्मै॒ स्वाहा॒ वाट् ताभ्य॒: स्वाहा॑ ।। ४० ।।",
     "iast": "su̱ṣu̱mṇaḥ sūrya̭raśmiśca̱ndramā̭ gandha̱rvastasya̱ nakṣa̭trāṇyapsa̱raso̭ bhe̱kura̭yo̱ nāma̭ |\nsa na̭ i̱daṃ brahma̭ kṣa̱traṃ pā̭tu̱ tasmai̱ svāhā̱ vāṭ tābhya̱: svāhā̭ || 40 ||"

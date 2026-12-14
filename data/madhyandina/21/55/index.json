@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 55
+    },
     "number": 55,
     "text": "दे॒व इन्द्रो॒ नरा॒शᳪं᳭स॑स्त्रिवरू॒थः सर॑स्वत्य॒श्विभ्या॑मीयते॒ रथ॑: ।\nरेतो॒ न रू॒पम॒मृतं॑ ज॒नित्र॒मिन्द्रा॑य॒ त्वष्टा॒ दध॑दिन्द्रि॒याणि॑ वसु॒वने॑ वसु॒धेय॑स्य व्यन्तु॒ यज॑ ।। ५५ ।।",
     "iast": "de̱va indro̱ narā̱śaᳪṃ᳭sa̭strivarū̱thaḥ sara̭svatya̱śvibhyā̭mīyate̱ ratha̭: |\nreto̱ na rū̱pama̱mṛta̭ṃ ja̱nitra̱mindrā̭ya̱ tvaṣṭā̱ dadha̭dindri̱yāṇi̭ vasu̱vanḙ vasu̱dheya̭sya vyantu̱ yaja̭ || 55 ||"

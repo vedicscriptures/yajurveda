@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 9
+    },
     "number": 9,
     "text": "अ॒ग्निर्ज्योति॒र्ज्योति॑र॒ग्निः स्वाहा॑ । सूर्यो॒ ज्योति॒र्ज्योति॒: सूर्य॒: स्वाहा॑ । अ॒ग्निर्वर्चो॒ ज्योति॒र्वर्चः॒ स्वाहा॑ । सूर्यो॒ वर्चो॒ ज्योति॒र्वर्चः॒ स्वाहा॑ । ज्योति॒: सूर्य॒: सूर्यो॒ ज्योति॒: स्वाहा॑ ।। ९ ।।",
     "iast": "a̱gnirjyoti̱rjyoti̭ra̱gniḥ svāhā̭ | sūryo̱ jyoti̱rjyoti̱: sūrya̱: svāhā̭ | a̱gnirvarco̱ jyoti̱rvarca̱ḥ svāhā̭ | sūryo̱ varco̱ jyoti̱rvarca̱ḥ svāhā̭ | jyoti̱: sūrya̱: sūryo̱ jyoti̱: svāhā̭ || 9 ||"

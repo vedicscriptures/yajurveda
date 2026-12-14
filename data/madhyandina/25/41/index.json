@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 25,
+        "mantra": 41
+    },
     "number": 41,
     "text": "चतु॑स्त्रिᳪं᳭शद्वा॒जिनो॑ दे॒वब॑न्धो॒र्वङ्क्री॒रश्व॑स्य॒ स्वधि॑ति॒: समे॑ति ।\nअच्छि॑द्रा॒ गात्रा॑ व॒युना॑ कृणोत॒ परु॑ष्परुरनु॒घुष्या॒ विश॑स्त ।। ४१ ।।",
     "iast": "catṷstriᳪṃ᳭śadvā̱jino̭ de̱vaba̭ndho̱rvaṅkrī̱raśva̭sya̱ svadhi̭ti̱: samḙti |\nacchi̭drā̱ gātrā̭ va̱yunā̭ kṛṇota̱ parṷṣparuranu̱ghuṣyā̱ viśa̭sta || 41 ||"

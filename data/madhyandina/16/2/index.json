@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 2
+    },
     "number": 2,
     "text": "या ते॑ रुद्र शि॒वा त॒नूरघो॒राऽपा॑पकाशिनी । तया॑ नस्त॒न्वा शन्त॑मया॒ गिरि॑शन्ता॒भिचा॑कशीहि ।। २ ।।",
     "iast": "yā tḙ rudra śi̱vā ta̱nūragho̱rā'pā̭pakāśinī | tayā̭ nasta̱nvā śanta̭mayā̱ giri̭śantā̱bhicā̭kaśīhi || 2 ||"

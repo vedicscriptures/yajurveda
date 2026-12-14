@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 86
+    },
     "number": 86,
     "text": "म॒हो अर्ण॒: सर॑स्वती॒ प्र चे॑तयति के॒तुना॑ ।\nधियो॒ विश्वा॒ वि रा॑जति ।। ८६ ।।",
     "iast": "ma̱ho arṇa̱: sara̭svatī̱ pra cḙtayati ke̱tunā̭ |\ndhiyo̱ viśvā̱ vi rā̭jati || 86 ||"

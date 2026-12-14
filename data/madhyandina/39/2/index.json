@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 39,
+        "mantra": 2
+    },
     "number": 2,
     "text": "दि॒ग्भ्यः स्वाहा॑ च॒न्द्राय॒ स्वाहा॒ नक्ष॑त्रेभ्य॒: स्वाहा॒ ऽद्भ्यः स्वाहा॒ वरु॑णाय॒ स्वाहा॑ ।\nनाभ्यै॒ स्वाहा॑ पू॒ताय॒ स्वाहा॑ ।। २ ।।",
     "iast": "di̱gbhyaḥ svāhā̭ ca̱ndrāya̱ svāhā̱ nakṣa̭trebhya̱: svāhā̱ 'dbhyaḥ svāhā̱ varṷṇāya̱ svāhā̭ |\nnābhyai̱ svāhā̭ pū̱tāya̱ svāhā̭ || 2 ||"

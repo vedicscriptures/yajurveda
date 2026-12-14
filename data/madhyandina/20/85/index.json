@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 85
+    },
     "number": 85,
     "text": "चो॒द॒यि॒त्री सू॒नृता॑नां॒ चेत॑न्ती सुमती॒नाम् ।\nय॒ज्ञं द॑धे॒ सर॑स्वती ।। ८५ ।।",
     "iast": "co̱da̱yi̱trī sū̱nṛtā̭nā̱ṃ ceta̭ntī sumatī̱nām |\nya̱jñaṃ da̭dhe̱ sara̭svatī || 85 ||"

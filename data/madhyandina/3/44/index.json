@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 44
+    },
     "number": 44,
     "text": "प्र॒घा॒सिनो॑ हवामहे म॒रुत॑श्च रि॒शाद॑सः । क॒र॒म्भेण॑ स॒जोष॑सः ।। ४४ ।।",
     "iast": "pra̱ghā̱sino̭ havāmahe ma̱ruta̭śca ri̱śāda̭saḥ | ka̱ra̱mbheṇa̭ sa̱joṣa̭saḥ || 44 ||"

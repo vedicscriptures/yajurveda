@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 106
+    },
     "number": 106,
     "text": "अग्ने॒ तव॒ श्रवो॒ वयो॒ महि॑ भ्राजन्ते अ॒र्चयो॑ विभावसो ।\nबृह॑द्भानो॒ शव॑सा॒ वाज॑मु॒क्थ्यं दधा॑सि दा॒शुषे॑ कवे ।। १०६ ।।",
     "iast": "agne̱ tava̱ śravo̱ vayo̱ mahi̭ bhrājante a̱rcayo̭ vibhāvaso |\nbṛha̭dbhāno̱ śava̭sā̱ vāja̭mu̱kthyaṃ dadhā̭si dā̱śuṣḙ kave || 106 ||"

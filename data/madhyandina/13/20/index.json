@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 13,
+        "mantra": 20
+    },
     "number": 20,
     "text": "काण्डा॑त्काण्डात्प्र॒रोह॑न्ती॒ परु॑षः परुष॒स्परि॑ । ए॒वा नो॑ दूर्वे॒ प्र त॑नु स॒हस्रे॑ण श॒तेन॑ च ।। २० ।।",
     "iast": "kāṇḍā̭tkāṇḍātpra̱roha̭ntī̱ parṷṣaḥ paruṣa̱spari̭ | e̱vā no̭ dūrve̱ pra ta̭nu sa̱hasrḙṇa śa̱tena̭ ca || 20 ||"

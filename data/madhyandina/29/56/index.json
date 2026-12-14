@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 29,
+        "mantra": 56
+    },
     "number": 56,
     "text": "आ क्र॑न्दय॒ बल॒मोजो॑ न॒ आधा॒ निष्ट॑निहि दुरि॒ता बाध॑मानः ।\nअप॑ प्रोथ दुन्दुभे दु॒च्छुना॑ इ॒त इन्द्र॑स्य मु॒ष्टिर॑सि वी॒डय॑स्व ।। ५६ ।।",
     "iast": "ā kra̭ndaya̱ bala̱mojo̭ na̱ ādhā̱ niṣṭa̭nihi duri̱tā bādha̭mānaḥ |\napa̭ protha dundubhe du̱cchunā̭ i̱ta indra̭sya mu̱ṣṭira̭si vī̱ḍaya̭sva || 56 ||"

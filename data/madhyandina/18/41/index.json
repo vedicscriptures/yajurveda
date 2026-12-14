@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 41
+    },
     "number": 41,
     "text": "इ॒षि॒रो वि॒श्वव्य॑चा॒ वातो॑ गन्ध॒र्वस्तस्यापो॑ अप्स॒रस॒ ऊर्जो॒ नाम॑ ।\nस न॑ इ॒दं ब्रह्म॑ क्ष॒त्रं पा॑तु॒ तस्मै॒ स्वाहा॒ वाट् ताभ्य॒: स्वाहा॑ ।। ४ १ ।।",
     "iast": "i̱ṣi̱ro vi̱śvavya̭cā̱ vāto̭ gandha̱rvastasyāpo̭ apsa̱rasa̱ ūrjo̱ nāma̭ |\nsa na̭ i̱daṃ brahma̭ kṣa̱traṃ pā̭tu̱ tasmai̱ svāhā̱ vāṭ tābhya̱: svāhā̭ || 4 1 ||"

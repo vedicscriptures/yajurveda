@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 68
+    },
     "number": 68,
     "text": "इ॒दं पि॒तृभ्यो॒ नमो॑ अस्त्व॒द्य ये पूर्वा॑सो॒ य उप॑रास ई॒युः ।\nये पार्थि॑वे॒ रज॒स्या निष॑त्ता॒ ये वा॑ नू॒नᳪं᳭ सु॑वृ॒जना॑सु वि॒क्षु ।। ६८ ।।",
     "iast": "i̱daṃ pi̱tṛbhyo̱ namo̭ astva̱dya ye pūrvā̭so̱ ya upa̭rāsa ī̱yuḥ |\nye pārthi̭ve̱ raja̱syā niṣa̭ttā̱ ye vā̭ nū̱naᳪṃ᳭ sṷvṛ̱janā̭su vi̱kṣu || 68 ||"

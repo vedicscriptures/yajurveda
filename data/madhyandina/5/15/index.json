@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 15
+    },
     "number": 15,
     "text": "इ॒दं विष्णु॒र्वि च॑क्रमे त्रे॒धा नि द॑धे प॒दम् । समू॑ढमस्य पाᳪं᳭सु॒रे स्वाहा॑ ।। १५ ।।",
     "iast": "i̱daṃ viṣṇu̱rvi ca̭krame tre̱dhā ni da̭dhe pa̱dam | samṷ̄ḍhamasya pāᳪṃ᳭su̱re svāhā̭ || 15 ||"

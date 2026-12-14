@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 28,
+        "mantra": 9
+    },
     "number": 9,
     "text": "होता॑ यक्ष॒त्त्वष्टा॑र॒मिन्द्रं॑ दे॒वं भि॒षज॑ᳪं᳭ सु॒यजं॑ घृत॒श्रिय॑म् ।\nपु॒रु॒रूप॑ᳪं᳭ सु॒रेत॑सं म॒घोन॒मिन्द्रा॑य॒ त्वष्टा॒ दध॑दिन्द्रि॒याणि॒ वेत्वाज्य॑स्य॒ होत॒र्यज॑ ।। ९ ।।",
     "iast": "hotā̭ yakṣa̱ttvaṣṭā̭ra̱mindra̭ṃ de̱vaṃ bhi̱ṣaja̭ᳪṃ᳭ su̱yaja̭ṃ ghṛta̱śriya̭m |\npu̱ru̱rūpa̭ᳪṃ᳭ su̱reta̭saṃ ma̱ghona̱mindrā̭ya̱ tvaṣṭā̱ dadha̭dindri̱yāṇi̱ vetvājya̭sya̱ hota̱ryaja̭ || 9 ||"

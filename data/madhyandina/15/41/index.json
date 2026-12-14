@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 41
+    },
     "number": 41,
     "text": "अ॒ग्निं तं म॑न्ये॒ यो वसु॒रस्तं॒ यं यन्ति॑ धे॒नव॑: ।\nअस्त॒मर्व॑न्त आ॒शवोऽस्तं॒ नित्या॑सो वा॒जिन॒ इष॑ᳪं᳭ स्तो॒तृभ्य॒ आ भ॑र ।। ४१ ।।",
     "iast": "a̱gniṃ taṃ ma̭nye̱ yo vasu̱rasta̱ṃ yaṃ yanti̭ dhe̱nava̭: |\nasta̱marva̭nta ā̱śavo'sta̱ṃ nityā̭so vā̱jina̱ iṣa̭ᳪṃ᳭ sto̱tṛbhya̱ ā bha̭ra || 41 ||"

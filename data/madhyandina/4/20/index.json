@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 4,
+        "mantra": 20
+    },
     "number": 20,
     "text": "अनु॑ त्वा मा॒ता म॑न्यता॒मनु॑ पि॒ताऽनु॒ भ्राता॒ सग॒र्भ्योऽनु॒ सखा॒ सयू॑थ्यः ।\nसा दे॑वि दे॒वमच्छे॒हीन्द्रा॑य॒ सोम॑ᳪं᳭ रु॒द्रस्त्वा व॑र्त्तयतु स्व॒स्ति सोम॑सखा॒ पुन॒रेहि॑ ।। २० ।।",
     "iast": "anṷ tvā mā̱tā ma̭nyatā̱manṷ pi̱tā'nu̱ bhrātā̱ saga̱rbhyo'nu̱ sakhā̱ sayṷ̄thyaḥ |\nsā dḙvi de̱vamacche̱hīndrā̭ya̱ soma̭ᳪṃ᳭ ru̱drastvā va̭rttayatu sva̱sti soma̭sakhā̱ puna̱rehi̭ || 20 ||"

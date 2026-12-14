@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 17
+    },
     "number": 17,
     "text": "शि॒वो भू॒त्वा मह्य॑मग्ने॒ अथो॑ सीद शि॒वस्त्वम् ।\nशि॒वा: कृ॒त्वा दिश॒: सर्वा॒: स्वं योनि॑मि॒हास॑दः ।। १७ ।।",
     "iast": "śi̱vo bhū̱tvā mahya̭magne̱ atho̭ sīda śi̱vastvam |\nśi̱vā: kṛ̱tvā diśa̱: sarvā̱: svaṃ yoni̭mi̱hāsa̭daḥ || 17 ||"

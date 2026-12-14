@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 63
+    },
     "number": 63,
     "text": "ये त्वा॑ऽहि॒हत्ये॑ मघव॒न्नव॑र्ध॒न्ये शा॑म्ब॒रे ह॑रिवो॒ ये गवि॑ष्टौ ।\nये त्वा॑ नू॒नम॑नु॒मद॑न्ति॒ विप्रा॒: पिबे॑न्द्र॒ सोम॒ᳪं᳭ सग॑णो म॒रुद्भि॑: ।। ६३ ।।",
     "iast": "ye tvā̭'hi̱hatyḙ maghava̱nnava̭rdha̱nye śā̭mba̱re ha̭rivo̱ ye gavi̭ṣṭau |\nye tvā̭ nū̱nama̭nu̱mada̭nti̱ viprā̱: pibḙndra̱ soma̱ᳪṃ᳭ saga̭ṇo ma̱rudbhi̭: || 63 ||"

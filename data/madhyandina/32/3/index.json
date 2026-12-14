@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 32,
+        "mantra": 3
+    },
     "number": 3,
     "text": "न तस्य॑ प्रति॒मा अ॑स्ति॒ यस्य॒ नाम॑ म॒हद्यश॑: ।\nहि॒र॒ण्य॒ग॒र्भ इत्ये॒ष मा मा॑ हिᳪं᳭सी॒दित्ये॒षा यस्मा॒न्न जा॒त इत्ये॒ष: ।। ३ ।।",
     "iast": "na tasya̭ prati̱mā a̭sti̱ yasya̱ nāma̭ ma̱hadyaśa̭: |\nhi̱ra̱ṇya̱ga̱rbha itye̱ṣa mā mā̭ hiᳪṃ᳭sī̱ditye̱ṣā yasmā̱nna jā̱ta itye̱ṣa: || 3 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 111
+    },
     "number": 111,
     "text": "ऋ॒तावा॑नं महि॒षं वि॒श्वद॑र्शतम॒ग्निᳪं᳭ सु॒म्नाय॑ दधिरे पु॒रो जना॑: ।\nश्रुत्क॑र्णᳪं᳭ स॒प्रथ॑स्तमं त्वा गि॒रा दै॑व्यं॒ मानु॑षा यु॒गा ।। १११ ।।",
     "iast": "ṛ̱tāvā̭naṃ mahi̱ṣaṃ vi̱śvada̭rśatama̱gniᳪṃ᳭ su̱mnāya̭ dadhire pu̱ro janā̭: |\nśrutka̭rṇaᳪṃ᳭ sa̱pratha̭stamaṃ tvā gi̱rā dai̭vya̱ṃ mānṷṣā yu̱gā || 111 ||"

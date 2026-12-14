@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 10,
+        "mantra": 28
+    },
     "number": 28,
     "text": "अ॒भि॒भूर॑स्ये॒तास्ते॒ पञ्च॒ दिश॑: कल्पन्तां॒ ब्रह्मँ॒स्त्वं ब्र॒ह्माऽसि॑ सवि॒ताऽसि॑ स॒त्यप्र॑सवो॒ वरु॑णोऽसि स॒त्यौजा॒ इन्द्रो॑ऽसि॒ विशौ॑जा रु॒द्रो॒ऽसि सु॒शेव॑: । बहु॑कार॒ श्रेय॑स्कर॒ भूय॑स्क॒रेन्द्र॑स्य॒ वज्रो॑ऽसि॒ तेन॑ मे रध्य ।। २८ ।।",
     "iast": "a̱bhi̱bhūra̭sye̱tāste̱ pañca̱ diśa̭: kalpantā̱ṃ brahma̱m̐stvaṃ bra̱hmā'si̭ savi̱tā'si̭ sa̱tyapra̭savo̱ varṷṇo'si sa̱tyaujā̱ indro̭'si̱ viśaṷjā ru̱dro̱'si su̱śeva̭: | bahṷkāra̱ śreya̭skara̱ bhūya̭ska̱rendra̭sya̱ vajro̭'si̱ tena̭ me radhya || 28 ||"

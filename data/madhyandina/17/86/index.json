@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 86
+    },
     "number": 86,
     "text": "इन्द्रं॒ दैवी॒र्विशो॑ म॒रुतोऽनु॑वर्त्मानोऽभव॒न्यथेन्द्रं॒ दैवी॒र्विशो॑ म॒रुतोऽनु॑वर्त्मा॒नोऽभ॑वन् ।\nए॒वमि॒मं यज॑मानं॒ दैवी॑श्च॒ विशो॑ मानु॒षीश्चानु॑वर्त्मानो भवन्तु ।। ८६ ।।",
     "iast": "indra̱ṃ daivī̱rviśo̭ ma̱ruto'nṷvartmāno'bhava̱nyathendra̱ṃ daivī̱rviśo̭ ma̱ruto'nṷvartmā̱no'bha̭van |\ne̱vami̱maṃ yaja̭māna̱ṃ daivī̭śca̱ viśo̭ mānu̱ṣīścānṷvartmāno bhavantu || 86 ||"

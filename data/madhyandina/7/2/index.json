@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 2
+    },
     "number": 2,
     "text": "मधु॑मतीर्न॒ इष॑स्कृधि॒ यत्ते॑ सो॒मादा॑भ्यं॒ नाम॒ जागृ॑वि॒ तस्मै॑ ते सोम॒ सोमा॑य॒ स्वाहा॒ स्वाहो॒र्वन्तरि॑क्ष॒मन्वे॑मि॒ ।। २।।",
     "iast": "madhṷmatīrna̱ iṣa̭skṛdhi̱ yattḙ so̱mādā̭bhya̱ṃ nāma̱ jāgṛ̭vi̱ tasmai̭ te soma̱ somā̭ya̱ svāhā̱ svāho̱rvantari̭kṣa̱manvḙmi̱ || 2||"

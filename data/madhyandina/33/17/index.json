@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 17
+    },
     "number": 17,
     "text": "म॒हो अ॒ग्नेः स॑मिधा॒नस्य॒ शर्म॒ण्यना॑गा मि॒त्रे वरु॑णे स्व॒स्तये॑ ।\nश्रेष्ठे॑ स्याम सवि॒तुः सवी॑मनि॒ तद्दे॒वाना॒मवो॑ अ॒द्या वृ॑णीमहे ।। १७ ।।",
     "iast": "ma̱ho a̱gneḥ sa̭midhā̱nasya̱ śarma̱ṇyanā̭gā mi̱tre varṷṇe sva̱stayḙ |\nśreṣṭhḙ syāma savi̱tuḥ savī̭mani̱ tadde̱vānā̱mavo̭ a̱dyā vṛ̭ṇīmahe || 17 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 28
+    },
     "number": 28,
     "text": "अग्ने॑ व्रतपते व्र॒तम॑चारिषं॒ तद॑शकं॒ तन्मे॑ऽराधी॒दम॒हं यऽए॒वाऽस्मि सो॒ऽस्मि ॥ २८ ॥",
     "iast": "agnḙ vratapate vra̱tama̭cāriṣa̱ṃ tada̭śaka̱ṃ tanmḙ'rādhī̱dama̱haṃ ya'e̱vā'smi so̱'smi || 28 ||"

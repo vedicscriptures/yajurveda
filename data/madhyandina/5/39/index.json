@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 39
+    },
     "number": 39,
     "text": "देव॑ सवितरे॒ष ते॒ सोम॒स्तᳪं᳭ र॑क्षस्व॒ मा त्वा॑ दभन् ।\nए॒तत्त्वं दे॑व सोम दे॒वो दे॒वाँ२ उपा॑गा इ॒दम॒हं म॑नु॒ष्या॒न्त्स॒ह रा॒यस्पोषे॑ण स्वाहा॒ निर्वरु॑णस्य॒ पाशा॑न्मुच्ये ।। ३९ ।।",
     "iast": "deva̭ savitare̱ṣa te̱ soma̱staᳪṃ᳭ ra̭kṣasva̱ mā tvā̭ dabhan |\ne̱tattvaṃ dḙva soma de̱vo de̱vām̐2 upā̭gā i̱dama̱haṃ ma̭nu̱ṣyā̱ntsa̱ha rā̱yaspoṣḙṇa svāhā̱ nirvarṷṇasya̱ pāśā̭nmucye || 39 ||"

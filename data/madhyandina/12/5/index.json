@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 5
+    },
     "number": 5,
     "text": "विष्णो॒: क्रमो॑ऽसि सपत्न॒हा गा॑य॒त्रं छन्द॒ आ रो॑ह पृथि॒वीमनु॒ वि क्र॑मस्व॒\nविष्णो॒: क्रमो॑ऽस्यभिमाति॒हा त्रै॑ष्टुभं॒ छन्द॒ आ रो॑हा॒न्तरि॑क्ष॒मनु॒ वि क्र॑मस्व\nविष्णो॒: क्रमो॑ऽस्यरातीय॒तो ह॒न्ता जाग॑तं॒ छन्द॒ आ रो॑ह॒ दिव॒मनु॒ वि क्र॑मस्व\nविष्णो॒: क्रमो॑ऽसि शत्रूय॒तो ह॒न्ताऽऽनु॑ष्टुभं॒ छन्द॒ आ रो॑ह॒ दिशोऽनु॒ वि क्र॑मस्व ।। ५ ।।",
     "iast": "viṣṇo̱: kramo̭'si sapatna̱hā gā̭ya̱traṃ chanda̱ ā ro̭ha pṛthi̱vīmanu̱ vi kra̭masva̱\nviṣṇo̱: kramo̭'syabhimāti̱hā trai̭ṣṭubha̱ṃ chanda̱ ā ro̭hā̱ntari̭kṣa̱manu̱ vi kra̭masva\nviṣṇo̱: kramo̭'syarātīya̱to ha̱ntā jāga̭ta̱ṃ chanda̱ ā ro̭ha̱ diva̱manu̱ vi kra̭masva\nviṣṇo̱: kramo̭'si śatrūya̱to ha̱ntā''nṷṣṭubha̱ṃ chanda̱ ā ro̭ha̱ diśo'nu̱ vi kra̭masva || 5 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 53
+    },
     "number": 53,
     "text": "आ म॒न्द्रैरि॑न्द्र॒ हरि॑भिर्या॒हि म॒यूर॑रोमभिः ।\nमा त्वा॒ के चि॒न्नि य॑म॒न् विं ना पा॒शिनोऽति॒ धन्वे॑व॒ ताँ२ इ॑हि ।। ५३ ।।",
     "iast": "ā ma̱ndrairi̭ndra̱ hari̭bhiryā̱hi ma̱yūra̭romabhiḥ |\nmā tvā̱ ke ci̱nni ya̭ma̱n viṃ nā pā̱śino'ti̱ dhanvḙva̱ tām̐2 i̭hi || 53 ||"

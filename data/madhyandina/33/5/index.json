@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 5
+    },
     "number": 5,
     "text": "द्वे विरू॑पे चरत॒: स्वर्थे॑ अ॒न्याऽन्या॑ व॒त्समुप॑ धापयेते ।\nहरि॑र॒न्यस्यां॒ भव॑ति स्व॒धावा॑ञ्छु॒क्रो अ॒न्यस्यां॑ ददृशे सु॒वर्चा॑: ।। ५ ।।",
     "iast": "dve virṷ̄pe carata̱: svarthḙ a̱nyā'nyā̭ va̱tsamupa̭ dhāpayete |\nhari̭ra̱nyasyā̱ṃ bhava̭ti sva̱dhāvā̭ñchu̱kro a̱nyasyā̭ṃ dadṛśe su̱varcā̭: || 5 ||"

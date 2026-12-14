@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 42
+    },
     "number": 42,
     "text": "दैव्या॒ मिमा॑ना॒ मनु॑षः पुरु॒त्रा होता॑रा॒विन्द्रं॑ प्रथ॒मा सु॒वाचा॑ ।\nमू॒र्धन् य॒ज्ञस्य॒ मधु॑ना॒ दधा॑ना प्रा॒चीनं॒ ज्योति॑र्ह॒विषा॑ वृधातः ।। ४२ ।।",
     "iast": "daivyā̱ mimā̭nā̱ manṷṣaḥ puru̱trā hotā̭rā̱vindra̭ṃ pratha̱mā su̱vācā̭ |\nmū̱rdhan ya̱jñasya̱ madhṷnā̱ dadhā̭nā prā̱cīna̱ṃ jyoti̭rha̱viṣā̭ vṛdhātaḥ || 42 ||"

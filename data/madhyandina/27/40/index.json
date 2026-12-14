@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 27,
+        "mantra": 40
+    },
     "number": 40,
     "text": "कस्त्वा॑ स॒त्यो मदा॑नां॒ मᳪं᳭हि॑ष्ठो मत्स॒दन्ध॑सः ।\nदृ॒ढा चि॑दा॒रुजे॒ वसु॑ ।। ४० ।।",
     "iast": "kastvā̭ sa̱tyo madā̭nā̱ṃ maᳪṃ᳭hi̭ṣṭho matsa̱dandha̭saḥ |\ndṛ̱ḍhā ci̭dā̱ruje̱ vasṷ || 40 ||"

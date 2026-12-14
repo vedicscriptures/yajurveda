@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 96
+    },
     "number": 96,
     "text": "ओष॑धय॒: सम॑वदन्त॒ सोमे॑न स॒ह राज्ञा॑ । यस्मै॑ कृ॒णोति॑ ब्राह्म॒णस्तᳪं᳭ रा॑जन् पारयामसि ।। ९६ ।।",
     "iast": "oṣa̭dhaya̱: sama̭vadanta̱ somḙna sa̱ha rājñā̭ | yasmai̭ kṛ̱ṇoti̭ brāhma̱ṇastaᳪṃ᳭ rā̭jan pārayāmasi || 96 ||"

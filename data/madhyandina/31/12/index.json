@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 12
+    },
     "number": 12,
     "text": "च॒न्द्रमा॒ मन॑सो जा॒तश्चक्षोः॒ सूर्यो॑ अजायत ।\nश्रोत्रा॑द्वा॒युश्च॑ प्रा॒णश्च॒ मुखा॑द॒ग्निर॑जायत ।। १२ ।।",
     "iast": "ca̱ndramā̱ mana̭so jā̱taścakṣo̱ḥ sūryo̭ ajāyata |\nśrotrā̭dvā̱yuśca̭ prā̱ṇaśca̱ mukhā̭da̱gnira̭jāyata || 12 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 36
+    },
     "number": 36,
     "text": "स इ॑धा॒नो वसु॑ष्क॒विर॒ग्निरी॒डेन्यो॑ गि॒रा । रे॒वद॒स्मभ्यं॑ पुर्वणीक दीदिहि ।। ३६ ।।",
     "iast": "sa i̭dhā̱no vasṷṣka̱vira̱gnirī̱ḍenyo̭ gi̱rā | re̱vada̱smabhya̭ṃ purvaṇīka dīdihi || 36 ||"

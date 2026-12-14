@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 16
+    },
     "number": 16,
     "text": "आ॒स॒न्दी रू॒पᳪं᳭ रा॑जासन्द्यै॒ वेद्यै॑ कु॒म्भी सु॑रा॒धानी॑ । अन्त॑र उत्तरवे॒द्या रू॒पं का॑रोत॒रो भि॒षक् ।। १६ ।।",
     "iast": "ā̱sa̱ndī rū̱paᳪṃ᳭ rā̭jāsandyai̱ vedyai̭ ku̱mbhī sṷrā̱dhānī̭ | anta̭ra uttarave̱dyā rū̱paṃ kā̭rota̱ro bhi̱ṣak || 16 ||"

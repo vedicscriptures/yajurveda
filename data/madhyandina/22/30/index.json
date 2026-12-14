@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 22,
+        "mantra": 30
+    },
     "number": 30,
     "text": "अस॑वे॒ स्वाहा॒ वस॑वे॒ स्वाहा॑ वि॒भुवे॒ स्वाहा॒ विव॑स्वते॒ स्वाहा॑ गण॒श्रिये॒ स्वाहा॑ ग॒णप॑तये॒ स्वाहा॑ ऽभि॒भुवे॒ स्वाहा ऽधि॑पतये॒ स्वाहा॑ शू॒षाय॒ स्वाहा॑ सᳪं᳭स॒र्पाय॒ स्वाहा॑ च॒न्द्राय॒ स्वाहा॒ ज्योति॑षे॒ स्वाहा॑ मलिम्लु॒चाय॒ स्वाहा॒ दिवा॑ प॒तय॑ते॒ स्वाहा॑ ।। ३० ।।",
     "iast": "asa̭ve̱ svāhā̱ vasa̭ve̱ svāhā̭ vi̱bhuve̱ svāhā̱ viva̭svate̱ svāhā̭ gaṇa̱śriye̱ svāhā̭ ga̱ṇapa̭taye̱ svāhā̭ 'bhi̱bhuve̱ svāhā 'dhi̭pataye̱ svāhā̭ śū̱ṣāya̱ svāhā̭ saᳪṃ᳭sa̱rpāya̱ svāhā̭ ca̱ndrāya̱ svāhā̱ jyoti̭ṣe̱ svāhā̭ malimlu̱cāya̱ svāhā̱ divā̭ pa̱taya̭te̱ svāhā̭ || 30 ||"

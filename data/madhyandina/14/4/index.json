@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 14,
+        "mantra": 4
+    },
     "number": 4,
     "text": "पृ॒थि॒व्याः पुरी॑षम॒स्यप्सो॒ नाम॒ तां त्वा॒ विश्वे॑ अ॒भि गृ॑णन्तु दे॒वाः ।\nस्तोम॑पृष्ठा घृ॒तव॑ती॒ह सी॑द प्र॒जाव॑द॒स्मे द्रवि॒णाऽऽय॑जस्वा॒श्विना॑ऽध्व॒र्यू सा॑दयतामि॒ह त्वा॑ ।। ४ ।।",
     "iast": "pṛ̱thi̱vyāḥ purī̭ṣama̱syapso̱ nāma̱ tāṃ tvā̱ viśvḙ a̱bhi gṛ̭ṇantu de̱vāḥ |\nstoma̭pṛṣṭhā ghṛ̱tava̭tī̱ha sī̭da pra̱jāva̭da̱sme dravi̱ṇā''ya̭jasvā̱śvinā̭'dhva̱ryū sā̭dayatāmi̱ha tvā̭ || 4 ||"

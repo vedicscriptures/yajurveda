@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 66
+    },
     "number": 66,
     "text": "प्राची॒मनु॑ प्र॒दिशं॒ प्रेहि॑ वि॒द्वान॒ग्नेर॑ग्ने पुरो अ॑ग्निर्भवे॒ह ।\nविश्वा॒ आशा॒ दीद्या॑नो॒ वि भा॒ह्यूर्जं॑ नो धेहि द्वि॒पदे॒ चतु॑ष्पदे ।। ६६ ।।",
     "iast": "prācī̱manṷ pra̱diśa̱ṃ prehi̭ vi̱dvāna̱gnera̭gne puro a̭gnirbhave̱ha |\nviśvā̱ āśā̱ dīdyā̭no̱ vi bhā̱hyūrja̭ṃ no dhehi dvi̱pade̱ catṷṣpade || 66 ||"

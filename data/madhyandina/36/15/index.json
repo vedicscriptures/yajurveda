@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 36,
+        "mantra": 15
+    },
     "number": 15,
     "text": "यो व॑: शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह न॑: । उ॒श॒तीरि॑व मा॒तर॑: ।। १५ ।।",
     "iast": "yo va̭: śi̱vata̭mo̱ rasa̱stasya̭ bhājayate̱ha na̭: | u̱śa̱tīri̭va mā̱tara̭: || 15 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 48
+    },
     "number": 48,
     "text": "इ॒मा रु॒द्राय॑ त॒वसे॑ कप॒र्दिने॑ क्ष॒यद्वी॑राय॒ प्रभ॑रामहे म॒तीः ।\nयथा॒ शमस॑द्द्वि॒पदे॒ चतु॑ष्पदे॒ विश्वं॑ पु॒ष्टं ग्रामे॑ अ॒स्मिन्न॑नातु॒रम् ।। ४८ ।।",
     "iast": "i̱mā ru̱drāya̭ ta̱vasḙ kapa̱rdinḙ kṣa̱yadvī̭rāya̱ prabha̭rāmahe ma̱tīḥ |\nyathā̱ śamasa̭ddvi̱pade̱ catṷṣpade̱ viśva̭ṃ pu̱ṣṭaṃ grāmḙ a̱sminna̭nātu̱ram || 48 ||"

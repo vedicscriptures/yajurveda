@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 34
+    },
     "number": 34,
     "text": "मि॒त्रस्य॑ मा॒ चक्षु॑षेक्षध्व॒मग्न॑यः सगराः॒ सग॑रा स्थ॒ सग॑रेण॒ नाम्ना॒ रौद्रे॒णानी॑केन पा॒त मा॑ऽग्नयः पिपृ॒त मा॑ऽग्नयो गोपा॒यत॑ मा॒ नमो॑ वोऽस्तु॒ मा मा॑ हिᳪं᳭सिष्ट ।। ३४ ।।",
     "iast": "mi̱trasya̭ mā̱ cakṣṷṣekṣadhva̱magna̭yaḥ sagarā̱ḥ saga̭rā stha̱ saga̭reṇa̱ nāmnā̱ raudre̱ṇānī̭kena pā̱ta mā̭'gnayaḥ pipṛ̱ta mā̭'gnayo gopā̱yata̭ mā̱ namo̭ vo'stu̱ mā mā̭ hiᳪṃ᳭siṣṭa || 34 ||"

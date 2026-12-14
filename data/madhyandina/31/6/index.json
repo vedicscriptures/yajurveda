@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 6
+    },
     "number": 6,
     "text": "तस्मा॑द्य॒ज्ञात्स॑र्व॒हुत॒: सम्भृ॑तं पृषदा॒ज्यम् ।\nप॒शूँस्ताँश्च॑क्रे वाय॒व्या॒नार॒ण्या ग्रा॒म्याश्च॒ ये ।। ६ ।।",
     "iast": "tasmā̭dya̱jñātsa̭rva̱huta̱: sambhṛ̭taṃ pṛṣadā̱jyam |\npa̱śūm̐stām̐śca̭kre vāya̱vyā̱nāra̱ṇyā grā̱myāśca̱ ye || 6 ||"

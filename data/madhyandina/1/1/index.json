@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 1,
+        "mantra": 1
+    },
     "number": 1,
     "text": "हरिः ॐ । इ॒षे त्वो॒र्जे त्वा॑ वा॒यव॑ स्थ दे॒वो व॑: सवि॒ता प्रार्प॑यतु॒ श्रेष्ठ॑तमाय॒ कर्म॑ण॒ आप्या॑यध्वमघ्न्या॒ इन्द्रा॑य भा॒गं प्र॒जाव॑तीरनमी॒वा अ॑य॒क्ष्मा मा व॑स्ते॒न ई॑शत॒ माघश॑ᳪं᳭सो ध्रु॒वा अ॒स्मिन् गोप॑तौ स्यात ब॒ह्वीर्यज॑मानस्य प॒शून्पा॑हि ।। १।।",
     "iast": "hariḥ oṃ | i̱ṣe tvo̱rje tvā̭ vā̱yava̭ stha de̱vo va̭: savi̱tā prārpa̭yatu̱ śreṣṭha̭tamāya̱ karma̭ṇa̱ āpyā̭yadhvamaghnyā̱ indrā̭ya bhā̱gaṃ pra̱jāva̭tīranamī̱vā a̭ya̱kṣmā mā va̭ste̱na ī̭śata̱ māghaśa̭ᳪṃ᳭so dhru̱vā a̱smin gopa̭tau syāta ba̱hvīryaja̭mānasya pa̱śūnpā̭hi || 1||"

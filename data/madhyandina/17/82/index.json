@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 82
+    },
     "number": 82,
     "text": "ऋ॒तश्च॑ स॒त्यश्च॑ ध्रु॒वश्च॑ ध॒रुण॑श्च ।\nध॒र्ता च॑ विध॒र्ता च॑ विधार॒यः ।। ८२ ।।",
     "iast": "ṛ̱taśca̭ sa̱tyaśca̭ dhru̱vaśca̭ dha̱ruṇa̭śca |\ndha̱rtā ca̭ vidha̱rtā ca̭ vidhāra̱yaḥ || 82 ||"

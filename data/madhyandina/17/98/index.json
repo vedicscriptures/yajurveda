@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 98
+    },
     "number": 98,
     "text": "अ॒भ्य॒र्षत सुष्टु॒तिं गव्य॑मा॒जिम॒स्मासु॑ भ॒द्रा द्रवि॑णानि धत्त ।\nइ॒मं य॒ज्ञं न॑यत दे॒वता॑ नो घृ॒तस्य॒ धारा॒ मधु॑मत्पवन्ते ।। ९८ ।।",
     "iast": "a̱bhya̱rṣata suṣṭu̱tiṃ gavya̭mā̱jima̱smāsṷ bha̱drā dravi̭ṇāni dhatta |\ni̱maṃ ya̱jñaṃ na̭yata de̱vatā̭ no ghṛ̱tasya̱ dhārā̱ madhṷmatpavante || 98 ||"

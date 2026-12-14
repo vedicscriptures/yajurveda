@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 91
+    },
     "number": 91,
     "text": "अ॒व॒पत॑न्तीरवदन्दि॒व ओष॑धय॒स्परि॑ । यं जी॒वम॒श्नवा॑महै॒ न स रि॑ष्याति॒ पूरु॑षः ।। ९१ ।।",
     "iast": "a̱va̱pata̭ntīravadandi̱va oṣa̭dhaya̱spari̭ | yaṃ jī̱vama̱śnavā̭mahai̱ na sa ri̭ṣyāti̱ pūrṷṣaḥ || 91 ||"

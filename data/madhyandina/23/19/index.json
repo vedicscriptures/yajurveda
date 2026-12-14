@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 19
+    },
     "number": 19,
     "text": "ग॒णानां॑ त्वा ग॒णप॑तिᳪं᳭ हवामहे प्रि॒याणां॑ त्वा प्रि॒यप॑तिᳪं᳭ हवामहे नि॒धीनां॑ त्वा॑ निधि॒पति॑ᳪं᳭ हवामहे वसो मम ।\nआहम॑जानि गर्भ॒धमा त्वम॑जासि गर्भ॒धम् ।। १९ ।।",
     "iast": "ga̱ṇānā̭ṃ tvā ga̱ṇapa̭tiᳪṃ᳭ havāmahe pri̱yāṇā̭ṃ tvā pri̱yapa̭tiᳪṃ᳭ havāmahe ni̱dhīnā̭ṃ tvā̭ nidhi̱pati̭ᳪṃ᳭ havāmahe vaso mama |\nāhama̭jāni garbha̱dhamā tvama̭jāsi garbha̱dham || 19 ||"

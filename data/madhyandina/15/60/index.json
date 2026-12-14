@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 60
+    },
     "number": 60,
     "text": "ता अ॑स्य॒ सूद॑दोहस॒: सोम॑ᳪं᳭ श्रीणन्ति॒ पृश्न॑यः । जन्म॑न्दे॒वानां॒ विश॑स्त्रि॒ष्वारो॑च॒ने दि॒वः ।। ६० ।।",
     "iast": "tā a̭sya̱ sūda̭dohasa̱: soma̭ᳪṃ᳭ śrīṇanti̱ pṛśna̭yaḥ | janma̭nde̱vānā̱ṃ viśa̭stri̱ṣvāro̭ca̱ne di̱vaḥ || 60 ||"

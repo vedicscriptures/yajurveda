@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 14
+    },
     "number": 14,
     "text": "ए॒षा ते॑ अग्ने स॒मित्तया॒ वर्ध॑स्व॒ चा च॑ प्यायस्व । व॒र्धि॒षी॒महि॑ च व॒यमा च॑ प्यासिषीमहि ।\nअग्ने॑ वाजजि॒द्वाजं॑ त्वा ससृ॒वाᳪं᳭सं॑ वाज॒जित॒ᳪं᳭ सम्मा॑र्ज्मि ।। १४।।",
     "iast": "e̱ṣā tḙ agne sa̱mittayā̱ vardha̭sva̱ cā ca̭ pyāyasva | va̱rdhi̱ṣī̱mahi̭ ca va̱yamā ca̭ pyāsiṣīmahi |\nagnḙ vājaji̱dvāja̭ṃ tvā sasṛ̱vāᳪṃ᳭sa̭ṃ vāja̱jita̱ᳪṃ᳭ sammā̭rjmi || 14||"

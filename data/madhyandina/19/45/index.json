@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 45
+    },
     "number": 45,
     "text": "ये स॑मा॒नाः सम॑नसः पि॒तरो॑ यम॒राज्ये॑ । तेषाँ॑ल्लो॒कः स्व॒धा नमो॑ य॒ज्ञो दे॒वेषु॑ कल्पताम् ।। ४५ ।।",
     "iast": "ye sa̭mā̱nāḥ sama̭nasaḥ pi̱taro̭ yama̱rājyḙ | teṣā̭m̐llo̱kaḥ sva̱dhā namo̭ ya̱jño de̱veṣṷ kalpatām || 45 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 53
+    },
     "number": 53,
     "text": "मि॒त्रः स॒ᳪं᳭सृज्य॑ पृथि॒वीं भूमिं॑ च॒ ज्योति॑षा स॒ह ।\nसुजा॑तं जा॒तवे॑दसमय॒क्ष्माय॑ त्वा॒ सᳪं᳭ सृ॑जामि प्र॒जाभ्य॑: ।। ५३ ।।",
     "iast": "mi̱traḥ sa̱ᳪṃ᳭sṛjya̭ pṛthi̱vīṃ bhūmi̭ṃ ca̱ jyoti̭ṣā sa̱ha |\nsujā̭taṃ jā̱tavḙdasamaya̱kṣmāya̭ tvā̱ saᳪṃ᳭ sṛ̭jāmi pra̱jābhya̭: || 53 ||"

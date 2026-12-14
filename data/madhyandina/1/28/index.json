@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 1,
+        "mantra": 28
+    },
     "number": 28,
     "text": "पु॒रा क्रू॒रस्य॑ वि॒सृपो॑ विरप्शिन्नुदा॒दाय॑ पृथि॒वीं जी॒वदा॑नुम् ।\nयामैरयँश्च॒न्द्रम॑सि स्व॒धाभि॒स्तामु॒ धीरा॑सो अनु॒दिश्य॑ यजन्ते ।\nप्रोक्ष॑णी॒रासा॑दय द्वि॑ष॒तो व॒धो॒ऽसि ।। २८ ।।",
     "iast": "pu̱rā krū̱rasya̭ vi̱sṛpo̭ virapśinnudā̱dāya̭ pṛthi̱vīṃ jī̱vadā̭num |\nyāmairayam̐śca̱ndrama̭si sva̱dhābhi̱stāmu̱ dhīrā̭so anu̱diśya̭ yajante |\nprokṣa̭ṇī̱rāsā̭daya dvi̭ṣa̱to va̱dho̱'si || 28 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 27,
+        "mantra": 39
+    },
     "number": 39,
     "text": "कया॑ नश्चि॒त्र आभु॑वदू॒ती स॒दावृ॑ध॒: सखा॑ ।\nकया॒ शचि॑ष्ठया वृ॒ता ।। ३९ ।।",
     "iast": "kayā̭ naści̱tra ābhṷvadū̱tī sa̱dāvṛ̭dha̱: sakhā̭ |\nkayā̱ śaci̭ṣṭhayā vṛ̱tā || 39 ||"

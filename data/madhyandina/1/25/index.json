@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 1,
+        "mantra": 25
+    },
     "number": 25,
     "text": "पृथि॑वि देवयज॒न्योष॑ध्यास्ते॒ मूलं॒ मा हि॑ᳪं᳭सिषं व्र॒जं ग॑च्छ गो॒ष्ठानं॒ वर्ष॑तु ते॒ द्यौर्ब॑धा॒न दे॑व सवितः पर॒मस्यां॑ पृथि॒व्याᳪं᳭ श॒तेन॒ पाशै॒र्योऽस्मान्द्वेष्टि॒ यं च॑ व॒यं द्वि॒ष्मस्तमतो॒ मा मौ॑क् ।। २५।।",
     "iast": "pṛthi̭vi devayaja̱nyoṣa̭dhyāste̱ mūla̱ṃ mā hi̭ᳪṃ᳭siṣaṃ vra̱jaṃ ga̭ccha go̱ṣṭhāna̱ṃ varṣa̭tu te̱ dyaurba̭dhā̱na dḙva savitaḥ para̱masyā̭ṃ pṛthi̱vyāᳪṃ᳭ śa̱tena̱ pāśai̱ryo'smāndveṣṭi̱ yaṃ ca̭ va̱yaṃ dvi̱ṣmastamato̱ mā maṷk || 25||"

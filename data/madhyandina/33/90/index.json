@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 90
+    },
     "number": 90,
     "text": "च॒न्द्रमा॑ अ॒प्स्वन्तरा सु॑प॒र्णो धा॑वते दि॒वि ।\nर॒यिं पि॒शङ्गं॑ बहु॒लं पु॑रु॒स्पृह॒ᳪं᳭ हरि॑रेति॒ कनि॑क्रदत् ।। ९० ।।",
     "iast": "ca̱ndramā̭ a̱psvantarā sṷpa̱rṇo dhā̭vate di̱vi |\nra̱yiṃ pi̱śaṅga̭ṃ bahu̱laṃ pṷru̱spṛha̱ᳪṃ᳭ hari̭reti̱ kani̭kradat || 90 ||"

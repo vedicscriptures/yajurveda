@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 33
+    },
     "number": 33,
     "text": "आध॑त्त पितरो॒ गर्भं॑ कुमा॒रं पुष्क॑रस्रजम् । यथे॒ह पुरु॒षोऽस॑त् ।। ३३।।",
     "iast": "ādha̭tta pitaro̱ garbha̭ṃ kumā̱raṃ puṣka̭rasrajam | yathe̱ha puru̱ṣo'sa̭t || 33||"

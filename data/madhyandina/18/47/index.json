@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 47
+    },
     "number": 47,
     "text": "या वो॑ दे॒वाः सूर्ये॒ रुचो॒ गोष्वश्वे॑षु॒ या रुच॑: ।\nइन्द्रा॑ग्नी॒ ताभि॒: सर्वा॑भी॒ रुचं॑ नो धत्त बृहस्पते ।। ४७ ।।",
     "iast": "yā vo̭ de̱vāḥ sūrye̱ ruco̱ goṣvaśvḙṣu̱ yā ruca̭: |\nindrā̭gnī̱ tābhi̱: sarvā̭bhī̱ ruca̭ṃ no dhatta bṛhaspate || 47 ||"

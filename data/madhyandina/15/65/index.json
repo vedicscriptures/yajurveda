@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 65
+    },
     "number": 65,
     "text": "स॒हस्र॑स्य प्र॒माऽसि॑ स॒हस्र॑स्य प्रति॒माऽसि॑ स॒हस्र॑स्यो॒न्माऽसि॑ साह॒स्रो॒ऽसि स॒हस्रा॑य त्वा ।। ६५ ।।",
     "iast": "sa̱hasra̭sya pra̱mā'si̭ sa̱hasra̭sya prati̱mā'si̭ sa̱hasra̭syo̱nmā'si̭ sāha̱sro̱'si sa̱hasrā̭ya tvā || 65 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 72
+    },
     "number": 72,
     "text": "वै॒श्वा॒न॒रो न॑ ऊ॒तय॒ आ प्र या॑तु परा॒वत॑: । अ॒ग्निर्न॑: सुष्टु॒तीरुप॑ ।। ७२ ।।",
     "iast": "vai̱śvā̱na̱ro na̭ ū̱taya̱ ā pra yā̭tu parā̱vata̭: | a̱gnirna̭: suṣṭu̱tīrupa̭ || 72 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 116
+    },
     "number": 116,
     "text": "तुभ्यं॒ ता अ॑ङ्गिरस्तम॒ विश्वा॑: सुक्षि॒तय॒: पृथ॑क् । अग्ने॒ कामा॑य येमिरे ।। ११६ ।।",
     "iast": "tubhya̱ṃ tā a̭ṅgirastama̱ viśvā̭: sukṣi̱taya̱: pṛtha̭k | agne̱ kāmā̭ya yemire || 116 ||"

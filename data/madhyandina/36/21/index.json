@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 36,
+        "mantra": 21
+    },
     "number": 21,
     "text": "नम॑स्ते अस्तु वि॒द्युते॒ नम॑स्ते स्तनयि॒त्नवे॑ । नम॑स्ते भगवन्नस्तु॒ यत॒: स्व॒: स॒मीह॑से ।। २१ ।।",
     "iast": "nama̭ste astu vi̱dyute̱ nama̭ste stanayi̱tnavḙ | nama̭ste bhagavannastu̱ yata̱: sva̱: sa̱mīha̭se || 21 ||"

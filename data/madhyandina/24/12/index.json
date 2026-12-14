@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 12
+    },
     "number": 12,
     "text": "त्र्यव॑यो गाय॒त्र्यै पञ्चा॑वयस्त्रि॒ष्टुभे॑ दित्य॒वाहो॒ जग॑त्यै त्रिव॒त्सा अ॑नु॒ष्टुभे॑ तुर्य॒वाह॑ उ॒ष्णिहे॑ ।। १२ ।।",
     "iast": "tryava̭yo gāya̱tryai pañcā̭vayastri̱ṣṭubhḙ ditya̱vāho̱ jaga̭tyai triva̱tsā a̭nu̱ṣṭubhḙ turya̱vāha̭ u̱ṣṇihḙ || 12 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 40,
+        "mantra": 12
+    },
     "number": 12,
     "text": "अ॒न्धं तम॒: प्रवि॑शन्ति॒ येऽवि॑द्यामु॒पास॑ते ।\nततो॒ भूय॑ इव॒ ते तमो॒ य उ॑ वि॒द्याया॑ᳪं᳭ र॒ताः ।। १२ ।।",
     "iast": "a̱ndhaṃ tama̱: pravi̭śanti̱ ye'vi̭dyāmu̱pāsa̭te |\ntato̱ bhūya̭ iva̱ te tamo̱ ya ṷ vi̱dyāyā̭ᳪṃ᳭ ra̱tāḥ || 12 ||"

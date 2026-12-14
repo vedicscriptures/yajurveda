@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 24
+    },
     "number": 24,
     "text": "ग्री॒ष्मेण॑ ऋ॒तुना॑ दे॒वा रु॒द्राः प॑ञ्चद॒शे स्तु॒ताः ।\nबृ॒ह॒ता यश॑सा॒ बल॑ᳪं᳭ ह॒विरिन्द्रे॒ वयो॑ दधुः ।। २४ ।।",
     "iast": "grī̱ṣmeṇa̭ ṛ̱tunā̭ de̱vā ru̱drāḥ pa̭ñcada̱śe stu̱tāḥ |\nbṛ̱ha̱tā yaśa̭sā̱ bala̭ᳪṃ᳭ ha̱virindre̱ vayo̭ dadhuḥ || 24 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 65
+    },
     "number": 65,
     "text": "यं ते॑ दे॒वी निरृ॑तिराब॒बन्ध॒ पाशं॑ ग्री॒वास्व॑विचृ॒त्यम् ।\nतं ते॒ वि ष्या॒म्यायु॑षो॒ न मध्या॒दथै॒तं पि॒तुम॑द्धि॒ प्रसू॑तः । नमो॒ भूत्यै॒ येदं च॒कार॑ ।। ६५ ।।",
     "iast": "yaṃ tḙ de̱vī nirṛ̭tirāba̱bandha̱ pāśa̭ṃ grī̱vāsva̭vicṛ̱tyam |\ntaṃ te̱ vi ṣyā̱myāyṷṣo̱ na madhyā̱dathai̱taṃ pi̱tuma̭ddhi̱ prasṷ̄taḥ | namo̱ bhūtyai̱ yedaṃ ca̱kāra̭ || 65 ||"

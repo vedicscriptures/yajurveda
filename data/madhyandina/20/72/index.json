@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 72
+    },
     "number": 72,
     "text": "वरु॑णः क्ष॒त्रमि॑न्द्रि॒यं भगे॑न सवि॒ता श्रिय॑म् ।\nसु॒त्रामा॒ यश॑सा॒ बलं॒ दधा॑ना य॒ज्ञमा॑शत ।। ७२ ।।",
     "iast": "varṷṇaḥ kṣa̱trami̭ndri̱yaṃ bhagḙna savi̱tā śriya̭m |\nsu̱trāmā̱ yaśa̭sā̱ bala̱ṃ dadhā̭nā ya̱jñamā̭śata || 72 ||"

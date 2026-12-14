@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 19
+    },
     "number": 19,
     "text": "आ॒क्रम्य॑ वाजिन् पृथि॒वीम॒ग्निमि॑च्छ रु॒चा त्वम् । भूम्या॑ वृ॒त्वाय॑ नो ब्रूहि॒ यत॒: खने॑म॒ तं व॒यम् ।। १९ ।।",
     "iast": "ā̱kramya̭ vājin pṛthi̱vīma̱gnimi̭ccha ru̱cā tvam | bhūmyā̭ vṛ̱tvāya̭ no brūhi̱ yata̱: khanḙma̱ taṃ va̱yam || 19 ||"

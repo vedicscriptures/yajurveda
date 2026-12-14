@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 12
+    },
     "number": 12,
     "text": "समि॑द्धो अ॒ग्निः स॒मिधा॒ सुस॑मिद्धो॒ वरे॑ण्यः ।\nगा॒य॒त्री छन्द॑ इन्द्रि॒यं त्र्यविर्गौ॒र्वयो॑ दधुः ।। १२ ।।",
     "iast": "sami̭ddho a̱gniḥ sa̱midhā̱ susa̭middho̱ varḙṇyaḥ |\ngā̱ya̱trī chanda̭ indri̱yaṃ tryavirgau̱rvayo̭ dadhuḥ || 12 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 61
+    },
     "number": 61,
     "text": "उद्बु॑ध्यस्वाग्ने॒ प्रति॑ जागृहि॒ त्वमि॑ष्टापू॒र्ते सᳪं᳭ सृ॑जेथाम॒यं च॑ ।\nअ॒स्मिन्त्स॒धस्थे॒ अध्युत्त॑रस्मि॒न्विश्वे॑ देवा॒ यज॑मानाश्च सीदत ।। ६१ ।।",
     "iast": "udbṷdhyasvāgne̱ prati̭ jāgṛhi̱ tvami̭ṣṭāpū̱rte saᳪṃ᳭ sṛ̭jethāma̱yaṃ ca̭ |\na̱smintsa̱dhasthe̱ adhyutta̭rasmi̱nviśvḙ devā̱ yaja̭mānāśca sīdata || 61 ||"

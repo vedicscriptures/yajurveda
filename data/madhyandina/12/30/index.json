@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 30
+    },
     "number": 30,
     "text": "स॒मिधा॒ऽग्निं दु॑वस्यत घृ॒तैर्बो॑धय॒ताति॑थिम् । आऽस्मि॑न् हव्या जु॑होतन ।। ३० ।।",
     "iast": "sa̱midhā̱'gniṃ dṷvasyata ghṛ̱tairbo̭dhaya̱tāti̭thim | ā'smi̭n havyā jṷhotana || 30 ||"

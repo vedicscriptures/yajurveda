@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 82
+    },
     "number": 82,
     "text": "न यत्परो॒ नान्त॑र आद॒धर्ष॑द्वृषण्वसू ।\nदु॒:शᳪं᳭सो॒ मर्त्यो॑ रि॒पुः ।। ८२ ।।",
     "iast": "na yatparo̱ nānta̭ra āda̱dharṣa̭dvṛṣaṇvasū |\ndu̱:śaᳪṃ᳭so̱ martyo̭ ri̱puḥ || 82 ||"

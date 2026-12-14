@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 75
+    },
     "number": 75,
     "text": "अन्ना॑त्परि॒स्रुतो॒ रसं॒ ब्रह्म॑णा॒ व्य॑पिबत् क्ष॒त्रं पय॒: सोमं॑ प्र॒जाप॑तिः ।\nऋ॒तेन॑ स॒त्यमि॑न्द्रि॒यं वि॒पान॑ᳪं᳭ शु॒क्रमन्ध॑स॒ इन्द्र॑स्येन्द्रि॒यमि॒दं पयो॒ऽमृतं॒ मधु॑ ।। ७५ ।।",
     "iast": "annā̭tpari̱sruto̱ rasa̱ṃ brahma̭ṇā̱ vya̭pibat kṣa̱traṃ paya̱: soma̭ṃ pra̱jāpa̭tiḥ |\nṛ̱tena̭ sa̱tyami̭ndri̱yaṃ vi̱pāna̭ᳪṃ᳭ śu̱kramandha̭sa̱ indra̭syendri̱yami̱daṃ payo̱'mṛta̱ṃ madhṷ || 75 ||"

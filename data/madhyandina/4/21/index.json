@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 4,
+        "mantra": 21
+    },
     "number": 21,
     "text": "वस्व्य॒स्यदि॑तिरस्यादि॒त्यासि॑ रु॒द्रासि॑ च॒न्द्रासि॑ । बृह॒स्पति॑ष्ट्वा सु॒म्ने र॑म्णातु रु॒द्रो वसु॑भि॒रा च॑के ।। २१ ।।",
     "iast": "vasvya̱syadi̭tirasyādi̱tyāsi̭ ru̱drāsi̭ ca̱ndrāsi̭ | bṛha̱spati̭ṣṭvā su̱mne ra̭mṇātu ru̱dro vasṷbhi̱rā ca̭ke || 21 ||"

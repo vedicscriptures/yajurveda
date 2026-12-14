@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 7
+    },
     "number": 7,
     "text": "तस्मा॑द्य॒ज्ञात् स॑र्व॒हुत॒ ऋच॒: सामा॑नि जज्ञिरे ।\nछन्दा॑ᳪं᳭सि जज्ञिरे॒ तस्मा॒द्यजु॒स्तस्मा॑दजायत ।। ७ ।।",
     "iast": "tasmā̭dya̱jñāt sa̭rva̱huta̱ ṛca̱: sāmā̭ni jajñire |\nchandā̭ᳪṃ᳭si jajñire̱ tasmā̱dyaju̱stasmā̭dajāyata || 7 ||"

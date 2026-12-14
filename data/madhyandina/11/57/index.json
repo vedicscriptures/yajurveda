@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 57
+    },
     "number": 57,
     "text": "उ॒खां कृ॑णोतु॒ शक्त्या॑ बा॒हुभ्या॒मदि॑तिर्धि॒या । मा॒ता पु॒त्रं यथो॒पस्थे॒ साऽग्निं बि॑भर्तु॒ गर्भ॒ आ । म॒खस्य॒ शिरो॑ऽसि ।। ५७ ।।",
     "iast": "u̱khāṃ kṛ̭ṇotu̱ śaktyā̭ bā̱hubhyā̱madi̭tirdhi̱yā | mā̱tā pu̱traṃ yatho̱pasthe̱ sā'gniṃ bi̭bhartu̱ garbha̱ ā | ma̱khasya̱ śiro̭'si || 57 ||"

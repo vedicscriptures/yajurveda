@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 81
+    },
     "number": 81,
     "text": "अ॒श्वा॒व॒तीᳪं᳭ सो॑माव॒तीमू॒र्जय॑न्ती॒मुदो॑जसम् । आऽवि॑त्सि॒ सर्वा॒ ओष॑धीर॒स्मा अ॑रि॒ष्टता॑तये ।। ८१ ।।",
     "iast": "a̱śvā̱va̱tīᳪṃ᳭ so̭māva̱tīmū̱rjaya̭ntī̱mudo̭jasam | ā'vi̭tsi̱ sarvā̱ oṣa̭dhīra̱smā a̭ri̱ṣṭatā̭taye || 81 ||"

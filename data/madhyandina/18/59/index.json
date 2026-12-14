@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 59
+    },
     "number": 59,
     "text": "ए॒तᳪं᳭ स॑धस्थं॒ परि॑ ते ददामि॒ यमा॒वहा॑च्छेव॒धिं जा॒तवे॑दाः ।\nअ॒न्वा॒ग॒न्ता य॒ज्ञप॑तिर्वो॒ अत्र॒ तᳪं᳭ स्म॑ जानीत पर॒मे व्यो॑मन् ।। ५९ ।।",
     "iast": "e̱taᳪṃ᳭ sa̭dhastha̱ṃ pari̭ te dadāmi̱ yamā̱vahā̭ccheva̱dhiṃ jā̱tavḙdāḥ |\na̱nvā̱ga̱ntā ya̱jñapa̭tirvo̱ atra̱ taᳪṃ᳭ sma̭ jānīta para̱me vyo̭man || 59 ||"

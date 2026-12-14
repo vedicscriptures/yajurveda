@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 87
+    },
     "number": 87,
     "text": "सा॒कं य॑क्ष्म॒ प्र प॑त॒ चाषे॑ण किकिदी॒विना॑ । सा॒कं वात॑स्य॒ ध्राज्या॑ सा॒कं न॑श्य नि॒हाक॑या ।। ८७ ।।",
     "iast": "sā̱kaṃ ya̭kṣma̱ pra pa̭ta̱ cāṣḙṇa kikidī̱vinā̭ | sā̱kaṃ vāta̭sya̱ dhrājyā̭ sā̱kaṃ na̭śya ni̱hāka̭yā || 87 ||"

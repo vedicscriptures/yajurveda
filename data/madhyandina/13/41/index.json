@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 13,
+        "mantra": 41
+    },
     "number": 41,
     "text": "आ॒दि॒त्यं गर्भं॒ पय॑सा॒ सम॑ङ्धि स॒हस्र॑स्य प्रति॒मां वि॒श्वरू॑पम् ।\nपरि॑वृङ्धि॒ हर॑सा॒ माऽभिम॑ᳪं᳭स्थाः श॒तायु॑षं कृणुहि ची॒यमा॑नः ।। ४१ ।।",
     "iast": "ā̱di̱tyaṃ garbha̱ṃ paya̭sā̱ sama̭ṅdhi sa̱hasra̭sya prati̱māṃ vi̱śvarṷ̄pam |\npari̭vṛṅdhi̱ hara̭sā̱ mā'bhima̭ᳪṃ᳭sthāḥ śa̱tāyṷṣaṃ kṛṇuhi cī̱yamā̭naḥ || 41 ||"

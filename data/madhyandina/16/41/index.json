@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 41
+    },
     "number": 41,
     "text": "नम॑: शम्भ॒वाय॑ च मयोभ॒वाय॑ च॒ नम॑: शङ्क॒राय॑ च मयस्क॒राय॑ च॒ नम॑: शि॒वाय॑ च शि॒वत॑राय च ।। ४१ ।।",
     "iast": "nama̭: śambha̱vāya̭ ca mayobha̱vāya̭ ca̱ nama̭: śaṅka̱rāya̭ ca mayaska̱rāya̭ ca̱ nama̭: śi̱vāya̭ ca śi̱vata̭rāya ca || 41 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 39
+    },
     "number": 39,
     "text": "पु॒नन्तु॑ मा देवज॒ना॑: पु॒नन्तु॒ मन॑सा॒ धिय॑: । पु॒नन्तु॒ विश्वा॑ भू॒तानि॒ जात॑वेदः पुनी॒हि मा॑ ।। ३९ ।।",
     "iast": "pu̱nantṷ mā devaja̱nā̭: pu̱nantu̱ mana̭sā̱ dhiya̭: | pu̱nantu̱ viśvā̭ bhū̱tāni̱ jāta̭vedaḥ punī̱hi mā̭ || 39 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 22
+    },
     "number": 22,
     "text": "संब॒र्हिर॑ङ्क्ताᳪं᳭ ह॒विषा॑ घृ॒तेन॒ समा॑दि॒त्यैर्वसु॑भि॒: सम्म॒रुद्भि॑: ।\nसमिन्द्रो॑ वि॒श्वदे॑वेभिरङ्क्तां दि॒व्यं नभो॑ गच्छतु॒ यत् स्वाहा॑ ।। २२ ।।",
     "iast": "saṃba̱rhira̭ṅktāᳪṃ᳭ ha̱viṣā̭ ghṛ̱tena̱ samā̭di̱tyairvasṷbhi̱: samma̱rudbhi̭: |\nsamindro̭ vi̱śvadḙvebhiraṅktāṃ di̱vyaṃ nabho̭ gacchatu̱ yat svāhā̭ || 22 ||"

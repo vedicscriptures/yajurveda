@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 42
+    },
     "number": 42,
     "text": "अत्य॒न्याँ२ अगां॒ नान्याँ२ उपा॑गाम॒र्वाक् त्वा॒ परे॒भ्योऽवि॑दं प॒रोऽव॑रेभ्यः ।\nतं त्वा॑ जुषामहे देव वनस्पते देवय॒ज्यायै॑ दे॒वास्त्वा॑ देवय॒ज्यायै॑ जुषन्तां॒ विष्ण॑वे त्वा ।\nओष॑धे॒ त्राय॑स्व स्वधि॑ते॒ मैन॑ᳪं᳭ हिᳪं᳭सीः ।। ४२ ।।",
     "iast": "atya̱nyām̐2 agā̱ṃ nānyām̐2 upā̭gāma̱rvāk tvā̱ pare̱bhyo'vi̭daṃ pa̱ro'va̭rebhyaḥ |\ntaṃ tvā̭ juṣāmahe deva vanaspate devaya̱jyāyai̭ de̱vāstvā̭ devaya̱jyāyai̭ juṣantā̱ṃ viṣṇa̭ve tvā |\noṣa̭dhe̱ trāya̭sva svadhi̭te̱ maina̭ᳪṃ᳭ hiᳪṃ᳭sīḥ || 42 ||"

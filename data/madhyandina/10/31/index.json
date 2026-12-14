@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 10,
+        "mantra": 31
+    },
     "number": 31,
     "text": "अ॒श्विभ्यां॑ पच्यस्व॒ सर॑स्वत्यै पच्य॒स्वेन्द्रा॑य सु॒त्राम्णे॑ पच्यस्व ।\nवा॒युः पू॒तः प॒वित्रे॑ण प्र॒त्यङ्सोमो॒ अति॑स्रुतः । इन्द्र॑स्य॒ युज्य॒: सखा॑ ।। ३१ ।।",
     "iast": "a̱śvibhyā̭ṃ pacyasva̱ sara̭svatyai pacya̱svendrā̭ya su̱trāmṇḙ pacyasva |\nvā̱yuḥ pū̱taḥ pa̱vitrḙṇa pra̱tyaṅsomo̱ ati̭srutaḥ | indra̭sya̱ yujya̱: sakhā̭ || 31 ||"

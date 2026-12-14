@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 6,
+        "mantra": 4
+    },
     "number": 4,
     "text": "विष्णो॒: कर्मा॑णि पश्यत॒ यतो॑ व्र॒तानि॑ पस्प॒शे । इन्द्र॑स्य॒ युज्य॒: सखा॑ ।। ४ ।।",
     "iast": "viṣṇo̱: karmā̭ṇi paśyata̱ yato̭ vra̱tāni̭ paspa̱śe | indra̭sya̱ yujya̱: sakhā̭ || 4 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 9,
+        "mantra": 28
+    },
     "number": 28,
     "text": "अग्ने॒ अच्छा॑ वदे॒ह न॒: प्रति॑ नः सु॒मना॑ भव । प्र नो॑ यच्छ सहस्रजि॒त्त्वᳪं᳭ हि ध॑न॒दा असि॒ स्वाहा॑ ।। २८ ।।",
     "iast": "agne̱ acchā̭ vade̱ha na̱: prati̭ naḥ su̱manā̭ bhava | pra no̭ yaccha sahasraji̱ttvaᳪṃ᳭ hi dha̭na̱dā asi̱ svāhā̭ || 28 ||"

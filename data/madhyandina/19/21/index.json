@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 21
+    },
     "number": 21,
     "text": "धा॒नाः क॑र॒म्भः सक्त॑वः परीवा॒पः पयो॒ दधि॑ । सोम॑स्य रू॒पᳪं᳭ ह॒विष॑ आ॒मिक्षा॒ वाजि॑नं॒ मधु॑ ।। २१ ।।",
     "iast": "dhā̱nāḥ ka̭ra̱mbhaḥ sakta̭vaḥ parīvā̱paḥ payo̱ dadhi̭ | soma̭sya rū̱paᳪṃ᳭ ha̱viṣa̭ ā̱mikṣā̱ vāji̭na̱ṃ madhṷ || 21 ||"

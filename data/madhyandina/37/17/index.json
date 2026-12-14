@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 37,
+        "mantra": 17
+    },
     "number": 17,
     "text": "अप॑श्यं गो॒पामनि॑पद्यमान॒मा च॒ परा॑ च प॒थिभि॒श्चर॑न्तम् ।\nस स॒ध्रीची॒: स विषू॑ची॒र्वसा॑न॒ आव॑रीवर्त्ति॒ भुव॑नेष्व॒न्तः ।। १७ ।।",
     "iast": "apa̭śyaṃ go̱pāmani̭padyamāna̱mā ca̱ parā̭ ca pa̱thibhi̱ścara̭ntam |\nsa sa̱dhrīcī̱: sa viṣṷ̄cī̱rvasā̭na̱ āva̭rīvartti̱ bhuva̭neṣva̱ntaḥ || 17 ||"

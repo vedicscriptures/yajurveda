@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 79
+    },
     "number": 79,
     "text": "अहा॑व्यग्ने ह॒विरा॒स्ये॒ ते स्रु॒ची॒व घृ॒तं च॒म्वी॒व॒ सोम॑: ।\nवा॒ज॒सनि॑ᳪं᳭ र॒यिम॒स्मे सु॒वीरं॑ प्रश॒स्तं धे॑हि य॒शसं॑ बृ॒हन्त॑म् ।। ७९ ।।",
     "iast": "ahā̭vyagne ha̱virā̱sye̱ te sru̱cī̱va ghṛ̱taṃ ca̱mvī̱va̱ soma̭: |\nvā̱ja̱sani̭ᳪṃ᳭ ra̱yima̱sme su̱vīra̭ṃ praśa̱staṃ dhḙhi ya̱śasa̭ṃ bṛ̱hanta̭m || 79 ||"

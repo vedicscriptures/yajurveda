@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 45
+    },
     "number": 45,
     "text": "इ॒न्द्र॒वा॒यू बृह॒स्पतिं॑ मि॒त्राग्निं पू॒षणं भग॑म् । आ॒दि॒त्यान् मारु॑तं ग॒णम् ।। ४५ ।।",
     "iast": "i̱ndra̱vā̱yū bṛha̱spati̭ṃ mi̱trāgniṃ pū̱ṣaṇaṃ bhaga̭m | ā̱di̱tyān mārṷtaṃ ga̱ṇam || 45 ||"

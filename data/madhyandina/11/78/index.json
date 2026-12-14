@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 78
+    },
     "number": 78,
     "text": "दᳪं᳭ष्ट्रा॑भ्यां म॒लिम्लू॒ञ्जम्भ्यै॒स्तस्क॑राँ२ उ॒त ।\nहनु॑भ्याᳪं᳭ स्ते॒नान् भ॑गव॒स्ताँस्त्वं खा॑द॒ सुखा॑दितान् ।। ७८ ।।",
     "iast": "daᳪṃ᳭ṣṭrā̭bhyāṃ ma̱limlū̱ñjambhyai̱staska̭rām̐2 u̱ta |\nhanṷbhyāᳪṃ᳭ ste̱nān bha̭gava̱stām̐stvaṃ khā̭da̱ sukhā̭ditān || 78 ||"

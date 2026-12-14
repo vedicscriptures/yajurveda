@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 1
+    },
     "number": 1,
     "text": "कृष्णो॑ऽस्याखरे॒ष्ठोऽग्नये॑ त्वा॒ जुष्टं॒ प्रोक्षा॑मि॒ वेदि॑रसि ब॒र्हिषे॑ त्वा॒ जुष्टां॒ प्रोक्षा॑मि ब॒र्हिर॑सि स्रु॒ग्भ्यस्त्वा॒ जुष्टं॒ प्रोक्षा॑मि ।। १ ।।",
     "iast": "kṛṣṇo̭'syākhare̱ṣṭho'gnayḙ tvā̱ juṣṭa̱ṃ prokṣā̭mi̱ vedi̭rasi ba̱rhiṣḙ tvā̱ juṣṭā̱ṃ prokṣā̭mi ba̱rhira̭si sru̱gbhyastvā̱ juṣṭa̱ṃ prokṣā̭mi || 1 ||"

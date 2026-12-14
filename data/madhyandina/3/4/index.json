@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उप॑ त्वाऽग्ने ह॒विष्म॑तीर्घृ॒ताची॑र्यन्तु हर्यत । जु॒षस्व॑ स॒मिधो॒ मम॑ ।। ४ ।।",
     "iast": "upa̭ tvā'gne ha̱viṣma̭tīrghṛ̱tācī̭ryantu haryata | ju̱ṣasva̭ sa̱midho̱ mama̭ || 4 ||"

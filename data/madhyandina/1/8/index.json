@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 1,
+        "mantra": 8
+    },
     "number": 8,
     "text": "धूर॑सि॒ धूर्व॒ धूर्व॑न्तं॒ धूर्व॒ तं यो॒ऽस्मान्धूर्व॑ति॒ तं धू॑र्व॒ यं व॒यं धूर्वा॑मः ।\nदे॒वाना॑मसि॒ वह्नि॑तम॒ᳪं᳭ सस्नि॑तमं॒ पप्रि॑तमं॒ जुष्ट॑तमं देव॒हूत॑मम् ।। ८ ।।",
     "iast": "dhūra̭si̱ dhūrva̱ dhūrva̭nta̱ṃ dhūrva̱ taṃ yo̱'smāndhūrva̭ti̱ taṃ dhṷ̄rva̱ yaṃ va̱yaṃ dhūrvā̭maḥ |\nde̱vānā̭masi̱ vahni̭tama̱ᳪṃ᳭ sasni̭tama̱ṃ papri̭tama̱ṃ juṣṭa̭tamaṃ deva̱hūta̭mam || 8 ||"

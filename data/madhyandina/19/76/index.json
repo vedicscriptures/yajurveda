@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 76
+    },
     "number": 76,
     "text": "रेतो॒ मूत्रं॒ वि ज॑हाति॒ योनिं॑ प्रवि॒शदि॑न्द्र॒यिम् । गर्भो॑ ज॒रायु॒णाऽऽवृ॑त॒ उल्बं॑ जहाति॒ जन्म॑ना ।\nऋ॒तेन॑ स॒त्यमि॑न्द्रि॒यं वि॒पान॑ᳪं᳭ शु॒क्रमन्ध॑स॒ इन्द्र॑स्येन्द्रि॒यमि॒दं पयो॒ऽमृतं॒ मधु॑ ।। ७६ ।।",
     "iast": "reto̱ mūtra̱ṃ vi ja̭hāti̱ yoni̭ṃ pravi̱śadi̭ndra̱yim | garbho̭ ja̱rāyu̱ṇā''vṛ̭ta̱ ulba̭ṃ jahāti̱ janma̭nā |\nṛ̱tena̭ sa̱tyami̭ndri̱yaṃ vi̱pāna̭ᳪṃ᳭ śu̱kramandha̭sa̱ indra̭syendri̱yami̱daṃ payo̱'mṛta̱ṃ madhṷ || 76 ||"

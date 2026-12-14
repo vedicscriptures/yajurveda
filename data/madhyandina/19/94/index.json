@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 94
+    },
     "number": 94,
     "text": "सर॑स्वती॒ योन्यां॒ गर्भ॑म॒न्तर॒श्विभ्यां॒ पत्नी॒ सुकृ॑तं बिभर्ति ।\nअ॒पाᳪं᳭ रसे॑न॒ वरु॑णो॒ न साम्नेन्द्र॑ᳪं᳭ श्रि॒यै ज॒नय॑न्न॒प्सु राजा॑ ।। ९४ ।।",
     "iast": "sara̭svatī̱ yonyā̱ṃ garbha̭ma̱ntara̱śvibhyā̱ṃ patnī̱ sukṛ̭taṃ bibharti |\na̱pāᳪṃ᳭ rasḙna̱ varṷṇo̱ na sāmnendra̭ᳪṃ᳭ śri̱yai ja̱naya̭nna̱psu rājā̭ || 94 ||"

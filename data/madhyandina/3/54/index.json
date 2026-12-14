@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 54
+    },
     "number": 54,
     "text": "आ न॑ एतु॒ मन॒: पुन॒: क्रत्वे॒ दक्षा॑य जी॒वसे॑ । ज्योक् च॒ सूर्यं॑ दृ॒शे ।। ५४ ।।",
     "iast": "ā na̭ etu̱ mana̱: puna̱: kratve̱ dakṣā̭ya jī̱vasḙ | jyok ca̱ sūrya̭ṃ dṛ̱śe || 54 ||"

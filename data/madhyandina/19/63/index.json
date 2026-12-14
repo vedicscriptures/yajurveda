@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 63
+    },
     "number": 63,
     "text": "आसी॑नासो अरु॒णीना॑मु॒पस्थे॑ र॒यिं ध॑त्त दा॒शुषे॒ मर्त्या॑य ।\nपु॒त्रेभ्य॑: पितर॒स्तस्य॒ वस्व॒: प्र य॑च्छत॒ त इ॒होर्जं॑ दधात ।। ६३ ।।",
     "iast": "āsī̭nāso aru̱ṇīnā̭mu̱pasthḙ ra̱yiṃ dha̭tta dā̱śuṣe̱ martyā̭ya |\npu̱trebhya̭: pitara̱stasya̱ vasva̱: pra ya̭cchata̱ ta i̱horja̭ṃ dadhāta || 63 ||"

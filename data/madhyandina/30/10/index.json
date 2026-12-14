@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 30,
+        "mantra": 10
+    },
     "number": 10,
     "text": "उ॒त्सा॒देभ्य॑: कु॒ब्जं प्र॒मुदे॑ वाम॒नं द्वा॒र्भ्यः स्रा॒मᳪं᳭ स्वप्ना॑या॒न्धमध॑र्माय बधि॒रं प॒वित्रा॑य भि॒षजं॑ प्र॒ज्ञाना॑य नक्षत्रद॒र्शमा॑शि॒क्षायै॑ प्र॒श्निन॑मुपशि॒क्षाया॑ अभिप्र॒श्निनं॑ म॒र्यादा॑यै प्रश्नविवा॒कम् ।। १० ।।",
     "iast": "u̱tsā̱debhya̭: ku̱bjaṃ pra̱mudḙ vāma̱naṃ dvā̱rbhyaḥ srā̱maᳪṃ᳭ svapnā̭yā̱ndhamadha̭rmāya badhi̱raṃ pa̱vitrā̭ya bhi̱ṣaja̭ṃ pra̱jñānā̭ya nakṣatrada̱rśamā̭śi̱kṣāyai̭ pra̱śnina̭mupaśi̱kṣāyā̭ abhipra̱śnina̭ṃ ma̱ryādā̭yai praśnavivā̱kam || 10 ||"

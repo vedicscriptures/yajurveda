@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 101
+    },
     "number": 101,
     "text": "त्वमु॑त्त॒मास्यो॑षधे॒ तव॑ वृ॒क्षा उप॑स्तयः । उप॑स्तिरस्तु॒ सोऽस्माकं॒ यो अ॒स्माँ२ ऽअ॑भि॒दास॑ति ।। १०१ ।।",
     "iast": "tvamṷtta̱māsyo̭ṣadhe̱ tava̭ vṛ̱kṣā upa̭stayaḥ | upa̭stirastu̱ so'smāka̱ṃ yo a̱smām̐2 'a̭bhi̱dāsa̭ti || 101 ||"

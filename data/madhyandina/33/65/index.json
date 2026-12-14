@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 65
+    },
     "number": 65,
     "text": "आ तू न॑ इन्द्र वृत्रहन्न॒स्माक॑म॒र्धमा ग॑हि । म॒हान्म॒हीभि॑रू॒तिभि॑: ।। ६५ ।।",
     "iast": "ā tū na̭ indra vṛtrahanna̱smāka̭ma̱rdhamā ga̭hi | ma̱hānma̱hībhi̭rū̱tibhi̭: || 65 ||"

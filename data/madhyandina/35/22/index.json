@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 35,
+        "mantra": 22
+    },
     "number": 22,
     "text": "अ॒स्मात्त्वमधि॑ जा॒तो॒ऽसि॒ त्वद॒यं जा॑यतां॒ पुन॑: । अ॒सौ स्व॒र्गाय॑ लो॒काय॒ स्वाहा॑ ।। २२ ।।",
     "iast": "a̱smāttvamadhi̭ jā̱to̱'si̱ tvada̱yaṃ jā̭yatā̱ṃ puna̭: | a̱sau sva̱rgāya̭ lo̱kāya̱ svāhā̭ || 22 ||"

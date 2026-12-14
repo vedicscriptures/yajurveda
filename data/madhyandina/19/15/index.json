@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 15
+    },
     "number": 15,
     "text": "सोम॑स्य रू॒पं क्री॒तस्य॑ परि॒स्रुत्परि॑षिच्यते । अ॒श्विभ्यां॑ दु॒ग्धं भे॑ष॒जमिन्द्रा॑यै॒न्द्रᳪं᳭ सर॑स्वत्या ।। १५ ।।",
     "iast": "soma̭sya rū̱paṃ krī̱tasya̭ pari̱srutpari̭ṣicyate | a̱śvibhyā̭ṃ du̱gdhaṃ bhḙṣa̱jamindrā̭yai̱ndraᳪṃ᳭ sara̭svatyā || 15 ||"

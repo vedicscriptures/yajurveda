@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 27,
+        "mantra": 30
+    },
     "number": 30,
     "text": "वायो॑ शु॒क्रो अ॑यामि ते॒ मध्वो॒ अग्रं॒ दिवि॑ष्टिषु ।\nआ या॑हि॒ सोम॑पीतये स्पा॒र्हो दे॑व नि॒युत्व॑ता ।। ३० ।।",
     "iast": "vāyo̭ śu̱kro a̭yāmi te̱ madhvo̱ agra̱ṃ divi̭ṣṭiṣu |\nā yā̭hi̱ soma̭pītaye spā̱rho dḙva ni̱yutva̭tā || 30 ||"

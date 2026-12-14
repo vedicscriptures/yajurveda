@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 47
+    },
     "number": 47,
     "text": "आ ना॑सत्या त्रि॒भिरे॑काद॒शैरि॒ह दे॒वेभि॑र्यातं मधु॒पेय॑मश्विना ।\nप्रायु॒स्तारि॑ष्टं॒ नी रपा॑ᳪं᳭सि मृक्षत॒ᳪं᳭ सेध॑तं॒ द्वेषो॒ भव॑तᳪं᳭ सचा॒भुवा॑ ।। ४७ ।।",
     "iast": "ā nā̭satyā tri̱bhirḙkāda̱śairi̱ha de̱vebhi̭ryātaṃ madhu̱peya̭maśvinā |\nprāyu̱stāri̭ṣṭa̱ṃ nī rapā̭ᳪṃ᳭si mṛkṣata̱ᳪṃ᳭ sedha̭ta̱ṃ dveṣo̱ bhava̭taᳪṃ᳭ sacā̱bhuvā̭ || 47 ||"

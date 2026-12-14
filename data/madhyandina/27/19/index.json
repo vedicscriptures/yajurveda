@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 27,
+        "mantra": 19
+    },
     "number": 19,
     "text": "ति॒स्रो दे॒वीर्ब॒र्हिरेदᳪं᳭ स॑द॒न्त्विडा॒ सर॑स्वती॒ भार॑ती ।\nम॒ही गृ॑णा॒ना ।। १९ ।।",
     "iast": "ti̱sro de̱vīrba̱rhiredaᳪṃ᳭ sa̭da̱ntviḍā̱ sara̭svatī̱ bhāra̭tī |\nma̱hī gṛ̭ṇā̱nā || 19 ||"

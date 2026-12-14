@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 41
+    },
     "number": 41,
     "text": "पूष॒न् तव॑ व्र॒ते व॒यं न रि॑ष्येम॒ कदा॑ च॒न । स्तो॒तार॑स्त इ॒ह स्म॑सि ।। ४१ ।।",
     "iast": "pūṣa̱n tava̭ vra̱te va̱yaṃ na ri̭ṣyema̱ kadā̭ ca̱na | sto̱tāra̭sta i̱ha sma̭si || 41 ||"

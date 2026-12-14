@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 55
+    },
     "number": 55,
     "text": "प्र वा॒युमच्छा॑ बृह॒ती म॑नी॒षा बृ॒हद्र॑यिं वि॒श्ववा॑रᳪं᳭ रथ॒प्राम् ।\nद्यु॒तद्या॑मा नि॒युत॒: पत्य॑मानः क॒विः क॒विमि॑यक्षसि प्रयज्यो ।। ५५ ।।",
     "iast": "pra vā̱yumacchā̭ bṛha̱tī ma̭nī̱ṣā bṛ̱hadra̭yiṃ vi̱śvavā̭raᳪṃ᳭ ratha̱prām |\ndyu̱tadyā̭mā ni̱yuta̱: patya̭mānaḥ ka̱viḥ ka̱vimi̭yakṣasi prayajyo || 55 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 35
+    },
     "number": 35,
     "text": "ज्योति॑रसि वि॒श्वरू॑पं॒ विश्वे॑षां दे॒वाना॑ᳪं᳭ स॒मित् । त्वᳪं᳭ सो॑म तनू॒कृद्भ्यो॒ द्वेषो॑भ्यो॒ऽन्यकृ॑तेभ्य उ॒रु य॒न्तासि॒ वरू॑थ॒ᳪं᳭ स्वाहा॑ जुषा॒णो अ॒प्तुराज्य॑स्य वेतु॒ स्वाहा॑ ।। ३५ ।।",
     "iast": "jyoti̭rasi vi̱śvarṷ̄pa̱ṃ viśvḙṣāṃ de̱vānā̭ᳪṃ᳭ sa̱mit | tvaᳪṃ᳭ so̭ma tanū̱kṛdbhyo̱ dveṣo̭bhyo̱'nyakṛ̭tebhya u̱ru ya̱ntāsi̱ varṷ̄tha̱ᳪṃ᳭ svāhā̭ juṣā̱ṇo a̱pturājya̭sya vetu̱ svāhā̭ || 35 ||"

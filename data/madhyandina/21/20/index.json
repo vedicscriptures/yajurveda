@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 20
+    },
     "number": 20,
     "text": "त्वष्टा॑ तु॒रीपो॒ अद्भु॑त इन्द्रा॒ग्नी पु॑ष्टि॒वर्ध॑ना ।\nद्विप॑दा॒ छन्द॑ इन्द्रि॒यमु॒क्षा गौ॒र्न वयो॑ दधुः ।। २० ।।",
     "iast": "tvaṣṭā̭ tu̱rīpo̱ adbhṷta indrā̱gnī pṷṣṭi̱vardha̭nā |\ndvipa̭dā̱ chanda̭ indri̱yamu̱kṣā gau̱rna vayo̭ dadhuḥ || 20 ||"

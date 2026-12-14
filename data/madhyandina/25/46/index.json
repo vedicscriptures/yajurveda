@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 25,
+        "mantra": 46
+    },
     "number": 46,
     "text": "इ॒मा नु कं॒ भुव॑ना सीषधा॒मेन्द्र॑श्च॒ विश्वे॑ च दे॒वाः ।\nआ॒दि॒त्यैरिन्द्र॒: सग॑णो म॒रुद्भि॑र॒स्मभ्यं॑ भेष॒जा क॑रत् ।\nय॒ज्ञं च॑ नस्त॒न्वं॒ च प्र॒जां चा॑दित्यै॒रिन्द्र॑: स॒ह सी॑षधाति ।। ४६ ।।",
     "iast": "i̱mā nu ka̱ṃ bhuva̭nā sīṣadhā̱mendra̭śca̱ viśvḙ ca de̱vāḥ |\nā̱di̱tyairindra̱: saga̭ṇo ma̱rudbhi̭ra̱smabhya̭ṃ bheṣa̱jā ka̭rat |\nya̱jñaṃ ca̭ nasta̱nva̱ṃ ca pra̱jāṃ cā̭dityai̱rindra̭: sa̱ha sī̭ṣadhāti || 46 ||"

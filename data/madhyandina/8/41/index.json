@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 41
+    },
     "number": 41,
     "text": "उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तव॑: । दृ॒शे विश्वा॑य॒ सूर्य॑म् ।\nउ॒प॒या॒मगृ॑हीतोऽसि॒ सूर्या॑य त्वा भ्रा॒जायै॒ष ते॒ योनि॒: सूर्या॑य त्वा भ्रा॒जाय॑ ।। ४१ ।।",
     "iast": "udu̱ tyaṃ jā̱tavḙdasaṃ de̱vaṃ va̭hanti ke̱tava̭: | dṛ̱śe viśvā̭ya̱ sūrya̭m |\nu̱pa̱yā̱magṛ̭hīto'si̱ sūryā̭ya tvā bhrā̱jāyai̱ṣa te̱ yoni̱: sūryā̭ya tvā bhrā̱jāya̭ || 41 ||"

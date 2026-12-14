@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 41
+    },
     "number": 41,
     "text": "स॒ह र॒य्या नि व॑र्त॒स्वाग्ने॒ पिन्व॑स्व॒ धार॑या । वि॒श्वप्स्न्या॑ वि॒श्वत॒स्परि॑ ।। ४१ ।।",
     "iast": "sa̱ha ra̱yyā ni va̭rta̱svāgne̱ pinva̭sva̱ dhāra̭yā | vi̱śvapsnyā̭ vi̱śvata̱spari̭ || 41 ||"

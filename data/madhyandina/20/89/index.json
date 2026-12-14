@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 89
+    },
     "number": 89,
     "text": "इन्द्रा या॑हि॒ तूतु॑जान॒ उप॒ ब्रह्मा॑णि हरिवः ।\nसु॒ते द॑धिष्व न॒श्चन॑: ।। ८९ ।।",
     "iast": "indrā yā̭hi̱ tūtṷjāna̱ upa̱ brahmā̭ṇi harivaḥ |\nsu̱te da̭dhiṣva na̱ścana̭: || 89 ||"

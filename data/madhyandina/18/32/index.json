@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 32
+    },
     "number": 32,
     "text": "वाजो॑ नः स॒प्त प्र॒दिश॒श्चत॑स्रो वा परा॒वत॑: । वाजो॑ नो॒ विश्वै॑र्दे॒वैर्धन॑सातावि॒हाव॑तु ।। ३२ ।।",
     "iast": "vājo̭ naḥ sa̱pta pra̱diśa̱ścata̭sro vā parā̱vata̭: | vājo̭ no̱ viśvai̭rde̱vairdhana̭sātāvi̱hāva̭tu || 32 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 36,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यन्मे॑ छि॒द्रं चक्षु॑षो॒ हृद॑यस्य॒ मन॑सो॒ वाति॑तृण्णं॒ बृह॒स्पति॑र्मे॒ तद्द॑धातु ।\nशं नो॑ भवतु॒ भुव॑नस्य॒ यस्पति॑: ।। २ ।।",
     "iast": "yanmḙ chi̱draṃ cakṣṷṣo̱ hṛda̭yasya̱ mana̭so̱ vāti̭tṛṇṇa̱ṃ bṛha̱spati̭rme̱ tadda̭dhātu |\nśaṃ no̭ bhavatu̱ bhuva̭nasya̱ yaspati̭: || 2 ||"

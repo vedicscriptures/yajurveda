@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 37
+    },
     "number": 37,
     "mantra_count": 21
 }

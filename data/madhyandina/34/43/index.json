@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 43
+    },
     "number": 43,
     "text": "त्रीणि॑ प॒दा वि च॑क्रमे॒ विष्णु॑र्गो॒पा अदा॑भ्यः । अतो॒ धर्मा॑णि धा॒रय॑न् ।। ४३ ।। ।",
     "iast": "trīṇi̭ pa̱dā vi ca̭krame̱ viṣṇṷrgo̱pā adā̭bhyaḥ | ato̱ dharmā̭ṇi dhā̱raya̭n || 43 || |"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 26
+    },
     "number": 26,
     "text": "भूम्या॑ आ॒खूनाल॑भते॒ऽन्तरि॑क्षाय पा॒ङ्क्त्रान्दि॒वे कशा॑न्दि॒ग्भ्यो न॑कु॒लान्बभ्रु॑कानवान्तरदि॒शाभ्य॑: ।। २६ ।।",
     "iast": "bhūmyā̭ ā̱khūnāla̭bhate̱'ntari̭kṣāya pā̱ṅktrāndi̱ve kaśā̭ndi̱gbhyo na̭ku̱lānbabhrṷkānavāntaradi̱śābhya̭: || 26 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 25
+    },
     "number": 25,
     "text": "चक्षु॑षः पि॒ता मन॑सा॒ हि धीरो॑ घृ॒तमे॑ने अजन॒न्नम्न॑माने ।\nय॒देदन्ता॒ अद॑दृहन्त॒ पूर्व॒ आदिद् द्यावा॑पृथि॒वी अ॑प्रथेताम् ।। २५ ।।",
     "iast": "cakṣṷṣaḥ pi̱tā mana̭sā̱ hi dhīro̭ ghṛ̱tamḙne ajana̱nnamna̭māne |\nya̱dedantā̱ ada̭dṛhanta̱ pūrva̱ ādid dyāvā̭pṛthi̱vī a̭prathetām || 25 ||"

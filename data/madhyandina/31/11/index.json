@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 11
+    },
     "number": 11,
     "text": "ब्रा॒ह्म॒णो॒ऽस्य॒ मुख॑मासीद्बा॒हू रा॑ज॒न्य॒: कृ॒तः ।\nऊ॒रू तद॑स्य॒ यद्वै॑श्यः प॒द्भ्याᳪं᳭ शू॒द्रो अ॑जायत ।। ११ ।।",
     "iast": "brā̱hma̱ṇo̱'sya̱ mukha̭māsīdbā̱hū rā̭ja̱nya̱: kṛ̱taḥ |\nū̱rū tada̭sya̱ yadvai̭śyaḥ pa̱dbhyāᳪṃ᳭ śū̱dro a̭jāyata || 11 ||"

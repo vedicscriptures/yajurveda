@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 28,
+        "mantra": 22
+    },
     "number": 22,
     "text": "दे॒वो अ॒ग्निः स्वि॑ष्ट॒कृद्दे॒वमिन्द्र॑मवर्धयत् ।\nस्वि॑ष्टं कु॒र्वन्त्स्वि॑ष्ट॒कृत्स्वि॑ष्टम॒द्य क॑रोतु नो वसु॒वने॑ वसु॒धेय॑स्य वेतु॒ यज॑ ।। २२ ।।",
     "iast": "de̱vo a̱gniḥ svi̭ṣṭa̱kṛdde̱vamindra̭mavardhayat |\nsvi̭ṣṭaṃ ku̱rvantsvi̭ṣṭa̱kṛtsvi̭ṣṭama̱dya ka̭rotu no vasu̱vanḙ vasu̱dheya̭sya vetu̱ yaja̭ || 22 ||"

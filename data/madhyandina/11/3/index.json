@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यु॒क्त्वाय॑ सवि॒ता दे॒वान्त्स्व॑र्य॒तो धि॒या दिव॑म् । बृ॒हज्ज्योति॑: करिष्य॒तः स॑वि॒ता प्रसु॑वाति॒ तान् ।। ३ ।।",
     "iast": "yu̱ktvāya̭ savi̱tā de̱vāntsva̭rya̱to dhi̱yā diva̭m | bṛ̱hajjyoti̭: kariṣya̱taḥ sa̭vi̱tā prasṷvāti̱ tān || 3 ||"

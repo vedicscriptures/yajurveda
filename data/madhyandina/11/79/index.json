@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 79
+    },
     "number": 79,
     "text": "ये जने॑षु म॒लिम्ल॑वः स्ते॒नास॒स्तस्क॑रा॒ वने॑ । ये कक्षे॑ष्वघा॒यव॒स्ताँस्ते॑ दधामि॒ जम्भ॑योः ।। ७९ ।।",
     "iast": "ye janḙṣu ma̱limla̭vaḥ ste̱nāsa̱staska̭rā̱ vanḙ | ye kakṣḙṣvaghā̱yava̱stām̐stḙ dadhāmi̱ jambha̭yoḥ || 79 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 55
+    },
     "number": 55,
     "text": "विश्व॑स्य मू॒र्धन्नधि॑ तिष्ठसि श्रि॒तः स॑मु॒द्रे ते॒ हृद॑यम॒प्स्वायु॑र॒पो द॑त्तोद॒धिं भि॑न्त ।\nदि॒वस्प॒र्जन्या॑द॒न्तरि॑क्षात्पृथि॒व्यास्ततो॑ नो॒ वृष्ट्या॑व ।। ५५ ।।",
     "iast": "viśva̭sya mū̱rdhannadhi̭ tiṣṭhasi śri̱taḥ sa̭mu̱dre te̱ hṛda̭yama̱psvāyṷra̱po da̭ttoda̱dhiṃ bhi̭nta |\ndi̱vaspa̱rjanyā̭da̱ntari̭kṣātpṛthi̱vyāstato̭ no̱ vṛṣṭyā̭va || 55 ||"

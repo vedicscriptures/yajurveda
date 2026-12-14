@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 10,
+        "mantra": 25
+    },
     "number": 25,
     "text": "इय॑द॒स्यायु॑र॒स्यायु॒र्मयि॑ धेहि॒ युङ्ङ॑सि॒ वर्चो॑ऽसि॒ वर्चो॒ मयि॑ धे॒ह्यूर्ग॒स्यूर्जं॒ मयि॑ धेहि ।।\nइन्द्र॑स्य वां वीर्य॒कृतो॑ बा॒हू अ॑भ्यु॒पाव॑हरामि ।। २५ ।।",
     "iast": "iya̭da̱syāyṷra̱syāyu̱rmayi̭ dhehi̱ yuṅṅa̭si̱ varco̭'si̱ varco̱ mayi̭ dhe̱hyūrga̱syūrja̱ṃ mayi̭ dhehi ||\nindra̭sya vāṃ vīrya̱kṛto̭ bā̱hū a̭bhyu̱pāva̭harāmi || 25 ||"

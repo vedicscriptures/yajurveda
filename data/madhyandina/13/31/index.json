@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 13,
+        "mantra": 31
+    },
     "number": 31,
     "text": "त्रीन्त्स॑मु॒द्रान्त्सम॑सृपत् स्व॒र्गान॒पां पति॑र्वृष॒भ इष्ट॑कानाम् ।\nपुरी॑षं॒ वसा॑नः सुकृ॒तस्य॑ लो॒के तत्र॑ गच्छ॒ यत्र॒ पूर्वे॒ परे॑ताः ।। ३१ ।।",
     "iast": "trīntsa̭mu̱drāntsama̭sṛpat sva̱rgāna̱pāṃ pati̭rvṛṣa̱bha iṣṭa̭kānām |\npurī̭ṣa̱ṃ vasā̭naḥ sukṛ̱tasya̭ lo̱ke tatra̭ gaccha̱ yatra̱ pūrve̱ parḙtāḥ || 31 ||"

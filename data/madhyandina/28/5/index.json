@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 28,
+        "mantra": 5
+    },
     "number": 5,
     "text": "होता॑ यक्ष॒दोजो॒ न वी॒र्यᳪं᳭ सहो॒ द्वार॒ इन्द्र॑मवर्धयन् ।\nसुप्रा॒य॒णा अ॒स्मिन्य॒ज्ञे वि श्र॑यन्तामृता॒वृधो॒ द्वार॒ इन्द्रा॑य मी॒ढुषे॒ व्यन्त्वाज्य॑स्य॒ होत॒र्यज॑ ।। ५ ।।",
     "iast": "hotā̭ yakṣa̱dojo̱ na vī̱ryaᳪṃ᳭ saho̱ dvāra̱ indra̭mavardhayan |\nsuprā̱ya̱ṇā a̱sminya̱jñe vi śra̭yantāmṛtā̱vṛdho̱ dvāra̱ indrā̭ya mī̱ḍhuṣe̱ vyantvājya̭sya̱ hota̱ryaja̭ || 5 ||"

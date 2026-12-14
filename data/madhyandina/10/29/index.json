@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 10,
+        "mantra": 29
+    },
     "number": 29,
     "text": "अ॒ग्निः पृ॒थुर्धर्म॑ण॒स्पति॑र्जुषा॒णो अ॒ग्निः पृ॒थुर्धर्म॑ण॒स्पति॒राज्य॑स्य वेतु॒ स्वाहा॑ स्वाहा॑कृता॒: सूर्य॑स्य र॒श्मिभि॑र्यतध्वᳪं᳭ सजा॒तानां॑ मध्य॒मेष्ठ्या॑य ।। २९ ।।",
     "iast": "a̱gniḥ pṛ̱thurdharma̭ṇa̱spati̭rjuṣā̱ṇo a̱gniḥ pṛ̱thurdharma̭ṇa̱spati̱rājya̭sya vetu̱ svāhā̭ svāhā̭kṛtā̱: sūrya̭sya ra̱śmibhi̭ryatadhvaᳪṃ᳭ sajā̱tānā̭ṃ madhya̱meṣṭhyā̭ya || 29 ||"

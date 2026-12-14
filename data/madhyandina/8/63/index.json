@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 63
+    },
     "number": 63,
     "text": "आ प॑वस्व॒ हिर॑ण्यव॒दश्व॑वत्सोम वी॒रव॑त् । वाजं॒ गोम॑न्त॒मा भ॑र॒ स्वाहा॑ ।। ६३ ।।",
     "iast": "ā pa̭vasva̱ hira̭ṇyava̱daśva̭vatsoma vī̱rava̭t | vāja̱ṃ goma̭nta̱mā bha̭ra̱ svāhā̭ || 63 ||"

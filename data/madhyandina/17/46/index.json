@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 46
+    },
     "number": 46,
     "text": "प्रेता॒ जय॑ता नर॒ इन्द्रो॑ व॒: शर्म॑ यच्छतु ।\nउ॒ग्रा व॑: सन्तु बा॒हवो॑ऽनाधृ॒ष्या यथाऽस॑थ ।। ४६ ।।",
     "iast": "pretā̱ jaya̭tā nara̱ indro̭ va̱: śarma̭ yacchatu |\nu̱grā va̭: santu bā̱havo̭'nādhṛ̱ṣyā yathā'sa̭tha || 46 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 35
+    },
     "number": 35,
     "text": "इन्द्र॑ मरुत्व इ॒ह पा॑हि॒ सोमं॒ यथा॑ शार्या॒ते अपि॑बः सु॒तस्य॑ ।\nतव॒ प्रणी॑ती॒ तव॑ शूर॒ शर्म॒न्ना वि॑वासन्ति क॒वय॑: सुय॒ज्ञाः ।\nउ॒प॒या॒मगृ॑हीतो॒ऽसीन्द्रा॑य त्वा म॒रुत्व॑त ए॒ष ते॒ योनि॒रिन्द्रा॑य त्वा म॒रुत्व॑ते ।। ३५ ।।",
     "iast": "indra̭ marutva i̱ha pā̭hi̱ soma̱ṃ yathā̭ śāryā̱te api̭baḥ su̱tasya̭ |\ntava̱ praṇī̭tī̱ tava̭ śūra̱ śarma̱nnā vi̭vāsanti ka̱vaya̭: suya̱jñāḥ |\nu̱pa̱yā̱magṛ̭hīto̱'sīndrā̭ya tvā ma̱rutva̭ta e̱ṣa te̱ yoni̱rindrā̭ya tvā ma̱rutva̭te || 35 ||"

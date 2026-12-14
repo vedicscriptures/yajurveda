@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 22
+    },
     "number": 22,
     "text": "स॒ᳪं᳭हि॒तासि॑ विश्वरू॒प्यू॒र्जामावि॑श गौप॒त्येन॑ । उप॑ त्वाग्ने दि॒वेदि॑वे॒ दोषा॑वस्तर्द्धि॒या व॒यम् ।\nनमो॒ भर॑न्त॒ एम॑सि ।। २२ ।।",
     "iast": "sa̱ᳪṃ᳭hi̱tāsi̭ viśvarū̱pyū̱rjāmāvi̭śa gaupa̱tyena̭ | upa̭ tvāgne di̱vedi̭ve̱ doṣā̭vastarddhi̱yā va̱yam |\nnamo̱ bhara̭nta̱ ema̭si || 22 ||"

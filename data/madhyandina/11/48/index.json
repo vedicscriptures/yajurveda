@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 48
+    },
     "number": 48,
     "text": "ओष॑धय॒: प्रति॑गृभ्णीत॒ पुष्प॑वतीः सुपिप्प॒लाः । अ॒यं वो॒ गर्भ॑ ऋ॒त्विय॑: प्र॒त्नᳪं᳭ स॒धस्थ॒माऽस॑दत् ।। ४८ ।।",
     "iast": "oṣa̭dhaya̱: prati̭gṛbhṇīta̱ puṣpa̭vatīḥ supippa̱lāḥ | a̱yaṃ vo̱ garbha̭ ṛ̱tviya̭: pra̱tnaᳪṃ᳭ sa̱dhastha̱mā'sa̭dat || 48 ||"

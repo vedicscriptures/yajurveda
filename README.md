@@ -23,6 +23,8 @@ curl -fsSL https://vedicscriptures.github.io/yajurveda/madhyandina/1/1/
 
 `data/madhyandina/<adhyaya>/index.json` contains one adhyaya’s metadata. Each mantra is stored in its own `<mantra>/index.json` under that adhyaya.
 
+The `reference` identifies Yajurveda, the Madhyandina recension and the adhyaya and mantra numbers applicable to the record.
+
 ## Source and license
 
 _Vājasaneyi Saṃhitā_, Mādhyaṃdina recension. [Dataset license](LICENSE) · [Transcription notice](NOTICE.md)

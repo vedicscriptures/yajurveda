@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 9,
+        "mantra": 8
+    },
     "number": 8,
     "text": "वात॑रᳪं᳭हा भव वाजिन्यु॒ज्यमा॑न॒ इन्द्र॑स्येव॒ दक्षि॑णः श्रि॒यैधि॑ ।\nयु॒ञ्जन्तु॑ त्वा म॒रुतो॑ विश्व॒वेद॑स॒ आ ते॒ त्वष्टा॑ प॒त्सु ज॒वं द॑धातु ।। ८ ।।",
     "iast": "vāta̭raᳪṃ᳭hā bhava vājinyu̱jyamā̭na̱ indra̭syeva̱ dakṣi̭ṇaḥ śri̱yaidhi̭ |\nyu̱ñjantṷ tvā ma̱ruto̭ viśva̱veda̭sa̱ ā te̱ tvaṣṭā̭ pa̱tsu ja̱vaṃ da̭dhātu || 8 ||"

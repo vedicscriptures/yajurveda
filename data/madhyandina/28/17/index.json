@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 28,
+        "mantra": 17
+    },
     "number": 17,
     "text": "दे॒वा दैव्या॒ होता॑रा दे॒वमिन्द्र॑मवर्धताम् ।\nह॒ताघ॑शᳪं᳭सा॒वाभा॑र्ष्टां॒ वसु॒ वार्या॑णि॒ यज॑मानाय शिक्षि॒तौ व॑सु॒वने॑ वसु॒धेय॑स्य वीतां॒ यज॑ ।। १७ ।।",
     "iast": "de̱vā daivyā̱ hotā̭rā de̱vamindra̭mavardhatām |\nha̱tāgha̭śaᳪṃ᳭sā̱vābhā̭rṣṭā̱ṃ vasu̱ vāryā̭ṇi̱ yaja̭mānāya śikṣi̱tau va̭su̱vanḙ vasu̱dheya̭sya vītā̱ṃ yaja̭ || 17 ||"

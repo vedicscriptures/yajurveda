@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 10,
+        "mantra": 26
+    },
     "number": 26,
     "text": "स्यो॒नाऽसि॑ सु॒षदा॑ऽसि क्ष॒त्रस्य॒ योनि॑रसि । स्यो॒नामासी॑द सु॒षदा॒मासी॑द क्ष॒त्रस्य॒ योनि॒मासी॑द ।। २६ ।।",
     "iast": "syo̱nā'si̭ su̱ṣadā̭'si kṣa̱trasya̱ yoni̭rasi | syo̱nāmāsī̭da su̱ṣadā̱māsī̭da kṣa̱trasya̱ yoni̱māsī̭da || 26 ||"

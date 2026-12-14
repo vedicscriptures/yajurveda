@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 87
+    },
     "number": 87,
     "text": "ऋध॑गि॒त्था स मर्त्य॑: शश॒मे दे॒वता॑तये ।\nयो नू॒नं मि॒त्रावरु॑णाव॒भिष्ट॑य आच॒क्रे ह॒व्यदा॑तये ।। ८७ ।।",
     "iast": "ṛdha̭gi̱tthā sa martya̭: śaśa̱me de̱vatā̭taye |\nyo nū̱naṃ mi̱trāvarṷṇāva̱bhiṣṭa̭ya āca̱kre ha̱vyadā̭taye || 87 ||"

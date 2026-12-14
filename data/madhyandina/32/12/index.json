@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 32,
+        "mantra": 12
+    },
     "number": 12,
     "text": "परि॒ द्यावा॑पृथि॒वी स॒द्य इ॒त्वा परि॑ लो॒कान् परि॒ दिश॒: परि॒ स्व॒: ।\nऋ॒तस्य॒ तन्तुं॒ वित॑तं वि॒चृत्य॒ तद॑पश्य॒त्तद॑भव॒त्तदा॑सीत् ।। १२ ।।",
     "iast": "pari̱ dyāvā̭pṛthi̱vī sa̱dya i̱tvā pari̭ lo̱kān pari̱ diśa̱: pari̱ sva̱: |\nṛ̱tasya̱ tantu̱ṃ vita̭taṃ vi̱cṛtya̱ tada̭paśya̱ttada̭bhava̱ttadā̭sīt || 12 ||"

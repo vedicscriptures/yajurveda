@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 35
+    },
     "number": 35,
     "text": "यदत्र॑ रि॒प्तᳪं᳭ र॒सिन॑: सु॒तस्य॒ यदिन्द्रो॒ अपि॑ब॒च्छची॑भिः ।\nअ॒हं तद॑स्य॒ मन॑सा शि॒वेन॒ सोम॒ᳪं᳭ राजा॑नमि॒ह भ॑क्षयामि ।। ३५ ।।",
     "iast": "yadatra̭ ri̱ptaᳪṃ᳭ ra̱sina̭: su̱tasya̱ yadindro̱ api̭ba̱cchacī̭bhiḥ |\na̱haṃ tada̭sya̱ mana̭sā śi̱vena̱ soma̱ᳪṃ᳭ rājā̭nami̱ha bha̭kṣayāmi || 35 ||"

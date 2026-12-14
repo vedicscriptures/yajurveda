@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 49
+    },
     "number": 49,
     "text": "या ते॑ रुद्र शि॒वा त॒नूः शि॒वा वि॒श्वाहा॑ भेष॒जी । शि॒वा रु॒तस्य॑ भेष॒जी तया॑ नो मृड जी॒वसे॑ ।। ४९ ।।",
     "iast": "yā tḙ rudra śi̱vā ta̱nūḥ śi̱vā vi̱śvāhā̭ bheṣa̱jī | śi̱vā ru̱tasya̭ bheṣa̱jī tayā̭ no mṛḍa jī̱vasḙ || 49 ||"

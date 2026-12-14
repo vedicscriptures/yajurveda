@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 64
+    },
     "number": 64,
     "text": "यद्द॒त्तं यत्प॑रा॒दानं॒ यत्पू॒र्तं याश्च॒ दक्षि॑णाः ।\nतद॒ग्निर्वै॑श्वकर्म॒णः स्व॑र्दे॒वेषु॑ नो दधत् ।। ६४ ।।",
     "iast": "yadda̱ttaṃ yatpa̭rā̱dāna̱ṃ yatpū̱rtaṃ yāśca̱ dakṣi̭ṇāḥ |\ntada̱gnirvai̭śvakarma̱ṇaḥ sva̭rde̱veṣṷ no dadhat || 64 ||"

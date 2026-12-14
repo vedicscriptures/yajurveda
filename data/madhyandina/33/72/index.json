@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 72
+    },
     "number": 72,
     "text": "काव्य॑योरा॒जाने॑षु॒ क्रत्वा॒ दक्ष॑स्य दुरो॒णे । रि॒शाद॑सा स॒धस्थ॒ आ ।। ७२ ।।",
     "iast": "kāvya̭yorā̱jānḙṣu̱ kratvā̱ dakṣa̭sya duro̱ṇe | ri̱śāda̭sā sa̱dhastha̱ ā || 72 ||"

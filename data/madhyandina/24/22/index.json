@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 22
+    },
     "number": 22,
     "text": "सोमा॑य ह॒ᳪं᳭सानाल॑भते वा॒यवे॑ ब॒लाका॑ इन्द्रा॒ग्निभ्यां॒ क्रुञ्चा॑न्मि॒त्राय॑ म॒द्गून्वरु॑णाय चक्रवा॒कान् ।। २२ ।।",
     "iast": "somā̭ya ha̱ᳪṃ᳭sānāla̭bhate vā̱yavḙ ba̱lākā̭ indrā̱gnibhyā̱ṃ kruñcā̭nmi̱trāya̭ ma̱dgūnvarṷṇāya cakravā̱kān || 22 ||"

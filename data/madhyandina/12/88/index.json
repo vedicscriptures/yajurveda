@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 88
+    },
     "number": 88,
     "text": "अ॒न्या वो॑ अ॒न्याम॑वत्व॒न्यान्यस्या॒ उपा॑वत । ताः सर्वा॑: संविदा॒ना इ॒दं मे॒ प्राव॑ता॒ वच॑: ।। ८८ ।।",
     "iast": "a̱nyā vo̭ a̱nyāma̭vatva̱nyānyasyā̱ upā̭vata | tāḥ sarvā̭: saṃvidā̱nā i̱daṃ me̱ prāva̭tā̱ vaca̭: || 88 ||"

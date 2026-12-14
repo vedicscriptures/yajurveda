@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 39
+    },
     "number": 39,
     "text": "अ॒भि गो॒त्राणि॒ सह॑सा॒ गाह॑मानोऽद॒यो वी॒रः श॒तम॑न्यु॒रिन्द्र॑: ।\nदु॒श्च्य॒व॒नः पृ॑तना॒षाड॑यु॒ध्योऽस्माक॒ᳪं᳭ सेना॑ अवतु॒ प्र यु॒त्सु ।। ३९ ।।",
     "iast": "a̱bhi go̱trāṇi̱ saha̭sā̱ gāha̭māno'da̱yo vī̱raḥ śa̱tama̭nyu̱rindra̭: |\ndu̱ścya̱va̱naḥ pṛ̭tanā̱ṣāḍa̭yu̱dhyo'smāka̱ᳪṃ᳭ senā̭ avatu̱ pra yu̱tsu || 39 ||"

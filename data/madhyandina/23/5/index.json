@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 5
+    },
     "number": 5,
     "text": "यु॒ञ्जन्ति॑ ब्र॒ध्नम॑रु॒षं चर॑न्तं॒ परि॑ त॒स्थुष॑: । रोच॑न्ते रोच॒ना दि॒वि ।। ५ ।।",
     "iast": "yu̱ñjanti̭ bra̱dhnama̭ru̱ṣaṃ cara̭nta̱ṃ pari̭ ta̱sthuṣa̭: | roca̭nte roca̱nā di̱vi || 5 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 66
+    },
     "number": 66,
     "text": "गोभि॒र्न सोम॑मश्विना॒ मास॑रेण परि॒स्रुता॑ ।\nसम॑धात॒ᳪं᳭ सर॑स्वत्या॒ स्वाहेन्द्रे॑ सु॒तं मधु॑ ।। ६६ ।।",
     "iast": "gobhi̱rna soma̭maśvinā̱ māsa̭reṇa pari̱srutā̭ |\nsama̭dhāta̱ᳪṃ᳭ sara̭svatyā̱ svāhendrḙ su̱taṃ madhṷ || 66 ||"

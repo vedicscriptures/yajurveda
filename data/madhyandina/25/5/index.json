@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 25,
+        "mantra": 5
+    },
     "number": 5,
     "text": "इ॒न्द्रा॒ग्न्योः प॑क्ष॒ति: सर॑स्वत्यै॒ निप॑क्षतिर्मि॒त्रस्य॑ तृ॒तीया॒पां च॑तु॒र्थी निरृ॑त्यै पञ्च॒म्यग्नीषोम॑योः ष॒ष्ठी स॒र्पाणा॑ᳪं᳭ सप्त॒मी विष्णो॑रष्ट॒मी पू॒ष्णो न॑व॒मी त्वष्टु॑र्दश॒मीन्द्र॑स्यैकाद॒शी वरु॑णस्य द्वाद॒शी य॒म्यै त्र॑योद॒शी द्यावा॑पृथि॒व्योर्दक्षि॑णं पा॒र्श्वं विश्वे॑षां दे॒वाना॒मुत्त॑रम् ।। ५ ।।",
     "iast": "i̱ndrā̱gnyoḥ pa̭kṣa̱ti: sara̭svatyai̱ nipa̭kṣatirmi̱trasya̭ tṛ̱tīyā̱pāṃ ca̭tu̱rthī nirṛ̭tyai pañca̱myagnīṣoma̭yoḥ ṣa̱ṣṭhī sa̱rpāṇā̭ᳪṃ᳭ sapta̱mī viṣṇo̭raṣṭa̱mī pū̱ṣṇo na̭va̱mī tvaṣṭṷrdaśa̱mīndra̭syaikāda̱śī varṷṇasya dvāda̱śī ya̱myai tra̭yoda̱śī dyāvā̭pṛthi̱vyordakṣi̭ṇaṃ pā̱rśvaṃ viśvḙṣāṃ de̱vānā̱mutta̭ram || 5 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 42
+    },
     "number": 42,
     "text": "पव॑मान॒: सो अ॒द्य न॑: प॒वित्रे॑ण॒ विच॑र्षणिः । यः पोता॒ स पु॑नातु मा ।। ४२ ।।",
     "iast": "pava̭māna̱: so a̱dya na̭: pa̱vitrḙṇa̱ vica̭rṣaṇiḥ | yaḥ potā̱ sa pṷnātu mā || 42 ||"

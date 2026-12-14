@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 62
+    },
     "number": 62,
     "text": "दे॒व॒हूर्य॒ज्ञ आ च॑ वक्षत्सुम्न॒हूर्य॒ज्ञ आ च॑ वक्षत् ।\nयक्ष॑द॒ग्निर्दे॒वो दे॒वाँ२ आ च॑ वक्षत् ।। ६२ ।।",
     "iast": "de̱va̱hūrya̱jña ā ca̭ vakṣatsumna̱hūrya̱jña ā ca̭ vakṣat |\nyakṣa̭da̱gnirde̱vo de̱vām̐2 ā ca̭ vakṣat || 62 ||"

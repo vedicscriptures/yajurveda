@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 28,
+        "mantra": 16
+    },
     "number": 16,
     "text": "दे॒वी ऊ॒र्जाहु॑ती॒ दुघे॒ सु॒दुघे॒ पय॒सेन्द्र॑मवर्धताम् ।\nइष॒मूर्ज॑म॒न्या व॑क्ष॒त्सग्धि॒ᳪं᳭ सपी॑तिम॒न्या नवे॑न॒ पूर्वं॒ दय॑माने पुरा॒णेन॒ नव॒मधा॑ता॒मूर्ज॑मू॒र्जाहु॑ती ऊ॒र्जय॑माने॒ वसु॒ वार्या॑णि॒ यज॑मानाय शिक्षि॒ते व॑सु॒वने॑ वसु॒धेय॑स्य वीतां॒ यज॑ ।। १६ ।।",
     "iast": "de̱vī ū̱rjāhṷtī̱ dughe̱ su̱dughe̱ paya̱sendra̭mavardhatām |\niṣa̱mūrja̭ma̱nyā va̭kṣa̱tsagdhi̱ᳪṃ᳭ sapī̭tima̱nyā navḙna̱ pūrva̱ṃ daya̭māne purā̱ṇena̱ nava̱madhā̭tā̱mūrja̭mū̱rjāhṷtī ū̱rjaya̭māne̱ vasu̱ vāryā̭ṇi̱ yaja̭mānāya śikṣi̱te va̭su̱vanḙ vasu̱dheya̭sya vītā̱ṃ yaja̭ || 16 ||"

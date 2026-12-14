@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 37
+    },
     "number": 37,
     "text": "क्ष॒पो रा॑जन्नु॒त त्मनाग्ने॒ वस्तो॑रु॒तोषस॑: । स ति॑ग्मजम्भ र॒क्षसो॑ दह॒ प्रति॑ ।। ३७ ।।",
     "iast": "kṣa̱po rā̭jannu̱ta tmanāgne̱ vasto̭ru̱toṣasa̭: | sa ti̭gmajambha ra̱kṣaso̭ daha̱ prati̭ || 37 ||"

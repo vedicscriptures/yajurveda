@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 9,
+        "mantra": 15
+    },
     "number": 15,
     "text": "उ॒त स्मा॑स्य॒ द्रव॑तस्तुरण्य॒तः प॒र्णं न वेरनु॑वाति प्रग॒र्धिन॑: ।\nश्ये॒नस्ये॑व॒ ध्रज॑तो अङ्क॒सं परि॑ दधि॒क्राव्ण॑: स॒होर्जा तरि॑त्रत॒: स्वाहा॑ ।। १५ ।।",
     "iast": "u̱ta smā̭sya̱ drava̭tasturaṇya̱taḥ pa̱rṇaṃ na veranṷvāti praga̱rdhina̭: |\nśye̱nasyḙva̱ dhraja̭to aṅka̱saṃ pari̭ dadhi̱krāvṇa̭: sa̱horjā tari̭trata̱: svāhā̭ || 15 ||"

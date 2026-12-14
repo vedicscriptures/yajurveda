@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 40,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यस्मि॒न्त्सर्वा॑णि भू॒तान्यात्मै॒वाभू॑द्विजान॒तः ।\nतत्र॒ को मोह॒: कः शोक॑ एक॒त्वम॑नु॒पश्य॑तः ।। ७ ।।",
     "iast": "yasmi̱ntsarvā̭ṇi bhū̱tānyātmai̱vābhṷ̄dvijāna̱taḥ |\ntatra̱ ko moha̱: kaḥ śoka̭ eka̱tvama̭nu̱paśya̭taḥ || 7 ||"

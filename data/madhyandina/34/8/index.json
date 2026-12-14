@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 8
+    },
     "number": 8,
     "text": "अन्विद॑नुमते॒ त्वं मन्या॑सै॒ शं च॑ नस्कृधि ।\nक्रत्वे॒ दक्षा॑य नो हिनु॒ प्र ण॒ आयू॑ᳪं᳭षि तारिषः ।। ८ ।।",
     "iast": "anvida̭numate̱ tvaṃ manyā̭sai̱ śaṃ ca̭ naskṛdhi |\nkratve̱ dakṣā̭ya no hinu̱ pra ṇa̱ āyṷ̄ᳪṃ᳭ṣi tāriṣaḥ || 8 ||"

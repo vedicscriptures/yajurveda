@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 25,
+        "mantra": 19
+    },
     "number": 19,
     "text": "स्व॒स्ति न॒ इन्द्रो॑ वृ॒द्धश्र॑वाः स्व॒स्ति न॑: पू॒षा वि॒श्ववे॑दाः ।\nस्व॒स्ति न॒स्तार्क्ष्यो॒ अरि॑ष्टनेमिः स्व॒स्ति नो॒ बृह॒स्पति॑र्दधातु ।। १९ ।।",
     "iast": "sva̱sti na̱ indro̭ vṛ̱ddhaśra̭vāḥ sva̱sti na̭: pū̱ṣā vi̱śvavḙdāḥ |\nsva̱sti na̱stārkṣyo̱ ari̭ṣṭanemiḥ sva̱sti no̱ bṛha̱spati̭rdadhātu || 19 ||"

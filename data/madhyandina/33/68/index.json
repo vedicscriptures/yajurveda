@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 68
+    },
     "number": 68,
     "text": "य॒ज्ञो दे॒वानां॒ प्रत्ये॑ति सु॒म्नमादि॑त्यासो॒ भव॑ता मृड॒यन्त॑: ।\nआ वो॒ऽर्वाची॑ सुम॒तिर्व॑वृत्याद॒ᳪं᳭हो॑श्चि॒द्या व॑रिवो॒वित्त॒रास॑त् । आ॒दि॒त्येभ्य॑स्त्वा ।।  ६८ ।।",
     "iast": "ya̱jño de̱vānā̱ṃ pratyḙti su̱mnamādi̭tyāso̱ bhava̭tā mṛḍa̱yanta̭: |\nā vo̱'rvācī̭ suma̱tirva̭vṛtyāda̱ᳪṃ᳭ho̭ści̱dyā va̭rivo̱vitta̱rāsa̭t | ā̱di̱tyebhya̭stvā ||  68 ||"

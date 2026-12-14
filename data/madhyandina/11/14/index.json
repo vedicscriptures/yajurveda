@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 14
+    },
     "number": 14,
     "text": "योगे॑-योगे त॒वस्त॑रं॒ वाजे॑-वाजे हवामहे । सखा॑य॒ इन्द्र॑मू॒तये॑ ।। १४ ।।",
     "iast": "yogḙ-yoge ta̱vasta̭ra̱ṃ vājḙ-vāje havāmahe | sakhā̭ya̱ indra̭mū̱tayḙ || 14 ||"

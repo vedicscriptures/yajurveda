@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 13
+    },
     "number": 13,
     "text": "त्वाᳪं᳭ हि म॒न्द्रत॑ममर्कशो॒कैर्व॑वृ॒महे॒ महि॑ न॒: श्रोष्य॑ग्ने ।\nइन्द्रं॒ न त्वा॒ शव॑सा दे॒वता॑ वा॒युं पृ॑णन्ति॒ राध॑सा॒ नृत॑माः ।। १३ ।।",
     "iast": "tvāᳪṃ᳭ hi ma̱ndrata̭mamarkaśo̱kairva̭vṛ̱mahe̱ mahi̭ na̱: śroṣya̭gne |\nindra̱ṃ na tvā̱ śava̭sā de̱vatā̭ vā̱yuṃ pṛ̭ṇanti̱ rādha̭sā̱ nṛta̭māḥ || 13 ||"

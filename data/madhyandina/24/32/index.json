@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 32
+    },
     "number": 32,
     "text": "सोमा॑य कुलु॒ङ्ग आ॑र॒ण्योऽजो न॑कु॒लः शका॒ ते पौ॒ष्णाः क्रो॒ष्टा मा॒योरिन्द्र॑स्य गौरमृ॒गः पि॒द्वो न्यङ्कु॑: कक्क॒टस्तेऽनु॑मत्यै प्रति॒श्रुत्का॑यै चक्रवा॒कः ।। ३२ ।।",
     "iast": "somā̭ya kulu̱ṅga ā̭ra̱ṇyo'jo na̭ku̱laḥ śakā̱ te pau̱ṣṇāḥ kro̱ṣṭā mā̱yorindra̭sya gauramṛ̱gaḥ pi̱dvo nyaṅkṷ: kakka̱ṭaste'nṷmatyai prati̱śrutkā̭yai cakravā̱kaḥ || 32 ||"

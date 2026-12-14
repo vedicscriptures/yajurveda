@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 5
+    },
     "number": 5,
     "text": "ततो॑ वि॒राड॑जायत वि॒राजो॒ अधि॒ पूरु॑षः ।\nस जा॒तो अत्य॑रिच्यत प॒श्चाद्भूमि॒मथो॑ पु॒रः ।। ५ ।।",
     "iast": "tato̭ vi̱rāḍa̭jāyata vi̱rājo̱ adhi̱ pūrṷṣaḥ |\nsa jā̱to atya̭ricyata pa̱ścādbhūmi̱matho̭ pu̱raḥ || 5 ||"

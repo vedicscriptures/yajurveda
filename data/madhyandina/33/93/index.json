@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 93
+    },
     "number": 93,
     "text": "इन्द्रा॑ग्नी अ॒पादि॒यं पूर्वागा॑त् प॒द्वती॑भ्यः ।\nहि॒त्वी शिरो॑ जि॒ह्वया॒ वाव॑द॒च्चर॑त्त्रि॒ᳪं᳭शत्प॒दान्य॑क्रमीत् ।। ९३ ।।",
     "iast": "indrā̭gnī a̱pādi̱yaṃ pūrvāgā̭t pa̱dvatī̭bhyaḥ |\nhi̱tvī śiro̭ ji̱hvayā̱ vāva̭da̱ccara̭ttri̱ᳪṃ᳭śatpa̱dānya̭kramīt || 93 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 19
+    },
     "number": 19,
     "text": "उ॒क्ताः स॑ञ्च॒रा एता॑: शुनासी॒रीया॑: श्वे॒ता वा॑य॒व्या॒: श्वे॒ताः सौ॒र्याः ।। १९ ।।",
     "iast": "u̱ktāḥ sa̭ñca̱rā etā̭: śunāsī̱rīyā̭: śve̱tā vā̭ya̱vyā̱: śve̱tāḥ sau̱ryāḥ || 19 ||"

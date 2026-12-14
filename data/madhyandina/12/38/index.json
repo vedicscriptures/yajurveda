@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 38
+    },
     "number": 38,
     "text": "प्र॒सद्य॒ भस्म॑ना॒ योनि॑म॒पश्च॑ पृथि॒वीम॑ग्ने । स॒ᳪं᳭सृज्य॑ मा॒तृभि॒ष्ट्वं ज्योति॑ष्मा॒न् पुन॒राऽस॑दः ।। ३८ ।।",
     "iast": "pra̱sadya̱ bhasma̭nā̱ yoni̭ma̱paśca̭ pṛthi̱vīma̭gne | sa̱ᳪṃ᳭sṛjya̭ mā̱tṛbhi̱ṣṭvaṃ jyoti̭ṣmā̱n puna̱rā'sa̭daḥ || 38 ||"

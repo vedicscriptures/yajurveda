@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 15
+    },
     "number": 15,
     "text": "स॒प्तास्या॑सन् परि॒धय॒स्त्रिः स॒प्त स॒मिध॑: कृ॒ताः ।\nदे॒वा यद्य॒ज्ञं त॑न्वा॒ना अब॑ध्न॒न् पुरु॑षं प॒शुम् ।। १५ ।।",
     "iast": "sa̱ptāsyā̭san pari̱dhaya̱striḥ sa̱pta sa̱midha̭: kṛ̱tāḥ |\nde̱vā yadya̱jñaṃ ta̭nvā̱nā aba̭dhna̱n purṷṣaṃ pa̱śum || 15 ||"

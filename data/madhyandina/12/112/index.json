@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 112
+    },
     "number": 112,
     "text": "आप्या॑यस्व॒ समे॑तु ते वि॒श्वत॑: सोम॒ वृष्ण्य॑म् । भवा॒ वाज॑स्य सङ्ग॒थे ।। ११२ ।।",
     "iast": "āpyā̭yasva̱ samḙtu te vi̱śvata̭: soma̱ vṛṣṇya̭m | bhavā̱ vāja̭sya saṅga̱the || 112 ||"

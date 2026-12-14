@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 93
+    },
     "number": 93,
     "text": "या ओष॑धी॒: सोम॑राज्ञी॒र्विष्ठि॑ताः पृथि॒वीमनु॑ । बृह॒स्पति॑प्रसूता अ॒स्यै संद॑त्त वी॒र्य॑म् ।। ९३ ।।",
     "iast": "yā oṣa̭dhī̱: soma̭rājñī̱rviṣṭhi̭tāḥ pṛthi̱vīmanṷ | bṛha̱spati̭prasūtā a̱syai saṃda̭tta vī̱rya̭m || 93 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 6,
+        "mantra": 8
+    },
     "number": 8,
     "text": "रेव॑ती॒ रम॑ध्वं॒ बृह॑स्पते धा॒रया॒ वसू॑नि । ऋ॒तस्य॑ त्वा देवहविः॒ पाशे॑न॒ प्रति॑मुञ्चामि॒ धर्षा॒ मानु॑षः ।। ८ ।।",
     "iast": "reva̭tī̱ rama̭dhva̱ṃ bṛha̭spate dhā̱rayā̱ vasṷ̄ni | ṛ̱tasya̭ tvā devahavi̱ḥ pāśḙna̱ prati̭muñcāmi̱ dharṣā̱ mānṷṣaḥ || 8 ||"

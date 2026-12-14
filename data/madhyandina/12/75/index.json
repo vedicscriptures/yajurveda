@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 75
+    },
     "number": 75,
     "text": "या ओष॑धी॒: पूर्वा॑ जा॒ता दे॒वेभ्य॑स्त्रियु॒गं पु॒रा । मनै॒ नु ब॒भ्रूणा॑म॒हᳪं᳭ श॒तं धामा॑नि स॒प्त च॑ ।। ७५ ।।",
     "iast": "yā oṣa̭dhī̱: pūrvā̭ jā̱tā de̱vebhya̭striyu̱gaṃ pu̱rā | manai̱ nu ba̱bhrūṇā̭ma̱haᳪṃ᳭ śa̱taṃ dhāmā̭ni sa̱pta ca̭ || 75 ||"

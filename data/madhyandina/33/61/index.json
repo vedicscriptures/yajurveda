@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 61
+    },
     "number": 61,
     "text": "उ॒ग्रा वि॑घ॒निना॒ मृध॑ इन्द्रा॒ग्नी ह॑वामहे । ता नो॑ मृडात ई॒दृशे॑ ।। ६१ ।।",
     "iast": "u̱grā vi̭gha̱ninā̱ mṛdha̭ indrā̱gnī ha̭vāmahe | tā no̭ mṛḍāta ī̱dṛśḙ || 61 ||"

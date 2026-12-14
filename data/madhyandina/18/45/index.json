@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 45
+    },
     "number": 45,
     "text": "स॒मु॒द्रो॒ऽसि॒ नभ॑स्वाना॒र्द्रदा॑नुः श॒म्भूर्म॑यो॒भूर॒भि मा॑ वाहि॒ स्वाहा॑ ।\nमारु॒तो॒ऽसि म॒रुतां॑ ग॒णः श॒म्भूर्म॑यो॒भूर॒भि मा॑ वाहि॒ स्वाहा॑ऽव॒स्यूर॑सि॒ दुव॑स्वाञ्छ॒म्भूर्म॑यो॒भूर॒भि मा॑ वाहि॒ स्वाहा॑ ।। ४५ ।।",
     "iast": "sa̱mu̱dro̱'si̱ nabha̭svānā̱rdradā̭nuḥ śa̱mbhūrma̭yo̱bhūra̱bhi mā̭ vāhi̱ svāhā̭ |\nmāru̱to̱'si ma̱rutā̭ṃ ga̱ṇaḥ śa̱mbhūrma̭yo̱bhūra̱bhi mā̭ vāhi̱ svāhā̭'va̱syūra̭si̱ duva̭svāñcha̱mbhūrma̭yo̱bhūra̱bhi mā̭ vāhi̱ svāhā̭ || 45 ||"

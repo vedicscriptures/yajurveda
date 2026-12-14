@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 33
+    },
     "number": 33,
     "text": "ओमा॑सश्चर्षणीधृतो॒ विश्वे॑देवास॒ आग॑त । दा॒श्वाᳪं᳭सो॑ दा॒शुष॑: सु॒तम् ।\nउ॒प॒या॒मगृ॑हीतोऽसि॒ विश्वे॑भ्यस्त्वा दे॒वेभ्य॑ ए॒ष ते॒ योनि॒र्विश्वे॑भ्यस्त्वा दे॒वेभ्य॑: ।। ३३।।",
     "iast": "omā̭saścarṣaṇīdhṛto̱ viśvḙdevāsa̱ āga̭ta | dā̱śvāᳪṃ᳭so̭ dā̱śuṣa̭: su̱tam |\nu̱pa̱yā̱magṛ̭hīto'si̱ viśvḙbhyastvā de̱vebhya̭ e̱ṣa te̱ yoni̱rviśvḙbhyastvā de̱vebhya̭: || 33||"

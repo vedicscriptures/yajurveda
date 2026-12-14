@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 95
+    },
     "number": 95,
     "text": "तेज॑: पशू॒नाᳪं᳭ ह॒विरि॑न्द्रि॒याव॑त् परि॒स्रुता॒ पय॑सा सार॒घं मधु॑ ।\nअ॒श्विभ्यां॑ दु॒ग्धं भि॒षजा॒ सर॑स्वत्या सुतासु॒ताभ्या॑म॒मृत॒: सोम॒ इन्दु॑: ।। ९५ ।।",
     "iast": "teja̭: paśū̱nāᳪṃ᳭ ha̱viri̭ndri̱yāva̭t pari̱srutā̱ paya̭sā sāra̱ghaṃ madhṷ |\na̱śvibhyā̭ṃ du̱gdhaṃ bhi̱ṣajā̱ sara̭svatyā sutāsu̱tābhyā̭ma̱mṛta̱: soma̱ indṷ: || 95 ||"

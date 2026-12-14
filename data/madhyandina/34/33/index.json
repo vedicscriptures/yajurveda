@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 33
+    },
     "number": 33,
     "text": "उष॒स्तच्चि॒त्रमा भ॑रा॒स्मभ्यं॑ वाजिनीवति । येन॑ तो॒कं च॒ तन॑यं च॒ धाम॑हे ।। ३३ ।।",
     "iast": "uṣa̱stacci̱tramā bha̭rā̱smabhya̭ṃ vājinīvati | yena̭ to̱kaṃ ca̱ tana̭yaṃ ca̱ dhāma̭he || 33 ||"

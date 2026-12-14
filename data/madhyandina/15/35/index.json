@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 35
+    },
     "number": 35,
     "text": "अग्ने॒ वाज॑स्य॒ गोम॑त॒ ईशा॑नः सहसो यहो । अ॒स्मे धे॑हि जातवेदो॒ महि॒ श्रव॑: ।। ३५ ।।",
     "iast": "agne̱ vāja̭sya̱ goma̭ta̱ īśā̭naḥ sahaso yaho | a̱sme dhḙhi jātavedo̱ mahi̱ śrava̭: || 35 ||"

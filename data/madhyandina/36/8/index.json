@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 36,
+        "mantra": 8
+    },
     "number": 8,
     "text": "इन्द्रो॒ विश्व॑स्य राजति । शं नो॑ अस्तु द्वि॒पदे॒ शं चतु॑ष्पदे ।। ८ ।।",
     "iast": "indro̱ viśva̭sya rājati | śaṃ no̭ astu dvi̱pade̱ śaṃ catṷṣpade || 8 ||"

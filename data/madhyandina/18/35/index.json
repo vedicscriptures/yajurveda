@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 35
+    },
     "number": 35,
     "text": "सं मा॑ सृजामि॒ पय॑सा पृथि॒व्याः सं मा॑ सृजाम्य॒द्भिरोष॑धीभिः ।\nसो॒ऽहं वाज॑ᳪं᳭ सनेयमग्ने ।। ३५ ।।",
     "iast": "saṃ mā̭ sṛjāmi̱ paya̭sā pṛthi̱vyāḥ saṃ mā̭ sṛjāmya̱dbhiroṣa̭dhībhiḥ |\nso̱'haṃ vāja̭ᳪṃ᳭ saneyamagne || 35 ||"

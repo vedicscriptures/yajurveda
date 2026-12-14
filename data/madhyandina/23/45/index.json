@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 45
+    },
     "number": 45,
     "text": "कः स्वि॑देका॒की च॑रति॒ क उ॑ स्विज्जायते॒ पुन॑: । किᳪं᳭ स्वि॑द्धि॒मस्य॑ भेष॒जं किम्वा॒वप॑नं म॒हत् ।। ४५ ।।",
     "iast": "kaḥ svi̭dekā̱kī ca̭rati̱ ka ṷ svijjāyate̱ puna̭: | kiᳪṃ᳭ svi̭ddhi̱masya̭ bheṣa̱jaṃ kimvā̱vapa̭naṃ ma̱hat || 45 ||"

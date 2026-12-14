@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 13
+    },
     "number": 13,
     "text": "ध्रु॒वो॒ऽसि पृथि॒वीं दृ॑ᳪं᳭ह ध्रुव॒क्षिद॑स्य॒न्तरि॑क्षं दृᳪं᳭हाच्युत॒क्षिद॑सि॒ दिवं॑ दृᳪं᳭हा॒ग्नेः पुरी॑षमसि ।। १३ ।।",
     "iast": "dhru̱vo̱'si pṛthi̱vīṃ dṛ̭ᳪṃ᳭ha dhruva̱kṣida̭sya̱ntari̭kṣaṃ dṛᳪṃ᳭hācyuta̱kṣida̭si̱ diva̭ṃ dṛᳪṃ᳭hā̱gneḥ purī̭ṣamasi || 13 ||"

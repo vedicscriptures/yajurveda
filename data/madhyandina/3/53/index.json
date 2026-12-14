@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 53
+    },
     "number": 53,
     "text": "मनो॒ न्वाह्वा॑महे नाराश॒ᳪं᳭सेन॒ स्तोमे॑न । पि॑तॄ॒णां च॒ मन्म॑भिः ।। ५३ ।।",
     "iast": "mano̱ nvāhvā̭mahe nārāśa̱ᳪṃ᳭sena̱ stomḙna | pi̭tṝ̱ṇāṃ ca̱ manma̭bhiḥ || 53 ||"

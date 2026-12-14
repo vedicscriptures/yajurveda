@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 18
+    },
     "number": 18,
     "text": "सु॒प्र॒जाः प्र॒जाः प्र॑ज॒नय॒न् परी॑ह्य॒भि रा॒यस्पोषे॑ण॒ यज॑मानम् ।\nस॒ञ्ज॒ग्मा॒नो दि॒वा पृ॑थि॒व्या म॒न्थी म॒न्थिशो॑चिषा निर॑स्तो॒ मर्को॑ म॒न्थिनो॑ऽधि॒ष्ठान॑मसि ।। १८ ।।",
     "iast": "su̱pra̱jāḥ pra̱jāḥ pra̭ja̱naya̱n parī̭hya̱bhi rā̱yaspoṣḙṇa̱ yaja̭mānam |\nsa̱ñja̱gmā̱no di̱vā pṛ̭thi̱vyā ma̱nthī ma̱nthiśo̭ciṣā nira̭sto̱ marko̭ ma̱nthino̭'dhi̱ṣṭhāna̭masi || 18 ||"

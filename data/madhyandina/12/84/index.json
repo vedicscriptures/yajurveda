@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 84
+    },
     "number": 84,
     "text": "अति॒ विश्वा॑: परि॒ष्ठाः स्ते॒न इ॑व व्र॒जम॑क्रमुः । ओष॑धी॒: प्राचु॑च्यवु॒र्यत्किं च॑ त॒न्वो रप॑: ।। ८४ ।।",
     "iast": "ati̱ viśvā̭: pari̱ṣṭhāḥ ste̱na i̭va vra̱jama̭kramuḥ | oṣa̭dhī̱: prācṷcyavu̱ryatkiṃ ca̭ ta̱nvo rapa̭: || 84 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 43
+    },
     "number": 43,
     "text": "प्र॒जाप॑तिर्वि॒श्वक॑र्मा॒ मनो॑ गन्ध॒र्वस्तस्य॑ ऋक्सा॒मान्य॑प्स॒रस॒ एष्ट॑यो॒ नाम॑ ।\nस न॑ इ॒दं ब्रह्म॑ क्ष॒त्रं पा॑तु॒ तस्मै॒ स्वाहा॒ वाट् ताभ्य॒: स्वाहा॑ ।। ४३ ।।",
     "iast": "pra̱jāpa̭tirvi̱śvaka̭rmā̱ mano̭ gandha̱rvastasya̭ ṛksā̱mānya̭psa̱rasa̱ eṣṭa̭yo̱ nāma̭ |\nsa na̭ i̱daṃ brahma̭ kṣa̱traṃ pā̭tu̱ tasmai̱ svāhā̱ vāṭ tābhya̱: svāhā̭ || 43 ||"

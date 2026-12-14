@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 6
+    },
     "number": 6,
     "text": "सु॒षा॒र॒थिरश्वा॑निव॒ यन्म॑नु॒ष्या॒न्नेनी॒यते॒ऽभीशु॑भिर्वा॒जिन॑ इव ।\nहृ॒त्प्रति॑ष्ठं॒ यद॑जि॒रं जवि॑ष्ठं॒ तन्मे॒ मन॑: शि॒वस॑ङ्कल्पमस्तु ।। ६ ।।",
     "iast": "su̱ṣā̱ra̱thiraśvā̭niva̱ yanma̭nu̱ṣyā̱nnenī̱yate̱'bhīśṷbhirvā̱jina̭ iva |\nhṛ̱tprati̭ṣṭha̱ṃ yada̭ji̱raṃ javi̭ṣṭha̱ṃ tanme̱ mana̭: śi̱vasa̭ṅkalpamastu || 6 ||"

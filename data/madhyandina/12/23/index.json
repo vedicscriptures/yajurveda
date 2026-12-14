@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 23
+    },
     "number": 23,
     "text": "विश्व॑स्य के॒तुर्भुव॑नस्य॒ गर्भ॒ आ रोद॑सी अपृणा॒ज्जाय॑मानः ।\nवी॒डुं चि॒दद्रि॑मभिनत् परा॒यञ्जना॒ यद॒ग्निमय॑जन्त॒ पञ्च॑ ।। २३ ।।",
     "iast": "viśva̭sya ke̱turbhuva̭nasya̱ garbha̱ ā roda̭sī apṛṇā̱jjāya̭mānaḥ |\nvī̱ḍuṃ ci̱dadri̭mabhinat parā̱yañjanā̱ yada̱gnimaya̭janta̱ pañca̭ || 23 ||"

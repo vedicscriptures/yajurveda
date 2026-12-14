@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 11
+    },
     "number": 11,
     "text": "उ॒प॒या॒मगृ॑हीतोऽसि॒ हरि॑रसि हारियोज॒नो हरि॑भ्यां त्वा । हर्यो॑र्धा॒नाः स्थ॑ स॒हसो॑मा॒ इन्द्रा॑य ।। ११ ।।",
     "iast": "u̱pa̱yā̱magṛ̭hīto'si̱ hari̭rasi hāriyoja̱no hari̭bhyāṃ tvā | haryo̭rdhā̱nāḥ stha̭ sa̱haso̭mā̱ indrā̭ya || 11 ||"

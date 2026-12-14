@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 22,
+        "mantra": 16
+    },
     "number": 16,
     "text": "स ह॑व्य॒वाडम॑र्त्य उ॒शिग्दू॒तश्चनो॑हितः । अ॒ग्निर्धि॒या समृ॑ण्वति ।। १६ ।।",
     "iast": "sa ha̭vya̱vāḍama̭rtya u̱śigdū̱taścano̭hitaḥ | a̱gnirdhi̱yā samṛ̭ṇvati || 16 ||"

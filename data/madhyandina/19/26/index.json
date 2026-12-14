@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 26
+    },
     "number": 26,
     "text": "अ॒श्विभ्यां॑ प्रातः सव॒नमिन्द्रे॑णै॒न्द्रं माध्यं॑न्दिनम् । वै॒श्व॒दे॒वᳪं᳭ सर॑स्वत्या तृ॒तीय॑मा॒प्तᳪं᳭ सव॑नम् ।। २६ ।।",
     "iast": "a̱śvibhyā̭ṃ prātaḥ sava̱namindrḙṇai̱ndraṃ mādhya̭ṃndinam | vai̱śva̱de̱vaᳪṃ᳭ sara̭svatyā tṛ̱tīya̭mā̱ptaᳪṃ᳭ sava̭nam || 26 ||"

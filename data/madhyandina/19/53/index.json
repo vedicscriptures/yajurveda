@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 53
+    },
     "number": 53,
     "text": "त्वया॒ हि न॑: पि॒तर॑: सोम॒ पूर्वे॒ कर्मा॑णि च॒क्रुः प॑वमान॒ धीरा॑: ।\nव॒न्वन्नवा॑तः परि॒धीँ२।। रपो॑र्णु वी॒रेभि॒रश्वै॑र्म॒घवा॑ भवा नः ।। ५३ ।।",
     "iast": "tvayā̱ hi na̭: pi̱tara̭: soma̱ pūrve̱ karmā̭ṇi ca̱kruḥ pa̭vamāna̱ dhīrā̭: |\nva̱nvannavā̭taḥ pari̱dhīm̐2|| rapo̭rṇu vī̱rebhi̱raśvai̭rma̱ghavā̭ bhavā naḥ || 53 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 26,
+        "mantra": 23
+    },
     "number": 23,
     "text": "तवा॒यᳪं᳭ सोम॒स्त्वमेह्य॒र्वाड् श॑श्वत्त॒मᳪं᳭ सु॒मना॑ अ॒स्य पा॑हि ।\nअ॒स्मिन् य॒ज्ञे ब॒र्हिष्या नि॒षद्या॑ दधि॒ष्वेमं ज॒ठर॒ इन्दु॑मिन्द्र ।। २३ ।।",
     "iast": "tavā̱yaᳪṃ᳭ soma̱stvamehya̱rvāḍ śa̭śvatta̱maᳪṃ᳭ su̱manā̭ a̱sya pā̭hi |\na̱smin ya̱jñe ba̱rhiṣyā ni̱ṣadyā̭ dadhi̱ṣvemaṃ ja̱ṭhara̱ indṷmindra || 23 ||"

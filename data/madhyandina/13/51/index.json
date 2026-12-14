@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 13,
+        "mantra": 51
+    },
     "number": 51,
     "text": "अ॒जो ह्य॒ग्नेरज॑निष्ट॒ शोका॒त्सो अ॑पश्यज्जनि॒तार॒मग्रे॑ ।\nतेन॑ दे॒वा दे॒वता॒मग्र॑मायँ॒स्तेन॒ रोह॑माय॒न्नुप॒ मेध्या॑सः ।\nश॒र॒भमा॑र॒ण्यमनु॑ ते दिशामि॒ तेन॑ चिन्वा॒नस्त॒न्वो नि षी॑द ।\nश॒र॒भं ते॒ शुगृ॑च्छतु॒ यं द्वि॒ष्मस्तं ते॒ शुगृ॑च्छतु ।। ५१ ।।",
     "iast": "a̱jo hya̱gneraja̭niṣṭa̱ śokā̱tso a̭paśyajjani̱tāra̱magrḙ |\ntena̭ de̱vā de̱vatā̱magra̭māya̱m̐stena̱ roha̭māya̱nnupa̱ medhyā̭saḥ |\nśa̱ra̱bhamā̭ra̱ṇyamanṷ te diśāmi̱ tena̭ cinvā̱nasta̱nvo ni ṣī̭da |\nśa̱ra̱bhaṃ te̱ śugṛ̭cchatu̱ yaṃ dvi̱ṣmastaṃ te̱ śugṛ̭cchatu || 51 ||"

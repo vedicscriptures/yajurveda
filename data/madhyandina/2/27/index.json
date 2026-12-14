@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 27
+    },
     "number": 27,
     "text": "अग्ने॑ गृहपते सुगृहप॒तिस्त्वया॑ग्ने॒ऽहं गृ॒हप॑तिना भूयासᳪं᳭ सुगृहप॒तिस्त्वं मया॑ऽग्ने गृ॒हप॑तिना भूयाः ।\nअ॒स्थू॒रि णौ॒ गार्ह॑पत्यानि सन्तु श॒तᳪं᳭ हिमा॒: सूर्य॑स्या॒वृत॒मन्वाव॑र्ते ।। २७ ।।",
     "iast": "agnḙ gṛhapate sugṛhapa̱tistvayā̭gne̱'haṃ gṛ̱hapa̭tinā bhūyāsaᳪṃ᳭ sugṛhapa̱tistvaṃ mayā̭'gne gṛ̱hapa̭tinā bhūyāḥ |\na̱sthū̱ri ṇau̱ gārha̭patyāni santu śa̱taᳪṃ᳭ himā̱: sūrya̭syā̱vṛta̱manvāva̭rte || 27 ||"

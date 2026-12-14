@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 9,
+        "mantra": 19
+    },
     "number": 19,
     "text": "आ मा॒ वाज॑स्य प्रस॒वो ज॑गम्या॒देमे द्यावा॑पृथि॒वी वि॒श्वरू॑पे ।\nआ मा॑ गन्तां पि॒तरा॑ मा॒तरा॒ चा मा॒ सोमो॑ अमृत॒त्वेन॑ गम्यात् ।\nवाजि॑नो वाजजितो॒ वाज॑ᳪं᳭ ससृ॒वाᳪं᳭सो॒ बृह॒स्पते॑र्भा॒गमव॑जिघ्रत निमृजा॒नाः ।। १९ ।।",
     "iast": "ā mā̱ vāja̭sya prasa̱vo ja̭gamyā̱deme dyāvā̭pṛthi̱vī vi̱śvarṷ̄pe |\nā mā̭ gantāṃ pi̱tarā̭ mā̱tarā̱ cā mā̱ somo̭ amṛta̱tvena̭ gamyāt |\nvāji̭no vājajito̱ vāja̭ᳪṃ᳭ sasṛ̱vāᳪṃ᳭so̱ bṛha̱spatḙrbhā̱gamava̭jighrata nimṛjā̱nāḥ || 19 ||"

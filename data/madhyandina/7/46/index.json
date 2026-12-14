@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 46
+    },
     "number": 46,
     "text": "ब्रा॒ह्म॒णम॒द्य वि॑देयं पितृ॒मन्तं॑ पैतृम॒त्यमृषि॑मार्षे॒यᳪं᳭ सु॒धातु॑दक्षिणम् ।\nअ॒स्मद्रा॑ता देव॒त्रा ग॑च्छत प्रदा॒तार॒मा वि॑शत ।। ४६ ।।",
     "iast": "brā̱hma̱ṇama̱dya vi̭deyaṃ pitṛ̱manta̭ṃ paitṛma̱tyamṛṣi̭mārṣe̱yaᳪṃ᳭ su̱dhātṷdakṣiṇam |\na̱smadrā̭tā deva̱trā ga̭cchata pradā̱tāra̱mā vi̭śata || 46 ||"

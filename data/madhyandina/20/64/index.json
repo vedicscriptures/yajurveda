@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 64
+    },
     "number": 64,
     "text": "अ॒श्विना॑ भेष॒जं मधु॑ भेष॒जं न॒: सर॑स्वती ।\nइन्द्रे॒ त्वष्टा॒ यश॒: श्रिय॑ᳪं᳭ रू॒पᳪं᳭-रू॑पमधुः सु॒ते ।। ६४ ।।",
     "iast": "a̱śvinā̭ bheṣa̱jaṃ madhṷ bheṣa̱jaṃ na̱: sara̭svatī |\nindre̱ tvaṣṭā̱ yaśa̱: śriya̭ᳪṃ᳭ rū̱paᳪṃ᳭-rṷ̄pamadhuḥ su̱te || 64 ||"

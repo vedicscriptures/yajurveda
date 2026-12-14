@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 71
+    },
     "number": 71,
     "text": "पर॑स्या॒ अधि॑ सं॒वतोऽव॑राँ २अ॒भ्यात॑र । यत्रा॒हम॑स्मि॒ ताँ २अ॑व ।। ७१ ।।",
     "iast": "para̭syā̱ adhi̭ sa̱ṃvato'va̭rām̐ 2a̱bhyāta̭ra | yatrā̱hama̭smi̱ tām̐ 2a̭va || 71 ||"

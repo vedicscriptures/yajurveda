@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 12
+    },
     "number": 12,
     "text": "यस्ते॑ अश्व॒सनि॑र्भ॒क्षो यो गो॒सनि॒स्तस्य॑ त इ॒ष्टय॑जुषः स्तु॒तसो॑मस्य श॒स्तोक्थ॒स्योप॑हूत॒स्योप॑हूतो भक्षयामि ।। १२ ।।",
     "iast": "yastḙ aśva̱sani̭rbha̱kṣo yo go̱sani̱stasya̭ ta i̱ṣṭaya̭juṣaḥ stu̱taso̭masya śa̱stoktha̱syopa̭hūta̱syopa̭hūto bhakṣayāmi || 12 ||"

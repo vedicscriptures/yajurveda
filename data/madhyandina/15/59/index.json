@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 59
+    },
     "number": 59,
     "text": "लो॒कंपृ॑ण छि॒द्रं पृ॒णाथो॑ सीद ध्रु॒वा त्वम् । इ॒न्द्रा॒ग्नी त्वा॒ बृह॒स्पति॑र॒स्मिन्योना॑वसीषदन् ।। ५९ ।।",
     "iast": "lo̱kaṃpṛ̭ṇa chi̱draṃ pṛ̱ṇātho̭ sīda dhru̱vā tvam | i̱ndrā̱gnī tvā̱ bṛha̱spati̭ra̱sminyonā̭vasīṣadan || 59 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 14,
+        "mantra": 22
+    },
     "number": 22,
     "text": "यन्त्री॒ राड् य॒न्त्र्य॒सि॒ यम॑नी ध्रु॒वाऽसि॒ धरि॑त्री ।\nइ॒षे त्वो॒र्जे त्वा॑ र॒य्यै त्वा॒ पोषा॑य त्वा लो॒कं ता इन्द्र॑म् ।। २२ ।।",
     "iast": "yantrī̱ rāḍ ya̱ntrya̱si̱ yama̭nī dhru̱vā'si̱ dhari̭trī |\ni̱ṣe tvo̱rje tvā̭ ra̱yyai tvā̱ poṣā̭ya tvā lo̱kaṃ tā indra̭m || 22 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 40,
+        "mantra": 3
+    },
     "number": 3,
     "text": "अ॒सु॒र्या नाम॑ ते लो॒का अ॒न्धेन॒ तम॒सावृ॑ताः ।\nताँस्ते प्रेत्यापि॑ गच्छन्ति॒ ये के चा॑त्म॒हनो॒ जना॑: ।। ३ ।।",
     "iast": "a̱su̱ryā nāma̭ te lo̱kā a̱ndhena̱ tama̱sāvṛ̭tāḥ |\ntām̐ste pretyāpi̭ gacchanti̱ ye ke cā̭tma̱hano̱ janā̭: || 3 ||"

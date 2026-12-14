@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 34
+    },
     "number": 34,
     "text": "आ न॒ इडा॑भिर्वि॒दथे॑ सुश॒स्ति वि॒श्वान॑रः सवि॒ता दे॒व ए॑तु ।\nअपि॒ यथा॑ युवानो॒ मत्स॑था नो॒ विश्वं॒ जग॑दभिपि॒त्वे म॑नी॒षा ।। ३४ ।।",
     "iast": "ā na̱ iḍā̭bhirvi̱dathḙ suśa̱sti vi̱śvāna̭raḥ savi̱tā de̱va ḙtu |\napi̱ yathā̭ yuvāno̱ matsa̭thā no̱ viśva̱ṃ jaga̭dabhipi̱tve ma̭nī̱ṣā || 34 ||"

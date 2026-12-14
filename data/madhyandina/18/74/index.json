@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 74
+    },
     "number": 74,
     "text": "अ॒श्याम॒ तं काम॑मग्ने॒ तवो॒ती अ॒श्याम॑ र॒यिᳪं᳭ र॑यिवः सु॒वीर॑म् ।\nअ॒श्याम॒ वाज॑म॒भि वा॒जय॑न्तो॒ऽश्याम॑ द्यु॒म्नम॑जरा॒जरं॑ ते ।। ७४ ।।",
     "iast": "a̱śyāma̱ taṃ kāma̭magne̱ tavo̱tī a̱śyāma̭ ra̱yiᳪṃ᳭ ra̭yivaḥ su̱vīra̭m |\na̱śyāma̱ vāja̭ma̱bhi vā̱jaya̭nto̱'śyāma̭ dyu̱mnama̭jarā̱jara̭ṃ te || 74 ||"

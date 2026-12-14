@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 33
+    },
     "number": 33,
     "text": "तमु॑ त्वा द॒ध्यङ्ङृषि॑: पु॒त्र ई॑धे॒ अथ॑र्वणः । वृ॑त्र॒हणं॑ पुरन्द॒रम् ।। ३३ ।।",
     "iast": "tamṷ tvā da̱dhyaṅṅṛṣi̭: pu̱tra ī̭dhe̱ atha̭rvaṇaḥ | vṛ̭tra̱haṇa̭ṃ puranda̱ram || 33 ||"

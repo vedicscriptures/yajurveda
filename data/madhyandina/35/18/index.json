@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 35,
+        "mantra": 18
+    },
     "number": 18,
     "text": "परी॒मे गाम॑नेषत॒ पर्य॒ग्निम॑हृषत । दे॒वेष्व॑क्रत॒ श्रव॒: क इ॒माँ२।। आ द॑धर्षति ।। १८ ।।",
     "iast": "parī̱me gāma̭neṣata̱ parya̱gnima̭hṛṣata | de̱veṣva̭krata̱ śrava̱: ka i̱mām̐2|| ā da̭dharṣati || 18 ||"

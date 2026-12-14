@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 29,
+        "mantra": 19
+    },
     "number": 19,
     "text": "अनु॑ त्वा॒ रथो॒ अनु॒ मर्यो॑ अर्व॒न्ननु॒ गावोऽनु॒ भग॑: क॒नीना॑म् ।\nअनु॒ व्राता॑स॒स्तव॑ स॒ख्यमी॑यु॒रनु॑ दे॒वा म॑मिरे वी॒र्यं॒ ते ।। १९ ।।",
     "iast": "anṷ tvā̱ ratho̱ anu̱ maryo̭ arva̱nnanu̱ gāvo'nu̱ bhaga̭: ka̱nīnā̭m |\nanu̱ vrātā̭sa̱stava̭ sa̱khyamī̭yu̱ranṷ de̱vā ma̭mire vī̱rya̱ṃ te || 19 ||"

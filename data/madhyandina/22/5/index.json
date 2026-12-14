@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 22,
+        "mantra": 5
+    },
     "number": 5,
     "text": "प्र॒जाप॑तये त्वा॒ जुष्टं॒ प्रोक्षा॑मीन्द्रा॒ग्निभ्यां॑ त्वा॒ जुष्टं॒ प्रोक्षा॑मि वा॒यवे॑ त्वा॒ जुष्टं॒ प्रोक्षा॑मि॒\nविश्वे॑भ्यस्त्वा दे॒वेभ्यो॒ जुष्टं॒ प्रोक्षा॑मि॒ सर्वे॑भ्यस्त्वा दे॒वेभ्यो॒ जुष्टं॒ प्रोक्षा॑मि ।\nयो अर्व॑न्तं॒ जिघा॑ᳪं᳭सति॒ तम॒भ्य॒मीति॒ वरु॑णः| प॒रो मर्त॑: प॒रः श्वा ।। ५ ।।",
     "iast": "pra̱jāpa̭taye tvā̱ juṣṭa̱ṃ prokṣā̭mīndrā̱gnibhyā̭ṃ tvā̱ juṣṭa̱ṃ prokṣā̭mi vā̱yavḙ tvā̱ juṣṭa̱ṃ prokṣā̭mi̱\nviśvḙbhyastvā de̱vebhyo̱ juṣṭa̱ṃ prokṣā̭mi̱ sarvḙbhyastvā de̱vebhyo̱ juṣṭa̱ṃ prokṣā̭mi |\nyo arva̭nta̱ṃ jighā̭ᳪṃ᳭sati̱ tama̱bhya̱mīti̱ varṷṇaḥ| pa̱ro marta̭: pa̱raḥ śvā || 5 ||"

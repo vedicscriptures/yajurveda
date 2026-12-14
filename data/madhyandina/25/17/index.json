@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 25,
+        "mantra": 17
+    },
     "number": 17,
     "text": "तन्नो॒ वातो॑ मयो॒भु वा॑तु भेष॒जं तन्मा॒ता पृ॑थि॒वी तत्पि॒ता द्यौ॑: ।\nतद् ग्रावा॑णः सोम॒सुतो॑ मयो॒भुव॒स्तद॑श्विना शृणुतं धिष्ण्या यु॒वम् ।। १७ ।।",
     "iast": "tanno̱ vāto̭ mayo̱bhu vā̭tu bheṣa̱jaṃ tanmā̱tā pṛ̭thi̱vī tatpi̱tā dyaṷ: |\ntad grāvā̭ṇaḥ soma̱suto̭ mayo̱bhuva̱stada̭śvinā śṛṇutaṃ dhiṣṇyā yu̱vam || 17 ||"

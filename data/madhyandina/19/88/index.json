@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 88
+    },
     "number": 88,
     "text": "मुख॒ᳪं᳭ सद॑स्य॒ शिर॒ इत् सते॑न जि॒ह्वा प॒वित्र॑म॒श्विना॒सन्त्सर॑स्वती ।\nचप्पं॒ न पा॒युर्भि॒षग॑स्य॒ वालो॑ व॒स्तिर्न शेपो॒ हर॑सा तर॒स्वी ।। ८८ ।।",
     "iast": "mukha̱ᳪṃ᳭ sada̭sya̱ śira̱ it satḙna ji̱hvā pa̱vitra̭ma̱śvinā̱santsara̭svatī |\ncappa̱ṃ na pā̱yurbhi̱ṣaga̭sya̱ vālo̭ va̱stirna śepo̱ hara̭sā tara̱svī || 88 ||"

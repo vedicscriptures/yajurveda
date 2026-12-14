@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 1
+    },
     "number": 1,
     "text": "इ॒मं मे॑ वरुण श्रु॒धी हव॑म॒द्या च॑ मृडय ।\nत्वाम॑स्व॒स्युराच॑के ।। १ ।।",
     "iast": "i̱maṃ mḙ varuṇa śru̱dhī hava̭ma̱dyā ca̭ mṛḍaya |\ntvāma̭sva̱syurāca̭ke || 1 ||"

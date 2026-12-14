@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 64
+    },
     "number": 64,
     "text": "यम॑ग्ने कव्यवाहन॒ त्वं चि॒न्मन्य॑से र॒यिम् । तन्नो॑ गी॒र्भिः श्र॒वाय्यं॑ देव॒त्रा प॑नया॒ युज॑म् ।। ६४ ।।",
     "iast": "yama̭gne kavyavāhana̱ tvaṃ ci̱nmanya̭se ra̱yim | tanno̭ gī̱rbhiḥ śra̱vāyya̭ṃ deva̱trā pa̭nayā̱ yuja̭m || 64 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 1,
+        "mantra": 17
+    },
     "number": 17,
     "text": "धृष्टि॑र॒स्यपा॑ऽग्ने अ॒ग्निमा॒मादं॑ जहि॒ निष्क्र॒व्याद॑ᳪं᳭ से॒धा दे॑व॒यजं॑ वह ।\nध्रु॒वम॑सि पृथि॒वीं दृ॑ᳪं᳭ह ब्रह्म॒वनि॑ त्वा क्षत्र॒वनि॑ सजात॒वन्युप॑दधामि॒ भातृ॑व्यस्य व॒धाय॑ ।। १७ ।।",
     "iast": "dhṛṣṭi̭ra̱syapā̭'gne a̱gnimā̱māda̭ṃ jahi̱ niṣkra̱vyāda̭ᳪṃ᳭ se̱dhā dḙva̱yaja̭ṃ vaha |\ndhru̱vama̭si pṛthi̱vīṃ dṛ̭ᳪṃ᳭ha brahma̱vani̭ tvā kṣatra̱vani̭ sajāta̱vanyupa̭dadhāmi̱ bhātṛ̭vyasya va̱dhāya̭ || 17 ||"

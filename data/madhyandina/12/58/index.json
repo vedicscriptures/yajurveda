@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 58
+    },
     "number": 58,
     "text": "सं वां॒ मना॑ᳪं᳭सि॒ सं व्र॒ता समु॑ चि॒त्तान्याक॑रम् ।\nअग्ने॑ पुरीष्याधि॒पा भ॑व॒ त्वं न॒ इष॒मूर्जं॒ यज॑मानाय धेहि ।। ५८ ।।",
     "iast": "saṃ vā̱ṃ manā̭ᳪṃ᳭si̱ saṃ vra̱tā samṷ ci̱ttānyāka̭ram |\nagnḙ purīṣyādhi̱pā bha̭va̱ tvaṃ na̱ iṣa̱mūrja̱ṃ yaja̭mānāya dhehi || 58 ||"

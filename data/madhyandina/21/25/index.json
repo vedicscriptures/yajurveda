@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 25
+    },
     "number": 25,
     "text": "व॒र्षाभि॑र्ऋ॒तुना॑ऽऽदि॒त्या स्तोमे॑ सप्तद॒शे स्तु॒ताः ।\nवै॒रू॒पेण॑ वि॒शौज॑सा ह॒विरिन्द्रे॒ वयो॑ दधुः ।। २५ ।।",
     "iast": "va̱rṣābhi̭rṛ̱tunā̭''di̱tyā stomḙ saptada̱śe stu̱tāḥ |\nvai̱rū̱peṇa̭ vi̱śauja̭sā ha̱virindre̱ vayo̭ dadhuḥ || 25 ||"

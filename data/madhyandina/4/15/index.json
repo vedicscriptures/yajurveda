@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 4,
+        "mantra": 15
+    },
     "number": 15,
     "text": "पुन॒र्मन॒: पुन॒रायु॑र्म॒ आऽग॒न् पुन॑: प्रा॒णः पुन॑रा॒त्मा म॒ आऽग॒न् पुन॒श्चक्षु॒: पुन॒: श्रोत्रं॑ म॒ आऽग॑न् ।\nवै॒श्वा॒न॒रो अद॑ब्धस्तनू॒पा अ॒ग्निर्न॑: पातु दुरि॒ताद॑व॒द्यात् ।। १५ ।।",
     "iast": "puna̱rmana̱: puna̱rāyṷrma̱ ā'ga̱n puna̭: prā̱ṇaḥ puna̭rā̱tmā ma̱ ā'ga̱n puna̱ścakṣu̱: puna̱: śrotra̭ṃ ma̱ ā'ga̭n |\nvai̱śvā̱na̱ro ada̭bdhastanū̱pā a̱gnirna̭: pātu duri̱tāda̭va̱dyāt || 15 ||"

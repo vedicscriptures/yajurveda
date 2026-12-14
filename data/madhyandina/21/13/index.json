@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 13
+    },
     "number": 13,
     "text": "तनू॒नपा॒च्छुचि॑व्रतस्तनू॒पाश्च॒ सर॑स्वती ।\nउ॒ष्णिहा॒ छन्द॑ इन्द्रि॒यं दि॑त्य॒वाड्गौर्वयो॑ दधुः ।। १३ ।।",
     "iast": "tanū̱napā̱cchuci̭vratastanū̱pāśca̱ sara̭svatī |\nu̱ṣṇihā̱ chanda̭ indri̱yaṃ di̭tya̱vāḍgaurvayo̭ dadhuḥ || 13 ||"

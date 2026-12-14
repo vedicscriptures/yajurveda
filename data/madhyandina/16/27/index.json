@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 27
+    },
     "number": 27,
     "text": "नम॒स्तक्ष॑भ्यो रथका॒रेभ्य॑श्च वो॒ नमो॒ नम॒: कुला॑लेभ्यः क॒र्मारे॑भ्यश्च वो॒ नमो॒ नमो॑ निषा॒देभ्य॑: पु॒ञ्जिष्टे॑भ्यश्च वो॒ नमो॒ नम॑: श्व॒निभ्यो॑ मृग॒युभ्य॑श्च वो॒ नम॑: ।। २७ ।।",
     "iast": "nama̱stakṣa̭bhyo rathakā̱rebhya̭śca vo̱ namo̱ nama̱: kulā̭lebhyaḥ ka̱rmārḙbhyaśca vo̱ namo̱ namo̭ niṣā̱debhya̭: pu̱ñjiṣṭḙbhyaśca vo̱ namo̱ nama̭: śva̱nibhyo̭ mṛga̱yubhya̭śca vo̱ nama̭: || 27 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 12
+    },
     "number": 12,
     "text": "तं प्र॒त्नथा॑ पू॒र्वथा॑ वि॒श्वथे॒मथा॑ ज्येष्ठ॒ता॑तिं बर्हि॒षद॑ᳪं᳭ स्व॒र्विद॑म् । प्र॒ती॒ची॒नं वृ॒जनं॑ दोहसे॒ धुनि॑मा॒शुं जय॑न्त॒मनु॒ यासु॒ वर्ध॑से ।\nउ॒प॒या॒मगृ॑हीतोऽसि॒ शण्डा॑य त्वै॒ष ते॒ योनि॑र्वी॒रतां॑ पा॒ह्यप॑मृष्ट॒: शण्डो॑ दे॒वास्त्वा॑ शुक्र॒पाः प्र ण॑य॒न्त्वना॑धृष्टाऽसि ।। १२ ।।",
     "iast": "taṃ pra̱tnathā̭ pū̱rvathā̭ vi̱śvathe̱mathā̭ jyeṣṭha̱tā̭tiṃ barhi̱ṣada̭ᳪṃ᳭ sva̱rvida̭m | pra̱tī̱cī̱naṃ vṛ̱jana̭ṃ dohase̱ dhuni̭mā̱śuṃ jaya̭nta̱manu̱ yāsu̱ vardha̭se |\nu̱pa̱yā̱magṛ̭hīto'si̱ śaṇḍā̭ya tvai̱ṣa te̱ yoni̭rvī̱ratā̭ṃ pā̱hyapa̭mṛṣṭa̱: śaṇḍo̭ de̱vāstvā̭ śukra̱pāḥ pra ṇa̭ya̱ntvanā̭dhṛṣṭā'si || 12 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 22,
+        "mantra": 15
+    },
     "number": 15,
     "text": "अ॒ग्निᳪं᳭ स्तोमे॑न बोधय समिधा॒नो अम॑र्त्यम् । ह॒व्या दे॒वेषु॑ नो दधत् ।। १५ ।।",
     "iast": "a̱gniᳪṃ᳭ stomḙna bodhaya samidhā̱no ama̭rtyam | ha̱vyā de̱veṣṷ no dadhat || 15 ||"

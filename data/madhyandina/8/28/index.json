@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 28
+    },
     "number": 28,
     "text": "एज॑तु॒ दश॑मास्यो॒ गर्भो॑ ज॒रायु॑णा स॒ह । यथा॒ऽयं वा॒युरेज॑ति॒ यथा॑ समु॒द्र एज॑ति । ए॒वा॒यं दश॑मास्यो॒ अस्र॑ज्ज॒रायु॑णा स॒ह ।। २८ ।।",
     "iast": "eja̭tu̱ daśa̭māsyo̱ garbho̭ ja̱rāyṷṇā sa̱ha | yathā̱'yaṃ vā̱yureja̭ti̱ yathā̭ samu̱dra eja̭ti | e̱vā̱yaṃ daśa̭māsyo̱ asra̭jja̱rāyṷṇā sa̱ha || 28 ||"

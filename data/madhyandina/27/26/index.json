@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 27,
+        "mantra": 26
+    },
     "number": 26,
     "text": "यश्चि॒दापो॑ महि॒ना प॒र्यप॑श्य॒द्दक्षं॒ दधा॑ना ज॒नय॑न्तीर्य॒ज्ञम् ।\nयो दे॒वेष्वधि॑ दे॒व एक॒ आसी॒त् कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ।। २६ ।।",
     "iast": "yaści̱dāpo̭ mahi̱nā pa̱ryapa̭śya̱ddakṣa̱ṃ dadhā̭nā ja̱naya̭ntīrya̱jñam |\nyo de̱veṣvadhi̭ de̱va eka̱ āsī̱t kasmai̭ de̱vāya̭ ha̱viṣā̭ vidhema || 26 ||"

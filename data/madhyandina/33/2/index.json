@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 2
+    },
     "number": 2,
     "text": "हर॑यो धू॒मके॑तवो॒ वात॑जूता॒ उप॒ द्यवि॑ । यत॑न्ते॒ वृथ॑ग॒ग्नय॑: ।। २ ।।",
     "iast": "hara̭yo dhū̱makḙtavo̱ vāta̭jūtā̱ upa̱ dyavi̭ | yata̭nte̱ vṛtha̭ga̱gnaya̭: || 2 ||"

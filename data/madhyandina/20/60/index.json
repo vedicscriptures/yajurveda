@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 60
+    },
     "number": 60,
     "text": "क॒व॒ष्यो न॒ व्यच॑स्वतीर॒श्विभ्यां॒ न दुरो॒ दिश॑: ।\nइन्द्रो॒ न रोद॑सी उ॒भे दु॒हे का॒मान्त्सर॑स्वती ।। ६० ।।",
     "iast": "ka̱va̱ṣyo na̱ vyaca̭svatīra̱śvibhyā̱ṃ na duro̱ diśa̭: |\nindro̱ na roda̭sī u̱bhe du̱he kā̱māntsara̭svatī || 60 ||"

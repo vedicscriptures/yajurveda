@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अ॒यं वे॒नश्चो॑दय॒त्पृश्नि॑गर्भा॒ ज्योति॑र्जरायू॒ रज॑सो वि॒माने॑ ।\nइ॒मम॒पाᳪं᳭ सं॑ग॒मे सूर्य॑स्य॒ शिशुं॒ न विप्रा॑ म॒तिभी॑ रिहन्ति ।\nउ॒प॒या॒मगृ॑हीतोऽसि॒ मर्का॑य त्वा ।। १६ ।।",
     "iast": "a̱yaṃ ve̱naśco̭daya̱tpṛśni̭garbhā̱ jyoti̭rjarāyū̱ raja̭so vi̱mānḙ |\ni̱mama̱pāᳪṃ᳭ sa̭ṃga̱me sūrya̭sya̱ śiśu̱ṃ na viprā̭ ma̱tibhī̭ rihanti |\nu̱pa̱yā̱magṛ̭hīto'si̱ markā̭ya tvā || 16 ||"

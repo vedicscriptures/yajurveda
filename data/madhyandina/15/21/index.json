@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 21
+    },
     "number": 21,
     "text": "अ॒यम॒ग्निः स॑ह॒स्रिणो॒ वाज॑स्य श॒तिन॒स्पति॑: । मू॒र्धा क॒वी र॑यी॒णाम् ।। २१ ।।",
     "iast": "a̱yama̱gniḥ sa̭ha̱sriṇo̱ vāja̭sya śa̱tina̱spati̭: | mū̱rdhā ka̱vī ra̭yī̱ṇām || 21 ||"

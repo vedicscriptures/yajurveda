@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 29
+    },
     "number": 29,
     "text": "को॑ऽसि कत॒मो॒ऽसि॒ कस्या॑सि॒ को नामा॑सि । यस्य॑ ते॒ नामाम॑न्महि॒ यं त्वा॒ सोमे॑नाती॑तृपाम । भूर्भुव॒: स्व॒: सुप्र॒जाः प्र॒जाभि॑: स्याᳪं᳭ सु॒वीरो॑ वी॒रैः सु॒पोष॒: पोषै॑: ।। २९ ।।",
     "iast": "ko̭'si kata̱mo̱'si̱ kasyā̭si̱ ko nāmā̭si | yasya̭ te̱ nāmāma̭nmahi̱ yaṃ tvā̱ somḙnātī̭tṛpāma | bhūrbhuva̱: sva̱: supra̱jāḥ pra̱jābhi̭: syāᳪṃ᳭ su̱vīro̭ vī̱raiḥ su̱poṣa̱: poṣai̭: || 29 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 80
+    },
     "number": 80,
     "text": "यत्रौ॑षधीः स॒मग्म॑त॒ राजा॑न॒: समि॑ताविव । विप्र॒: स उ॑च्यते भि॒षग्र॑क्षो॒हामी॑व॒चात॑नः ।। ८० ।।",
     "iast": "yatraṷṣadhīḥ sa̱magma̭ta̱ rājā̭na̱: sami̭tāviva | vipra̱: sa ṷcyate bhi̱ṣagra̭kṣo̱hāmī̭va̱cāta̭naḥ || 80 ||"

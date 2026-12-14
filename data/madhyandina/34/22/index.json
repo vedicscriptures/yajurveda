@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 22
+    },
     "number": 22,
     "text": "त्वमि॒मा ओष॑धीः सोम॒ विश्वा॒स्त्वम॒पो अ॑जनय॒स्त्वं गाः ।\nत्वमात॑तन्थो॒र्वन्तरि॑क्षं॒ त्वं ज्योति॑षा॒ वि तमो॑ ववर्थ ।। २२ ।।",
     "iast": "tvami̱mā oṣa̭dhīḥ soma̱ viśvā̱stvama̱po a̭janaya̱stvaṃ gāḥ |\ntvamāta̭tantho̱rvantari̭kṣa̱ṃ tvaṃ jyoti̭ṣā̱ vi tamo̭ vavartha || 22 ||"

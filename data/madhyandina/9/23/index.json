@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 9,
+        "mantra": 23
+    },
     "number": 23,
     "text": "वाज॑स्ये॒मं प्र॑स॒वः सु॑षु॒वेऽग्रे॒ सोम॒ᳪं᳭ राजा॑न॒मोष॑धीष्व॒प्सु । ता अ॒स्मभ्यं॒ मधु॑मतीर्भवन्तु व॒यᳪं᳭ रा॒ष्ट्रे जा॑गृयाम पु॒रोहि॑ता॒: स्वाहा॑ ।। २३ ।।",
     "iast": "vāja̭sye̱maṃ pra̭sa̱vaḥ sṷṣu̱ve'gre̱ soma̱ᳪṃ᳭ rājā̭na̱moṣa̭dhīṣva̱psu | tā a̱smabhya̱ṃ madhṷmatīrbhavantu va̱yaᳪṃ᳭ rā̱ṣṭre jā̭gṛyāma pu̱rohi̭tā̱: svāhā̭ || 23 ||"

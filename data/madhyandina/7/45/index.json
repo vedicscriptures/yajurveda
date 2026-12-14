@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 45
+    },
     "number": 45,
     "text": "रू॒पेण॑ वो रू॒पम॒भ्यागां॑ तु॒थो वो॑ वि॒श्ववे॑दा॒ वि भ॑जतु ।\nऋ॒तस्य॑ प॒था प्रेत॑ च॒न्द्रद॑क्षिणा॒ वि स्व॒: पश्य॒ व्यन्तरि॑क्षं॒ यत॑स्व सद॒स्यै॒: ।। ४५ ।।",
     "iast": "rū̱peṇa̭ vo rū̱pama̱bhyāgā̭ṃ tu̱tho vo̭ vi̱śvavḙdā̱ vi bha̭jatu |\nṛ̱tasya̭ pa̱thā preta̭ ca̱ndrada̭kṣiṇā̱ vi sva̱: paśya̱ vyantari̭kṣa̱ṃ yata̭sva sada̱syai̱: || 45 ||"

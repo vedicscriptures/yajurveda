@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 69
+    },
     "number": 69,
     "text": "तमिन्द्रं॑ प॒शव॒: सचा॒श्विनो॒भा सर॑स्वती ।\nदधा॑ना अ॒भ्य॒नूषत ह॒विषा॑ य॒ज्ञ इ॑न्द्रि॒यैः ।। ६९ ।।",
     "iast": "tamindra̭ṃ pa̱śava̱: sacā̱śvino̱bhā sara̭svatī |\ndadhā̭nā a̱bhya̱nūṣata ha̱viṣā̭ ya̱jña i̭ndri̱yaiḥ || 69 ||"

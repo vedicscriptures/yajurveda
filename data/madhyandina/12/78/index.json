@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 78
+    },
     "number": 78,
     "text": "ओष॑धी॒रिति॑ मातर॒स्तद्वो॑ देवी॒रुप॑ ब्रुवे । स॒नेय॒मश्वं॒ गां वास॑ आ॒त्मानं॒ तव॑ पूरुष ।। ७८ ।।",
     "iast": "oṣa̭dhī̱riti̭ mātara̱stadvo̭ devī̱rupa̭ bruve | sa̱neya̱maśva̱ṃ gāṃ vāsa̭ ā̱tmāna̱ṃ tava̭ pūruṣa || 78 ||"

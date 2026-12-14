@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 2
+    },
     "number": 2,
     "text": "यु॒क्तेन॒ मन॑सा व॒यं दे॒वस्य॑ सवि॒तुः स॒वे । स्व॒र्ग्या॒य॒ शक्त्या॑ ।। २ ।।",
     "iast": "yu̱ktena̱ mana̭sā va̱yaṃ de̱vasya̭ savi̱tuḥ sa̱ve | sva̱rgyā̱ya̱ śaktyā̭ || 2 ||"

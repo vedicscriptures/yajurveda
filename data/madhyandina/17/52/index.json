@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 52
+    },
     "number": 52,
     "text": "यस्य॑ कु॒र्मो गृ॒हे ह॒विस्तम॑ग्ने वर्धया॒ त्वम् ।\nतस्मै॑ दे॒वा अधि॑ ब्रुवन्न॒यं च॒ ब्रह्म॑ण॒स्पति॑: ।। ५२ ।।",
     "iast": "yasya̭ ku̱rmo gṛ̱he ha̱vistama̭gne vardhayā̱ tvam |\ntasmai̭ de̱vā adhi̭ bruvanna̱yaṃ ca̱ brahma̭ṇa̱spati̭: || 52 ||"

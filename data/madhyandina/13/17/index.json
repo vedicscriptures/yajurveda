@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 13,
+        "mantra": 17
+    },
     "number": 17,
     "text": "प्र॒जाप॑तिष्ट्वा सादयत्व॒पां पृ॒ष्ठे स॑मु॒द्रस्येम॑न् । व्यच॑स्वतीं॒ प्रथ॑स्वतीं॒ प्रथ॑स्व पृथि॒व्य॒सि ।। १७ ।।",
     "iast": "pra̱jāpa̭tiṣṭvā sādayatva̱pāṃ pṛ̱ṣṭhe sa̭mu̱drasyema̭n | vyaca̭svatī̱ṃ pratha̭svatī̱ṃ pratha̭sva pṛthi̱vya̱si || 17 ||"

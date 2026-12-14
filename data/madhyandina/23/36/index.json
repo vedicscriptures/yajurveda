@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 36
+    },
     "number": 36,
     "text": "नार्य॑स्ते॒ पत्न्यो॒ लोम॒ विचि॑न्वन्तु मनी॒षया॑ ।\nदे॒वानां॒ पत्न्यो॒ दिश॑: सू॒चीभि॑: शम्यन्तु त्वा ।। ३६ ।।",
     "iast": "nārya̭ste̱ patnyo̱ loma̱ vici̭nvantu manī̱ṣayā̭ |\nde̱vānā̱ṃ patnyo̱ diśa̭: sū̱cībhi̭: śamyantu tvā || 36 ||"

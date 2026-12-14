@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 10,
+        "mantra": 5
+    },
     "number": 5,
     "text": "सोम॑स्य॒ त्विषि॑रसि॒ तवे॑व मे॒ त्विषि॑र्भूयात् । अ॒ग्नये॒ स्वाहा॒ सोमा॑य॒ स्वाहा॑ सवि॒त्रे स्वाहा॒ सर॑स्वत्यै॒ स्वाहा॑\nपू॒ष्णे स्वाहा॒ बृह॒स्पत॑ये॒ स्वाहेन्द्रा॑य॒ स्वाहा॒ घोषा॑य॒ स्वाहा॒ श्लोका॑य॒ स्वाहा\nऽᳪं᳭शा॑य॒ स्वाहा॒ भगा॑य॒ स्वाहा॑ ऽर्य॒म्णे स्वाहा॑ ।। ५ ।।",
     "iast": "soma̭sya̱ tviṣi̭rasi̱ tavḙva me̱ tviṣi̭rbhūyāt | a̱gnaye̱ svāhā̱ somā̭ya̱ svāhā̭ savi̱tre svāhā̱ sara̭svatyai̱ svāhā̭\npū̱ṣṇe svāhā̱ bṛha̱spata̭ye̱ svāhendrā̭ya̱ svāhā̱ ghoṣā̭ya̱ svāhā̱ ślokā̭ya̱ svāhā\n'ᳪṃ᳭śā̭ya̱ svāhā̱ bhagā̭ya̱ svāhā̭ 'rya̱mṇe svāhā̭ || 5 ||"

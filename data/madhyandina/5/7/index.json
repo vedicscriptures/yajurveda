@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 7
+    },
     "number": 7,
     "text": "अ॒ᳪं᳭शुर॑ᳪं᳭शुष्टे देव सो॒माप्या॑यता॒मिन्द्रा॑यैकधन॒विदे॑ । आ तुभ्य॒मिन्द्र॒: प्याय॑ता॒मा त्वमिन्द्रा॑य प्यायस्व । आ प्या॑यया॒स्मान्त्सखी॑न्त्स॒न्या मे॒धया॑ स्व॒स्ति ते॑ देव सोम सु॒त्याम॑शीय । एष्टा॒ राय॒: प्रेषे भगा॑य ऋ॒तमृ॑तवा॒दिभ्यो॒ नमो॒ द्यावा॑पृथि॒वीभ्या॑म् ।। ७ ।।",
     "iast": "a̱ᳪṃ᳭śura̭ᳪṃ᳭śuṣṭe deva so̱māpyā̭yatā̱mindrā̭yaikadhana̱vidḙ | ā tubhya̱mindra̱: pyāya̭tā̱mā tvamindrā̭ya pyāyasva | ā pyā̭yayā̱smāntsakhī̭ntsa̱nyā me̱dhayā̭ sva̱sti tḙ deva soma su̱tyāma̭śīya | eṣṭā̱ rāya̱: preṣe bhagā̭ya ṛ̱tamṛ̭tavā̱dibhyo̱ namo̱ dyāvā̭pṛthi̱vībhyā̭m || 7 ||"

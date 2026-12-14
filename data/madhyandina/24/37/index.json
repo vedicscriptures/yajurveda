@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 37
+    },
     "number": 37,
     "text": "अ॒न्य॒वा॒पो॒ऽर्धमा॒साना॒मृश्यो॑ म॒यूर॑: सुप॒र्णस्ते ग॑न्ध॒र्वाणा॑म॒पामु॒द्रो मा॒सां क॒श्यपो॑ रो॒हित्कु॑ण्डृ॒णाची॑ गो॒लत्ति॑का॒ ते॑ऽप्स॒रसां॑ मृ॒त्यवे॑ऽसि॒तः ।। ३७ ।।",
     "iast": "a̱nya̱vā̱po̱'rdhamā̱sānā̱mṛśyo̭ ma̱yūra̭: supa̱rṇaste ga̭ndha̱rvāṇā̭ma̱pāmu̱dro mā̱sāṃ ka̱śyapo̭ ro̱hitkṷṇḍṛ̱ṇācī̭ go̱latti̭kā̱ tḙ'psa̱rasā̭ṃ mṛ̱tyavḙ'si̱taḥ || 37 ||"

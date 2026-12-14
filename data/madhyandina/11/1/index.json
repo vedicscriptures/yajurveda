@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यु॒ञ्जा॒नः प्र॑थ॒मं मन॑स्त॒त्त्वाय॑ सवि॒ता धिय॑: । अ॒ग्नेर्ज्योति॑र्नि॒चाय्य॑ पृथि॒व्या अध्याऽभ॑रत् ।। १ ।।",
     "iast": "yu̱ñjā̱naḥ pra̭tha̱maṃ mana̭sta̱ttvāya̭ savi̱tā dhiya̭: | a̱gnerjyoti̭rni̱cāyya̭ pṛthi̱vyā adhyā'bha̭rat || 1 ||"

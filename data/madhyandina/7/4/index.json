@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 4
+    },
     "number": 4,
     "text": "उ॒प॒या॒मगृ॑हीतोऽस्य॒न्तर्य॑च्छ मघवन् पा॒हि सोम॑म् । उ॒रु॒ष्य राय॒ एषो॑ यजस्व ।। ४।।",
     "iast": "u̱pa̱yā̱magṛ̭hīto'sya̱ntarya̭ccha maghavan pā̱hi soma̭m | u̱ru̱ṣya rāya̱ eṣo̭ yajasva || 4||"

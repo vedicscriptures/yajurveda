@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 52
+    },
     "number": 52,
     "text": "अ॒यं ते॒ योनि॑र्ऋ॒त्वियो॒ यतो॑ जा॒तो अरो॑चथाः । तं जा॒नन्न॑ग्न॒ आरो॒हाथा॑ नो वर्धया र॒यिम् ।। ५२ ।।",
     "iast": "a̱yaṃ te̱ yoni̭rṛ̱tviyo̱ yato̭ jā̱to aro̭cathāḥ | taṃ jā̱nanna̭gna̱ āro̱hāthā̭ no vardhayā ra̱yim || 52 ||"

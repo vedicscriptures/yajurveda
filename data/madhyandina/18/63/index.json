@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 63
+    },
     "number": 63,
     "text": "प्र॒स्त॒रेण॑ परि॒धिना॑ स्रु॒चा वेद्या॑ च ब॒र्हिषा॑ ।\nऋ॒चेमं य॒ज्ञं नो॑ नय॒ स्व॒र्दे॒वेषु॒ गन्त॑वे ।। ६३ ।।",
     "iast": "pra̱sta̱reṇa̭ pari̱dhinā̭ sru̱cā vedyā̭ ca ba̱rhiṣā̭ |\nṛ̱cemaṃ ya̱jñaṃ no̭ naya̱ sva̱rde̱veṣu̱ ganta̭ve || 63 ||"

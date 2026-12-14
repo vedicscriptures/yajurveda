@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 5
+    },
     "number": 5,
     "text": "स॒मिद॑सि सूर्य॑स्त्वा पु॒रस्ता॑त् पातु॒ कस्या॑श्चिद॒भिश॑स्त्यै । सवि॒तुर्बा॒हू स्थ॒ ऊर्ण॑म्म्रदसं त्वा स्तृणामि स्वास॒स्थं दे॒वेभ्य॒ आ त्वा॒ वस॑वो रु॒द्रा आ॑दि॒त्याः स॑दन्तु ।। ५ ।।",
     "iast": "sa̱mida̭si sūrya̭stvā pu̱rastā̭t pātu̱ kasyā̭ścida̱bhiśa̭styai | savi̱turbā̱hū stha̱ ūrṇa̭mmradasaṃ tvā stṛṇāmi svāsa̱sthaṃ de̱vebhya̱ ā tvā̱ vasa̭vo ru̱drā ā̭di̱tyāḥ sa̭dantu || 5 ||"

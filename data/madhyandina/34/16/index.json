@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 16
+    },
     "number": 16,
     "text": "प्र म॑न्महे शवसा॒नाय॑ शू॒षमा॑ङ्गू॒षं गिर्व॑णसे अङ्गिर॒स्वत् ।\nसु॒वृ॒क्तिभि॑ स्तुव॒त ऋ॑ग्मि॒यायार्चा॑मा॒र्कं नरे॒ विश्रु॑ताय ।। १६ ।।",
     "iast": "pra ma̭nmahe śavasā̱nāya̭ śū̱ṣamā̭ṅgū̱ṣaṃ girva̭ṇase aṅgira̱svat |\nsu̱vṛ̱ktibhi̭ stuva̱ta ṛ̭gmi̱yāyārcā̭mā̱rkaṃ nare̱ viśrṷtāya || 16 ||"

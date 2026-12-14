@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 25
+    },
     "number": 25,
     "text": "परि॒ वाज॑पतिः क॒विर॒ग्निर्ह॒व्यान्य॑क्रमीत् । दध॒द्रत्ना॑नि दा॒शुषे॑ ।। २५ ।।",
     "iast": "pari̱ vāja̭patiḥ ka̱vira̱gnirha̱vyānya̭kramīt | dadha̱dratnā̭ni dā̱śuṣḙ || 25 ||"

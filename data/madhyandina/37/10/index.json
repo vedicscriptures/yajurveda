@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 37,
+        "mantra": 10
+    },
     "number": 10,
     "text": "ऋ॒जवे॑ त्वा सा॒धवे॑ त्वा सुक्षि॒त्यै त्वा॑ । म॒खाय॑ त्वा म॒खस्य॑ त्वा शी॒र्ष्णे । म॒खाय॑ त्वा म॒खस्य॑ त्वा शी॒र्ष्णे । म॒खाय॑ त्वा म॒खस्य॑ त्वा शी॒र्ष्णे ।। १० ।।",
     "iast": "ṛ̱javḙ tvā sā̱dhavḙ tvā sukṣi̱tyai tvā̭ | ma̱khāya̭ tvā ma̱khasya̭ tvā śī̱rṣṇe | ma̱khāya̭ tvā ma̱khasya̭ tvā śī̱rṣṇe | ma̱khāya̭ tvā ma̱khasya̭ tvā śī̱rṣṇe || 10 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 16
+    },
     "number": 16,
     "text": "सं वर्च॑सा॒ पय॑सा॒ सं त॒नूभि॒रग॑न्महि॒ मन॑सा॒ सᳪं᳭  शि॒वेन॑ ।\nत्वष्टा॑ सु॒दत्रो॒ वि द॑धातु॒ रायोऽनु॑मार्ष्टु त॒न्वो यद्विलि॑ष्टम् ।। १६ ।।",
     "iast": "saṃ varca̭sā̱ paya̭sā̱ saṃ ta̱nūbhi̱raga̭nmahi̱ mana̭sā̱ saᳪṃ᳭  śi̱vena̭ |\ntvaṣṭā̭ su̱datro̱ vi da̭dhātu̱ rāyo'nṷmārṣṭu ta̱nvo yadvili̭ṣṭam || 16 ||"

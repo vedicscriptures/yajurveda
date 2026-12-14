@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 13,
+        "mantra": 1
+    },
     "number": 1,
     "text": "मयि॑ गृह्णा॒म्यग्रे॑ अ॒ग्निᳪं᳭ रा॒यस्पोषा॑य सुप्रजा॒स्त्वाय॑ सु॒वीर्या॑य । मामु॑ दे॒वता॑: सचन्ताम् ।। १ ।।",
     "iast": "mayi̭ gṛhṇā̱myagrḙ a̱gniᳪṃ᳭ rā̱yaspoṣā̭ya suprajā̱stvāya̭ su̱vīryā̭ya | māmṷ de̱vatā̭: sacantām || 1 ||"

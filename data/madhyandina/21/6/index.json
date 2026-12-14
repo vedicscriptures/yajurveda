@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 6
+    },
     "number": 6,
     "text": "सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हस॑ᳪं᳭ सु॒शर्मा॑ण॒मदि॑तिᳪं᳭ सु॒प्रणी॑तिम् ।\nदैवीं॒ नाव॑ᳪं᳭ स्वरि॒त्रामना॑गस॒मस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ।। ६ ।।",
     "iast": "su̱trāmā̭ṇaṃ pṛthi̱vīṃ dyāma̭ne̱hasa̭ᳪṃ᳭ su̱śarmā̭ṇa̱madi̭tiᳪṃ᳭ su̱praṇī̭tim |\ndaivī̱ṃ nāva̭ᳪṃ᳭ svari̱trāmanā̭gasa̱masra̭vantī̱mā rṷhemā sva̱stayḙ || 6 ||"

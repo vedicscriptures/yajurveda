@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 64
+    },
     "number": 64,
     "text": "यस्या॑स्ते घोर आ॒सञ्जु॒होम्ये॒षां ब॒न्धाना॑मव॒सर्ज॑नाय ।\nयां त्वा॒ जनो॒ भूमि॒रिति॑ प्र॒मन्द॑ते॒ निरृ॑तिं त्वा॒ऽहं परि॑वेद वि॒श्वत॑: ।। ६४ ।।",
     "iast": "yasyā̭ste ghora ā̱sañju̱homye̱ṣāṃ ba̱ndhānā̭mava̱sarja̭nāya |\nyāṃ tvā̱ jano̱ bhūmi̱riti̭ pra̱manda̭te̱ nirṛ̭tiṃ tvā̱'haṃ pari̭veda vi̱śvata̭: || 64 ||"

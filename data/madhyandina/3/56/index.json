@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 56
+    },
     "number": 56,
     "text": "व॒यᳪं᳭ सो॑म व्र॒ते तव॒ मन॑स्त॒नूषु॒ बिभ्र॑तः । प्र॒जाव॑न्तः सचेमहि ।। ५६ ।।",
     "iast": "va̱yaᳪṃ᳭ so̭ma vra̱te tava̱ mana̭sta̱nūṣu̱ bibhra̭taḥ | pra̱jāva̭ntaḥ sacemahi || 56 ||"

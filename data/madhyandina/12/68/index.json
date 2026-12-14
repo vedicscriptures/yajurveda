@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 68
+    },
     "number": 68,
     "text": "यु॒नक्त॒ सीरा॒ वि यु॒गा त॑नुध्वं कृ॒ते योनौ॑ वपते॒ह बीज॑म् ।\nगि॒रा च॑ श्रु॒ष्टिः सभ॑रा॒ अस॑न्नो॒ नेदी॑य॒ इत्सृ॒ण्य॒: प॒क्वमेया॑त् ।। ६८ ।।",
     "iast": "yu̱nakta̱ sīrā̱ vi yu̱gā ta̭nudhvaṃ kṛ̱te yonaṷ vapate̱ha bīja̭m |\ngi̱rā ca̭ śru̱ṣṭiḥ sabha̭rā̱ asa̭nno̱ nedī̭ya̱ itsṛ̱ṇya̱: pa̱kvameyā̭t || 68 ||"

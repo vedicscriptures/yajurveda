@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 49
+    },
     "number": 49,
     "text": "वि पाज॑सा पृ॒थुना॒ शोशु॑चानो॒ बाध॑स्व द्वि॒षो र॒क्षसो॒ अमी॑वाः ।\nसु॒शर्म॑णो बृह॒तः शर्म॑णि स्याम॒ग्नेर॒हᳪं᳭ सु॒हव॑स्य॒ प्रणी॑तौ ।। ४९ ।।",
     "iast": "vi pāja̭sā pṛ̱thunā̱ śośṷcāno̱ bādha̭sva dvi̱ṣo ra̱kṣaso̱ amī̭vāḥ |\nsu̱śarma̭ṇo bṛha̱taḥ śarma̭ṇi syāma̱gnera̱haᳪṃ᳭ su̱hava̭sya̱ praṇī̭tau || 49 ||"

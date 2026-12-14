@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 25,
+        "mantra": 32
+    },
     "number": 32,
     "text": "यदश्व॑स्य क्र॒विषो॒ मक्षि॒काश॒ यद्वा॒ स्वरौ॒ स्वधि॑तौ रि॒प्तमस्ति॑ ।\nयद्धस्त॑योः शमि॒तुर्यन्न॒खेषु॒ सर्वा॒ ता ते॒ अपि॑ दे॒वेष्व॑स्तु ।। ३२ ।।",
     "iast": "yadaśva̭sya kra̱viṣo̱ makṣi̱kāśa̱ yadvā̱ svarau̱ svadhi̭tau ri̱ptamasti̭ |\nyaddhasta̭yoḥ śami̱turyanna̱kheṣu̱ sarvā̱ tā te̱ api̭ de̱veṣva̭stu || 32 ||"

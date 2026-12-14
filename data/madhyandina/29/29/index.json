@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 29,
+        "mantra": 29
+    },
     "number": 29,
     "text": "प्रा॒चीनं॑ ब॒र्हिः प्र॒दिशा॑ पृथि॒व्या वस्तो॑र॒स्या वृ॑ज्यते॒ अग्रे॒ अह्ना॑म् ।\nव्यु॑ प्रथते वित॒रं वरी॑यो दे॒वेभ्यो॒ अदि॑तये स्यो॒नम् ।। २९ ।।",
     "iast": "prā̱cīna̭ṃ ba̱rhiḥ pra̱diśā̭ pṛthi̱vyā vasto̭ra̱syā vṛ̭jyate̱ agre̱ ahnā̭m |\nvyṷ prathate vita̱raṃ varī̭yo de̱vebhyo̱ adi̭taye syo̱nam || 29 ||"

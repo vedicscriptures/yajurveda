@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 77
+    },
     "number": 77,
     "text": "ओष॑धी॒: प्रति॑ मोदध्वं॒ पुष्प॑वतीः प्र॒सूव॑रीः । अश्वा॑ इव स॒जित्व॑रीर्वी॒रुध॑: पारयि॒ष्णव॑: ।। ७७ ।।",
     "iast": "oṣa̭dhī̱: prati̭ modadhva̱ṃ puṣpa̭vatīḥ pra̱sūva̭rīḥ | aśvā̭ iva sa̱jitva̭rīrvī̱rudha̭: pārayi̱ṣṇava̭: || 77 ||"

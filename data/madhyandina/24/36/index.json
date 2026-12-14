@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 36
+    },
     "number": 36,
     "text": "ए॒ण्यह्नो॑ म॒ण्डूको॒ मूषि॑का ति॒त्तिरि॒स्ते स॒र्पाणां॑ लोपा॒श आ॑श्वि॒नः कृष्णो॒ रात्र्या॒ ऋक्षो॑ ज॒तूः सु॑षि॒लीका॒ त इ॑तरज॒नानां॒ जह॑का वैष्ण॒वी ।। ३६ ।।",
     "iast": "e̱ṇyahno̭ ma̱ṇḍūko̱ mūṣi̭kā ti̱ttiri̱ste sa̱rpāṇā̭ṃ lopā̱śa ā̭śvi̱naḥ kṛṣṇo̱ rātryā̱ ṛkṣo̭ ja̱tūḥ sṷṣi̱līkā̱ ta i̭taraja̱nānā̱ṃ jaha̭kā vaiṣṇa̱vī || 36 ||"

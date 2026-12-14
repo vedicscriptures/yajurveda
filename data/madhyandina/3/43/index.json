@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 43
+    },
     "number": 43,
     "text": "उप॑हूता इ॒ह गाव॒ उप॑हूता अजा॒वय॑: । अथो॒ अन्न॑स्य की॒लाल॒ उप॑हूतो गृ॒हेषु॑ नः । क्षेमा॑य व॒: शान्त्यै॒ प्रप॑द्ये शि॒वᳪं᳭ श॒ग्मᳪं᳭ शं॒यो: शं॒यो:।। ४३ ।।",
     "iast": "upa̭hūtā i̱ha gāva̱ upa̭hūtā ajā̱vaya̭: | atho̱ anna̭sya kī̱lāla̱ upa̭hūto gṛ̱heṣṷ naḥ | kṣemā̭ya va̱: śāntyai̱ prapa̭dye śi̱vaᳪṃ᳭ śa̱gmaᳪṃ᳭ śa̱ṃyo: śa̱ṃyo:|| 43 ||"

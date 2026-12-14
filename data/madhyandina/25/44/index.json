@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 25,
+        "mantra": 44
+    },
     "number": 44,
     "text": "न वा उ॑ ए॒तन्म्रि॑यसे॒ न रि॑ष्यसि दे॒वाँ२ इदे॑षि प॒थिभि॑: सु॒गेभि॑: ।\nहरी॑ ते॒ युञ्जा॒ पृष॑ती अभूता॒मुपा॑स्थाद्वा॒जी धु॒रि रास॑भस्य ।। ४४ ।।",
     "iast": "na vā ṷ e̱tanmri̭yase̱ na ri̭ṣyasi de̱vām̐2 idḙṣi pa̱thibhi̭: su̱gebhi̭: |\nharī̭ te̱ yuñjā̱ pṛṣa̭tī abhūtā̱mupā̭sthādvā̱jī dhu̱ri rāsa̭bhasya || 44 ||"

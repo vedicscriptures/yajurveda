@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 13
+    },
     "number": 13,
     "text": "प॒ष्ठ॒वाहो॑ वि॒राज॑ उ॒क्षाणो॑ बृह॒त्या ऋ॑ष॒भाः क॒कुभे॑ऽन॒ड्वाह॑: प॒ङ्क्त्यै धे॒नवो॑ऽतिच्छन्दसे ।। १३ ।।",
     "iast": "pa̱ṣṭha̱vāho̭ vi̱rāja̭ u̱kṣāṇo̭ bṛha̱tyā ṛ̭ṣa̱bhāḥ ka̱kubhḙ'na̱ḍvāha̭: pa̱ṅktyai dhe̱navo̭'ticchandase || 13 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 32,
+        "mantra": 2
+    },
     "number": 2,
     "text": "सर्वे॑ निमे॒षा ज॑ज्ञिरे वि॒द्युत॒: पुरु॑षा॒दधि॑ ।\nनै॑नमू॒र्ध्वं न ति॒र्यञ्चं॒ न मध्ये॒ परि॑ जग्रभत् ।। २ ।।",
     "iast": "sarvḙ nime̱ṣā ja̭jñire vi̱dyuta̱: purṷṣā̱dadhi̭ |\nnai̭namū̱rdhvaṃ na ti̱ryañca̱ṃ na madhye̱ pari̭ jagrabhat || 2 ||"

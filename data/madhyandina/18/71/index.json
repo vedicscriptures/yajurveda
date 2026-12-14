@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 71
+    },
     "number": 71,
     "text": "मृ॒गो न भी॒मः कु॑च॒रो गि॑रि॒ष्ठाः प॑रा॒वत॒ आ ज॑गन्था॒ पर॑स्याः ।\nसृ॒कᳪं᳭स॒ᳪं᳭शाय॑ प॒विमि॑न्द्र ति॒ग्मं वि शत्रू॑न् ताढि॒ वि मृधो॑ नुदस्व ।। ७१ ।।",
     "iast": "mṛ̱go na bhī̱maḥ kṷca̱ro gi̭ri̱ṣṭhāḥ pa̭rā̱vata̱ ā ja̭ganthā̱ para̭syāḥ |\nsṛ̱kaᳪṃ᳭sa̱ᳪṃ᳭śāya̭ pa̱vimi̭ndra ti̱gmaṃ vi śatrṷ̄n tāḍhi̱ vi mṛdho̭ nudasva || 71 ||"

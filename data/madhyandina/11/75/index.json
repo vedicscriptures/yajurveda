@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 75
+    },
     "number": 75,
     "text": "अह॑रह॒रप्र॑यावं॒ भर॒न्तोऽश्वा॑येव॒ तिष्ठ॑ते घा॒सम॑स्मै । रा॒यस्पोषे॑ण॒ समि॒षा मद॒न्तोऽग्ने॒ मा ते॒ प्रति॑वेशा रिषाम ।। ७५ ।।",
     "iast": "aha̭raha̱rapra̭yāva̱ṃ bhara̱nto'śvā̭yeva̱ tiṣṭha̭te ghā̱sama̭smai | rā̱yaspoṣḙṇa̱ sami̱ṣā mada̱nto'gne̱ mā te̱ prati̭veśā riṣāma || 75 ||"

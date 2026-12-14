@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 23
+    },
     "number": 23,
     "text": "दे॒वेन॑ नो॒ मन॑सा देव सोम रा॒यो भा॒गᳪं᳭ स॑हसावन्न॒भि यु॑ध्य ।\nमा त्वा त॑न॒दीशि॑षे वी॒र्य॒स्यो॒भये॑भ्य॒: प्रचि॑कित्सा॒ गवि॑ष्टौ ।। २३ ।।",
     "iast": "de̱vena̭ no̱ mana̭sā deva soma rā̱yo bhā̱gaᳪṃ᳭ sa̭hasāvanna̱bhi yṷdhya |\nmā tvā ta̭na̱dīśi̭ṣe vī̱rya̱syo̱bhayḙbhya̱: praci̭kitsā̱ gavi̭ṣṭau || 23 ||"

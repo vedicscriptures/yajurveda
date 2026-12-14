@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 36
+    },
     "number": 36,
     "text": "बृह॑स्पते॒ परि॑ दीया॒ रथे॑न रक्षो॒हाऽमित्राँ॑२ अप॒बाध॑मानः ।\nप्र॒भ॒ञ्जन्त्सेना॑: प्रमृ॒णो यु॒धा जय॑न्न॒स्माक॑मेध्यवि॒ता रथा॑नाम् ।। ३६ ।।",
     "iast": "bṛha̭spate̱ pari̭ dīyā̱ rathḙna rakṣo̱hā'mitrā̭m̐2 apa̱bādha̭mānaḥ |\npra̱bha̱ñjantsenā̭: pramṛ̱ṇo yu̱dhā jaya̭nna̱smāka̭medhyavi̱tā rathā̭nām || 36 ||"

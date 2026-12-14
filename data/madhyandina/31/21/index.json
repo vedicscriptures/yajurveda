@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 21
+    },
     "number": 21,
     "text": "रु॒चं ब्रा॒ह्मं ज॒नय॑न्तो दे॒वा अग्रे॒ तद॑ब्रुवन् ।\nयस्त्वै॒वं ब्रा॑ह्म॒णो वि॒द्यात्तस्य॑ दे॒वा अ॑स॒न् वशे॑ ।। २१ ।।",
     "iast": "ru̱caṃ brā̱hmaṃ ja̱naya̭nto de̱vā agre̱ tada̭bruvan |\nyastvai̱vaṃ brā̭hma̱ṇo vi̱dyāttasya̭ de̱vā a̭sa̱n vaśḙ || 21 ||"

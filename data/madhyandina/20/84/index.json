@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 84
+    },
     "number": 84,
     "text": "पा॒व॒का न॒: सर॑स्वती॒ वाजे॑भिर्वा॒जिनी॑वती ।\nय॒ज्ञं व॑ष्टु धि॒याव॑सुः ।। ८४ ।।",
     "iast": "pā̱va̱kā na̱: sara̭svatī̱ vājḙbhirvā̱jinī̭vatī |\nya̱jñaṃ va̭ṣṭu dhi̱yāva̭suḥ || 84 ||"

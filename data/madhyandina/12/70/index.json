@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 70
+    },
     "number": 70,
     "text": "घृ॒तेन॒ सीता॒ मधु॑ना॒ सम॑ज्यतां॒ विश्वै॑र्दे॒वैरनु॑मता म॒रुद्भि॑: ।\nऊर्ज॑स्वती॒ पय॑सा॒ पिन्व॑माना॒स्मान्त्सी॑ते॒ पय॑सा॒ऽभ्याव॑वृत्स्व ।। ७० ।।",
     "iast": "ghṛ̱tena̱ sītā̱ madhṷnā̱ sama̭jyatā̱ṃ viśvai̭rde̱vairanṷmatā ma̱rudbhi̭: |\nūrja̭svatī̱ paya̭sā̱ pinva̭mānā̱smāntsī̭te̱ paya̭sā̱'bhyāva̭vṛtsva || 70 ||"

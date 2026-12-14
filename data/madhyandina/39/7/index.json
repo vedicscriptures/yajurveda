@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 39,
+        "mantra": 7
+    },
     "number": 7,
     "text": "उ॒ग्रश्च॑ भी॒मश्च॒ ध्वा॒न्तश्च॒ धुनि॑श्च ।\nसा॒स॒ह्वाँश्चा॑भियु॒ग्वा च॑ वि॒क्षिप॒: स्वाहा॑ ।। ७ ।।",
     "iast": "u̱graśca̭ bhī̱maśca̱ dhvā̱ntaśca̱ dhuni̭śca |\nsā̱sa̱hvām̐ścā̭bhiyu̱gvā ca̭ vi̱kṣipa̱: svāhā̭ || 7 ||"

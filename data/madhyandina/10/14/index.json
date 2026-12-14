@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 10,
+        "mantra": 14
+    },
     "number": 14,
     "text": "ऊ॒र्ध्वामा रो॑ह प॒ङ्क्तिस्त्वा॑ऽवतु शाक्वररैव॒ते साम॑नी त्रिणवत्रयस्त्रि॒ᳪं᳭शौ॒ स्तोमौ॑ हेमन्तशिशि॒रावृ॒तू वर्चो॒ द्रवि॑णं॒ प्रत्य॑स्तं॒ नमु॑चे॒: शिर॑: ।। १४ ।।",
     "iast": "ū̱rdhvāmā ro̭ha pa̱ṅktistvā̭'vatu śākvararaiva̱te sāma̭nī triṇavatrayastri̱ᳪṃ᳭śau̱ stomaṷ hemantaśiśi̱rāvṛ̱tū varco̱ dravi̭ṇa̱ṃ pratya̭sta̱ṃ namṷce̱: śira̭: || 14 ||"

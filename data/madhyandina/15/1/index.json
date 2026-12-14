@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अग्ने॑ जा॒तान् प्र णु॑दा नः स॒पत्ना॒न् प्रत्यजा॑तान् नुद जातवेदः।\nअधि॑ नो ब्रूहि सु॒मना॒ अहे॑डँ॒स्तव॑ स्याम॒ शर्मँ॑स्त्रि॒वरू॑थ उ॒द्भौ ।। १ ।।",
     "iast": "agnḙ jā̱tān pra ṇṷdā naḥ sa̱patnā̱n pratyajā̭tān nuda jātavedaḥ|\nadhi̭ no brūhi su̱manā̱ ahḙḍa̱m̐stava̭ syāma̱ śarma̭m̐stri̱varṷ̄tha u̱dbhau || 1 ||"

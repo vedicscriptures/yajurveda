@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 7
+    },
     "number": 7,
     "text": "बा॒हू मे॒ बल॑मिन्द्रि॒यᳪं᳭ हस्तौ॑ मे॒ कर्म॑ वी॒र्य॒म् । आ॒त्मा क्ष॒त्रमुरो॒ मम॑ ।। ७ ।।",
     "iast": "bā̱hū me̱ bala̭mindri̱yaᳪṃ᳭ hastaṷ me̱ karma̭ vī̱rya̱m | ā̱tmā kṣa̱tramuro̱ mama̭ || 7 ||"

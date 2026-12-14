@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 15
+    },
     "number": 15,
     "text": "वसु॑ च मे वस॒तिश्च॑ मे॒ कर्म॑ च मे॒ शक्ति॑श्च॒ मे ऽर्थ॑श्च म॒ एम॑श्च म इ॒त्या च॑ मे॒ गति॑श्च मे य॒ज्ञेन॑ कल्पन्ताम् ।। १५ ।।",
     "iast": "vasṷ ca me vasa̱tiśca̭ me̱ karma̭ ca me̱ śakti̭śca̱ me 'rtha̭śca ma̱ ema̭śca ma i̱tyā ca̭ me̱ gati̭śca me ya̱jñena̭ kalpantām || 15 ||"

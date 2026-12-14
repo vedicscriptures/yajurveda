@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 115
+    },
     "number": 115,
     "text": "आ ते॑ व॒त्सो मनो॑ यमत्पर॒माच्चि॑त्स॒धस्था॑त् । अग्ने॒ त्वाङ्का॑मया गि॒रा ।। ११५ ।।",
     "iast": "ā tḙ va̱tso mano̭ yamatpara̱mācci̭tsa̱dhasthā̭t | agne̱ tvāṅkā̭mayā gi̱rā || 115 ||"

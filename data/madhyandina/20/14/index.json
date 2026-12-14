@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 14
+    },
     "number": 14,
     "text": "यद्दे॑वा देव॒हेड॑नं॒ देवा॑सश्चकृ॒मा व॒यम् । अ॒ग्निर्मा॒ तस्मा॒देन॑सो॒ विश्वा॑न्मुञ्च॒त्वᳪं᳭ह॑सः ।। १४ ।।",
     "iast": "yaddḙvā deva̱heḍa̭na̱ṃ devā̭saścakṛ̱mā va̱yam | a̱gnirmā̱ tasmā̱dena̭so̱ viśvā̭nmuñca̱tvaᳪṃ᳭ha̭saḥ || 14 ||"

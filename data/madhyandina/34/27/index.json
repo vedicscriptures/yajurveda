@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 27
+    },
     "number": 27,
     "text": "ये ते॒ पन्था॑: सवितः पू॒र्व्यासो॑ऽरे॒णव॒: सुकृ॑ता अ॒न्तरि॑क्षे ।\nतेभि॑र्नो अ॒द्य प॒थिभि॑: सु॒गेभी॒ रक्षा॑ च नो॒ अधि॑ च ब्रूहि देव ।।२७ ।।",
     "iast": "ye te̱ panthā̭: savitaḥ pū̱rvyāso̭'re̱ṇava̱: sukṛ̭tā a̱ntari̭kṣe |\ntebhi̭rno a̱dya pa̱thibhi̭: su̱gebhī̱ rakṣā̭ ca no̱ adhi̭ ca brūhi deva ||27 ||"

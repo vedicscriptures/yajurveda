@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 89
+    },
     "number": 89,
     "text": "अ॒श्विभ्यां॒ चक्षु॑र॒मृतं॒ ग्रहा॑भ्यां॒ छागे॑न॒ तेजो॑ ह॒विषा॑ शृ॒तेन॑ ।\nपक्ष्मा॑णि गो॒धूमै॒: कुव॑लैरु॒तानि॒ पेशो॒ न शु॒क्रमसि॑तं वसाते ।। ८९ ।।",
     "iast": "a̱śvibhyā̱ṃ cakṣṷra̱mṛta̱ṃ grahā̭bhyā̱ṃ chāgḙna̱ tejo̭ ha̱viṣā̭ śṛ̱tena̭ |\npakṣmā̭ṇi go̱dhūmai̱: kuva̭lairu̱tāni̱ peśo̱ na śu̱kramasi̭taṃ vasāte || 89 ||"

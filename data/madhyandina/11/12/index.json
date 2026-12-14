@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 12
+    },
     "number": 12,
     "text": "प्रतू॑र्तं वाजि॒न्ना द्र॑व॒ वरि॑ष्ठा॒मनु॑ सं॒वत॑म् । दि॒वि ते॒ जन्म॑ पर॒मम॒न्तरि॑क्षे॒ तव॒ नाभि॑: पृथि॒व्यामधि॒ योनि॒रित् ।। १२ ।।",
     "iast": "pratṷ̄rtaṃ vāji̱nnā dra̭va̱ vari̭ṣṭhā̱manṷ sa̱ṃvata̭m | di̱vi te̱ janma̭ para̱mama̱ntari̭kṣe̱ tava̱ nābhi̭: pṛthi̱vyāmadhi̱ yoni̱rit || 12 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 31
+    },
     "number": 31,
     "text": "त्वां चि॑त्रश्रवस्तम॒ हव॑न्ते वि॒क्षु ज॒न्तव॑: । शो॒चिष्के॑शं पुरुप्रि॒याग्ने॑ ह॒व्याय॒ वोढ॑वे ।। ३१ ।।",
     "iast": "tvāṃ ci̭traśravastama̱ hava̭nte vi̱kṣu ja̱ntava̭: | śo̱ciṣkḙśaṃ purupri̱yāgnḙ ha̱vyāya̱ voḍha̭ve || 31 ||"

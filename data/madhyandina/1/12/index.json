@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 1,
+        "mantra": 12
+    },
     "number": 12,
     "text": "प॒वित्रे॑ स्थो वैष्ण॒व्यौ॒ सवि॒तुर्व॑: प्रस॒व उत्पु॑ना॒म्यच्छि॑द्रेण प॒वित्रे॑ण॒ सूर्य॑स्य र॒श्मिभि॑: ।\nदेवी॑रापो अग्रेगुवो अग्रेपु॒वोऽग्र॑ इ॒मम॒द्य य॒ज्ञं न॑य॒ताग्रे॑ य॒ज्ञप॑तिᳪं᳭ सु॒धातुं॑ य॒ज्ञप॑तिं देव॒युव॑म् ।। १२ ।।",
     "iast": "pa̱vitrḙ stho vaiṣṇa̱vyau̱ savi̱turva̭: prasa̱va utpṷnā̱myacchi̭dreṇa pa̱vitrḙṇa̱ sūrya̭sya ra̱śmibhi̭: |\ndevī̭rāpo agreguvo agrepu̱vo'gra̭ i̱mama̱dya ya̱jñaṃ na̭ya̱tāgrḙ ya̱jñapa̭tiᳪṃ᳭ su̱dhātṷṃ ya̱jñapa̭tiṃ deva̱yuva̭m || 12 ||"

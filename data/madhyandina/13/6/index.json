@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 13,
+        "mantra": 6
+    },
     "number": 6,
     "text": "नमो॑ऽस्तु स॒र्पेभ्यो॒ ये के च॑ पृथि॒वीमनु॑ । ये अ॒न्तरि॑क्षे॒ ये दि॒वि तेभ्य॑: स॒र्पेभ्यो॒ नम॑: ।। ६ ।।",
     "iast": "namo̭'stu sa̱rpebhyo̱ ye ke ca̭ pṛthi̱vīmanṷ | ye a̱ntari̭kṣe̱ ye di̱vi tebhya̭: sa̱rpebhyo̱ nama̭: || 6 ||"

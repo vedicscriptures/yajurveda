@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 28,
+        "mantra": 32
+    },
     "number": 32,
     "text": "होता॑ यक्षत्सु॒रेत॑सं॒ त्वष्टा॑रं पुष्टि॒वर्ध॑नᳪं᳭ रू॒पाणि॒ बिभ्र॑तं॒ पृथ॒क् पुष्टि॒मिन्द्रं॑ वयो॒धस॑म् ।\nद्वि॒पदं॒ छन्द॑ इन्द्रि॒यमु॒क्षाणं॒ गां न वयो॒ दध॒द्वेत्वाज्य॑स्य॒ होत॒र्यज॑ ।। ३२ ।।",
     "iast": "hotā̭ yakṣatsu̱reta̭sa̱ṃ tvaṣṭā̭raṃ puṣṭi̱vardha̭naᳪṃ᳭ rū̱pāṇi̱ bibhra̭ta̱ṃ pṛtha̱k puṣṭi̱mindra̭ṃ vayo̱dhasa̭m |\ndvi̱pada̱ṃ chanda̭ indri̱yamu̱kṣāṇa̱ṃ gāṃ na vayo̱ dadha̱dvetvājya̭sya̱ hota̱ryaja̭ || 32 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 36
+    },
     "number": 36,
     "text": "यस्मा॒न्न जा॒तः परो॑ अ॒न्यो अस्ति॒ य आ॑वि॒वेश॒ भुव॑नानि॒ विश्वा॑ ।\nप्र॒जाप॑तिः प्र॒जया॑ सᳪं᳭ ररा॒णस्त्रीणि॒ ज्योती॑ᳪं᳭ षि सचते॒ स षो॑डशी ।। ३६ ।।",
     "iast": "yasmā̱nna jā̱taḥ paro̭ a̱nyo asti̱ ya ā̭vi̱veśa̱ bhuva̭nāni̱ viśvā̭ |\npra̱jāpa̭tiḥ pra̱jayā̭ saᳪṃ᳭ rarā̱ṇastrīṇi̱ jyotī̭ᳪṃ᳭ ṣi sacate̱ sa ṣo̭ḍaśī || 36 ||"

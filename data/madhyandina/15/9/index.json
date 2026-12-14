@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 9
+    },
     "number": 9,
     "text": "त्रि॒वृद॑सि त्रि॒वृते॑ त्वा प्र॒वृद॑सि प्र॒वृते॑ त्वा वि॒वृद॑सि वि॒वृते॑ त्वा स॒वृद॑सि स॒वृते॑ त्वा\nऽऽक्र॒मो॒ऽस्याक्र॒माय॑ त्वा संक्र॒मो॒ऽसि संक्र॒माय॑ त्वोत्क्र॒मो॒ऽस्युत्क्र॒माय॒ त्वोत्क्रा॑न्तिर॒स्युत्क्रा॑न्त्यै॒ त्वा\nऽधि॑पतिनो॒र्जोर्जं॑ जिन्व ।। ९ ।।",
     "iast": "tri̱vṛda̭si tri̱vṛtḙ tvā pra̱vṛda̭si pra̱vṛtḙ tvā vi̱vṛda̭si vi̱vṛtḙ tvā sa̱vṛda̭si sa̱vṛtḙ tvā\n''kra̱mo̱'syākra̱māya̭ tvā saṃkra̱mo̱'si saṃkra̱māya̭ tvotkra̱mo̱'syutkra̱māya̱ tvotkrā̭ntira̱syutkrā̭ntyai̱ tvā\n'dhi̭patino̱rjorja̭ṃ jinva || 9 ||"

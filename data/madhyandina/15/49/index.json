@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 49
+    },
     "number": 49,
     "text": "येन॒ ऋष॑य॒स्तप॑सा स॒त्रमाय॒न्निन्धा॑ना अ॒ग्निᳪं᳭ स्व॑रा॒भर॑न्तः ।\nतस्मि॑न्न॒हं नि द॑धे॒ नाके॑ अ॒ग्निं यमा॒हुर्मन॑वस्ती॒र्णब॑र्हिषम् ।। ४९ ।।",
     "iast": "yena̱ ṛṣa̭ya̱stapa̭sā sa̱tramāya̱nnindhā̭nā a̱gniᳪṃ᳭ sva̭rā̱bhara̭ntaḥ |\ntasmi̭nna̱haṃ ni da̭dhe̱ nākḙ a̱gniṃ yamā̱hurmana̭vastī̱rṇaba̭rhiṣam || 49 ||"

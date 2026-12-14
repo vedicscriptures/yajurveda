@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 2
+    },
     "number": 2,
     "text": "नक्तो॒षासा॒ सम॑नसा॒ विरू॑पे धा॒पये॑ते॒ शिशु॒मेक॑ᳪं᳭ समी॒ची ।\nद्यावा॒क्षामा॑ रु॒क्मो अ॒न्तर्वि भा॑ति दे॒वा अ॒ग्निं धा॑रयन्द्रविणो॒दाः ।। २ ।।",
     "iast": "nakto̱ṣāsā̱ sama̭nasā̱ virṷ̄pe dhā̱payḙte̱ śiśu̱meka̭ᳪṃ᳭ samī̱cī |\ndyāvā̱kṣāmā̭ ru̱kmo a̱ntarvi bhā̭ti de̱vā a̱gniṃ dhā̭rayandraviṇo̱dāḥ || 2 ||"

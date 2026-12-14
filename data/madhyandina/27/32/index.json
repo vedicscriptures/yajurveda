@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 27,
+        "mantra": 32
+    },
     "number": 32,
     "text": "वायो॒ ये ते॑ सह॒स्रिणो॒ रथा॑स॒स्तेभि॒रा ग॑हि ।\nनि॒युत्वा॒न्त्सोम॑पीतये ।। ३२ ।।",
     "iast": "vāyo̱ ye tḙ saha̱sriṇo̱ rathā̭sa̱stebhi̱rā ga̭hi |\nni̱yutvā̱ntsoma̭pītaye || 32 ||"

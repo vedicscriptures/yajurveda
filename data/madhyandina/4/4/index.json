@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 4,
+        "mantra": 4
+    },
     "number": 4,
     "text": "चि॒त्पति॑र्मा पुनातु वा॒क्पति॑र्मा पुनातु दे॒वो मा॑ सवि॒ता पु॑ना॒त्वच्छि॑द्रेण प॒वित्रे॑ण॒ सूर्य॑स्य र॒श्मिभि॑: ।\nतस्य॑ ते पवित्रपते प॒वित्र॑पूतस्य॒ यत्का॑मः पु॒ने तच्छ॑केयम् ।। ४ ।।",
     "iast": "ci̱tpati̭rmā punātu vā̱kpati̭rmā punātu de̱vo mā̭ savi̱tā pṷnā̱tvacchi̭dreṇa pa̱vitrḙṇa̱ sūrya̭sya ra̱śmibhi̭: |\ntasya̭ te pavitrapate pa̱vitra̭pūtasya̱ yatkā̭maḥ pu̱ne taccha̭keyam || 4 ||"

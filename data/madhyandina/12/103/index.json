@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 103
+    },
     "number": 103,
     "text": "अ॒भ्याव॑र्तस्व पृथिवि य॒ज्ञेन॒ पय॑सा स॒ह । व॒पां ते॑ अ॒ग्निरि॑षि॒तो अ॑रोहत् ।। १०३ ।।",
     "iast": "a̱bhyāva̭rtasva pṛthivi ya̱jñena̱ paya̭sā sa̱ha | va̱pāṃ tḙ a̱gniri̭ṣi̱to a̭rohat || 103 ||"

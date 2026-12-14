@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 38
+    },
     "number": 38,
     "text": "तन्मि॒त्रस्य॒ वरु॑णस्याभि॒चक्षे॒ सूर्यो॑ रू॒पं कृ॑णुते॒ द्योरु॒पस्थे॑ ।\nअ॒न॒न्तम॒न्यद्रुश॑दस्य॒ पाज॑: कृ॒ष्णम॒न्यद्ध॒रित॒: सं भ॑रन्ति ।। ३८ ।।",
     "iast": "tanmi̱trasya̱ varṷṇasyābhi̱cakṣe̱ sūryo̭ rū̱paṃ kṛ̭ṇute̱ dyoru̱pasthḙ |\na̱na̱ntama̱nyadruśa̭dasya̱ pāja̭: kṛ̱ṣṇama̱nyaddha̱rita̱: saṃ bha̭ranti || 38 ||"

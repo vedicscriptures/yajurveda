@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 33
+    },
     "number": 33,
     "text": "दैव्या॑वध्वर्यू॒ आ ग॑त॒ᳪं᳭ रथे॑न॒ सूर्य॑त्वचा । मध्वा॑ य॒ज्ञᳪं᳭ सम॑ञ्जाथे ।\nतं प्र॒त्नथा॒ऽयं वे॒नश्चि॒त्रं दे॒वाना॑म् ।। ३३ ।।",
     "iast": "daivyā̭vadhvaryū̱ ā ga̭ta̱ᳪṃ᳭ rathḙna̱ sūrya̭tvacā | madhvā̭ ya̱jñaᳪṃ᳭ sama̭ñjāthe |\ntaṃ pra̱tnathā̱'yaṃ ve̱naści̱traṃ de̱vānā̭m || 33 ||"

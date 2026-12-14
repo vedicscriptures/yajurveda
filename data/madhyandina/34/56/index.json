@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 56
+    },
     "number": 56,
     "text": "उत्ति॑ष्ठ ब्रह्मणस्पते देव॒यन्त॑स्त्वेमहे । उप॒ प्रय॑न्तु म॒रुत॑: सु॒दान॑व॒ इन्द्र॑ प्रा॒शूर्भ॑वा॒ सचा॑ ।। ५६ ।।",
     "iast": "utti̭ṣṭha brahmaṇaspate deva̱yanta̭stvemahe | upa̱ praya̭ntu ma̱ruta̭: su̱dāna̭va̱ indra̭ prā̱śūrbha̭vā̱ sacā̭ || 56 ||"

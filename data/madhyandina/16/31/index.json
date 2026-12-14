@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 31
+    },
     "number": 31,
     "text": "नम॑ आ॒शवे॑ चाजि॒राय॑ च॒ नम॒: शीघ्र्या॑य च॒ शीभ्या॑य च॒ नम॒ ऊर्म्या॑य चावस्व॒न्या॒य च॒ नमो॑ नादे॒याय॑ च॒ द्वीप्या॑य च ।। ३१ ।।",
     "iast": "nama̭ ā̱śavḙ cāji̱rāya̭ ca̱ nama̱: śīghryā̭ya ca̱ śībhyā̭ya ca̱ nama̱ ūrmyā̭ya cāvasva̱nyā̱ya ca̱ namo̭ nāde̱yāya̭ ca̱ dvīpyā̭ya ca || 31 ||"

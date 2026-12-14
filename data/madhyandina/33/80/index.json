@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 80
+    },
     "number": 80,
     "text": "तदिदा॑स॒ भुव॑नेषु॒ ज्येष्ठं॒ यतो॑ ज॒ज्ञ उ॒ग्रस्त्वे॒षनृ॑म्णः ।\nस॒द्यो ज॑ज्ञा॒नो नि रि॑णाति॒ शत्रू॒ननु॒ यं विश्वे॒ मद॒न्त्यूमा॑: ।। ८० ।।",
     "iast": "tadidā̭sa̱ bhuva̭neṣu̱ jyeṣṭha̱ṃ yato̭ ja̱jña u̱grastve̱ṣanṛ̭mṇaḥ |\nsa̱dyo ja̭jñā̱no ni ri̭ṇāti̱ śatrū̱nanu̱ yaṃ viśve̱ mada̱ntyūmā̭: || 80 ||"

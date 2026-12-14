@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 26,
+        "mantra": 7
+    },
     "number": 7,
     "text": "वै॒श्वा॒न॒रस्य॑ सुम॒तौ स्या॑म॒ राजा॒ हि कं॒ भुव॑नानामभि॒श्रीः ।\nइ॒तो जा॒तो विश्व॑मि॒दं वि च॑ष्टे वैश्वान॒रो य॑तते॒ सूर्ये॑ण ।\nउ॒प॒या॒मगृ॑हीतोऽसि वैश्वान॒राय॑ त्वै॒ष ते॒ योनि॑र्वैश्वान॒राय॑ त्वा ।। ७ ।।",
     "iast": "vai̱śvā̱na̱rasya̭ suma̱tau syā̭ma̱ rājā̱ hi ka̱ṃ bhuva̭nānāmabhi̱śrīḥ |\ni̱to jā̱to viśva̭mi̱daṃ vi ca̭ṣṭe vaiśvāna̱ro ya̭tate̱ sūryḙṇa |\nu̱pa̱yā̱magṛ̭hīto'si vaiśvāna̱rāya̭ tvai̱ṣa te̱ yoni̭rvaiśvāna̱rāya̭ tvā || 7 ||"

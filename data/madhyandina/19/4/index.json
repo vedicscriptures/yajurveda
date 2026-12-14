@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 4
+    },
     "number": 4,
     "text": "पु॒नाति॑ ते परि॒स्रुत॒ᳪं᳭ सोम॒ᳪं᳭ सूर्य॑स्य दुहि॒ता । वारे॑ण॒ शश्व॑ता॒ तना॑ ।। ४ ।।",
     "iast": "pu̱nāti̭ te pari̱sruta̱ᳪṃ᳭ soma̱ᳪṃ᳭ sūrya̭sya duhi̱tā | vārḙṇa̱ śaśva̭tā̱ tanā̭ || 4 ||"

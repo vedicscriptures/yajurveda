@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 17
+    },
     "number": 17,
     "text": "अ॒यं प॒श्चाद्वि॒श्वव्य॑चा॒स्तस्य॒ रथ॑प्रोत॒श्चास॑मरथश्च से॒ना॒नीग्राम॒ण्यौ॒ । प्र॒म्लोच॑न्ती चानु॒म्लोच॑न्ती चाप्स॒रसौ॑ व्या॒घ्रा हे॒तिः स॒र्पा: प्रहे॑ति॒स्तेभ्यो॒ नमो अ॑स्तु॒ ते नो॑ऽवन्तु॒ ते नो॑ मृडयन्तु॒ ते यं द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तमे॑षां॒ जम्भे॑ दध्मः ।। १७ ।।",
     "iast": "a̱yaṃ pa̱ścādvi̱śvavya̭cā̱stasya̱ ratha̭prota̱ścāsa̭marathaśca se̱nā̱nīgrāma̱ṇyau̱ | pra̱mloca̭ntī cānu̱mloca̭ntī cāpsa̱rasaṷ vyā̱ghrā he̱tiḥ sa̱rpā: prahḙti̱stebhyo̱ namo a̭stu̱ te no̭'vantu̱ te no̭ mṛḍayantu̱ te yaṃ dvi̱ṣmo yaśca̭ no̱ dveṣṭi̱ tamḙṣā̱ṃ jambhḙ dadhmaḥ || 17 ||"

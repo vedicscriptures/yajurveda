@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 52
+    },
     "number": 52,
     "text": "प॒ञ्चस्व॒न्तः पुरु॑ष॒ आ वि॑वेश॒ तान्य॒न्तः पुरु॑षे॒ अर्पि॑तानि ।\nए॒तत्त्वात्र॑ प्रतिमन्वा॒नो अ॑स्मि॒ न मा॒यया॑ भव॒स्युत्त॑रो॒ मत् ।। ५२ ।।",
     "iast": "pa̱ñcasva̱ntaḥ purṷṣa̱ ā vi̭veśa̱ tānya̱ntaḥ purṷṣe̱ arpi̭tāni |\ne̱tattvātra̭ pratimanvā̱no a̭smi̱ na mā̱yayā̭ bhava̱syutta̭ro̱ mat || 52 ||"

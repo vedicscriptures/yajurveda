@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 4,
+        "mantra": 37
+    },
     "number": 37,
     "text": "या ते॒ धामा॑नि ह॒विषा॒ यज॑न्ति॒ ता ते॒ विश्वा॑ परि॒भूर॑स्तु य॒ज्ञम् ।\nग॒य॒स्फ़ान॑: प्र॒तर॑णः सु॒वीरोऽवी॑रहा॒ प्र च॑रा सोम॒ दुर्या॑न् ।। ३७ ।।",
     "iast": "yā te̱ dhāmā̭ni ha̱viṣā̱ yaja̭nti̱ tā te̱ viśvā̭ pari̱bhūra̭stu ya̱jñam |\nga̱ya̱sfāna̭: pra̱tara̭ṇaḥ su̱vīro'vī̭rahā̱ pra ca̭rā soma̱ duryā̭n || 37 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 32
+    },
     "number": 32,
     "text": "प्रेद॑ग्ने॒ ज्योति॑ष्मान् याहि शि॒वेभि॑र॒र्चिभि॒ष्ट्वम् ।\nबृ॒हद्भि॑र्भा॒नुभि॒र्भास॒न्मा हि॑ᳪं᳭सीस्त॒न्वा॒ प्र॒जाः ।। ३२ ।।",
     "iast": "preda̭gne̱ jyoti̭ṣmān yāhi śi̱vebhi̭ra̱rcibhi̱ṣṭvam |\nbṛ̱hadbhi̭rbhā̱nubhi̱rbhāsa̱nmā hi̭ᳪṃ᳭sīsta̱nvā̱ pra̱jāḥ || 32 ||"

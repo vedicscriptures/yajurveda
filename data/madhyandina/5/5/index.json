@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 5
+    },
     "number": 5,
     "text": "आप॑तये त्वा॒ परि॑पतये गृह्णामि॒ तनू॒नप्त्रे॑ शाक्व॒राय॒ शक्व॑न॒ ओजि॑ष्ठाय । अना॑धृष्टमस्यनाधृ॒ष्यं दे॒वाना॒मोजोऽन॑भिशस्त्यभिशस्ति॒पा अ॑नभिशस्ते॒न्यमञ्ज॑सा स॒त्यमुप॑गेषᳪं᳭ स्वि॒ते मा॑ धाः ।। ५ ।।",
     "iast": "āpa̭taye tvā̱ pari̭pataye gṛhṇāmi̱ tanū̱naptrḙ śākva̱rāya̱ śakva̭na̱ oji̭ṣṭhāya | anā̭dhṛṣṭamasyanādhṛ̱ṣyaṃ de̱vānā̱mojo'na̭bhiśastyabhiśasti̱pā a̭nabhiśaste̱nyamañja̭sā sa̱tyamupa̭geṣaᳪṃ᳭ svi̱te mā̭ dhāḥ || 5 ||"

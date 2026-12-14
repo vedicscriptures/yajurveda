@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 17
+    },
     "number": 17,
     "text": "यं प॑रि॒धिं प॒र्यध॑त्था॒ अग्ने॑ देव प॒णिभि॑र्गु॒ह्यमा॑नः ।\nतं त॑ ए॒तमनु॒ जोषं॑ भराम्ये॒ष नेत्त्वद॑पचे॒तया॑ता अ॒ग्नेः प्रि॒यं पाथोऽपी॑तम् ।। १७।।",
     "iast": "yaṃ pa̭ri̱dhiṃ pa̱ryadha̭tthā̱ agnḙ deva pa̱ṇibhi̭rgu̱hyamā̭naḥ |\ntaṃ ta̭ e̱tamanu̱ joṣa̭ṃ bharāmye̱ṣa nettvada̭pace̱tayā̭tā a̱gneḥ pri̱yaṃ pātho'pī̭tam || 17||"

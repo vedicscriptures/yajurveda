@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 40
+    },
     "number": 40,
     "text": "अग्ने॑ व्रतपा॒स्त्वे व्र॑त॒पा या तव॑ त॒नूर्मय्यभू॑दे॒षा सा त्वयि॒ यो मम॑ त॒नूस्त्वय्यभू॑दि॒यᳪं᳭ सा मयि॑ ।\nय॒था॒य॒थं नौ॑ व्रतपते व्र॒तान्यनु॑ मे दी॒क्षां दी॒क्षाप॑ति॒रम॒ᳪं᳭स्तानु॒ तप॒स्तप॑स्पतिः ।। ४० ।।",
     "iast": "agnḙ vratapā̱stve vra̭ta̱pā yā tava̭ ta̱nūrmayyabhṷ̄de̱ṣā sā tvayi̱ yo mama̭ ta̱nūstvayyabhṷ̄di̱yaᳪṃ᳭ sā mayi̭ |\nya̱thā̱ya̱thaṃ naṷ vratapate vra̱tānyanṷ me dī̱kṣāṃ dī̱kṣāpa̭ti̱rama̱ᳪṃ᳭stānu̱ tapa̱stapa̭spatiḥ || 40 ||"

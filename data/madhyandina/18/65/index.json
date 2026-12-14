@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 65
+    },
     "number": 65,
     "text": "यत्र॒ धारा॒ अन॑पेता॒ मधो॑र्घृ॒तस्य॑ च॒ याः ।\nतद॒ग्निर्वै॑श्वकर्म॒णः स्व॑दे॒र्वेषु॑ नो दधत् ।। ६५ ।।",
     "iast": "yatra̱ dhārā̱ ana̭petā̱ madho̭rghṛ̱tasya̭ ca̱ yāḥ |\ntada̱gnirvai̭śvakarma̱ṇaḥ sva̭de̱rveṣṷ no dadhat || 65 ||"

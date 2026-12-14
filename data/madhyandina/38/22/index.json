@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 38,
+        "mantra": 22
+    },
     "number": 22,
     "text": "अचि॑क्रद॒द्वृषा॒ हरि॑र्म॒हान्मि॒त्रो न॑ दर्श॒तः । सᳪं᳭ सूर्ये॑ण दिद्युतदुद॒धिर्नि॒धिः ।। २२ ।।",
     "iast": "aci̭krada̱dvṛṣā̱ hari̭rma̱hānmi̱tro na̭ darśa̱taḥ | saᳪṃ᳭ sūryḙṇa didyutaduda̱dhirni̱dhiḥ || 22 ||"

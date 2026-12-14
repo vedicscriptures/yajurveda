@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 58
+    },
     "number": 58,
     "text": "दस्रा॑ यु॒वाक॑वः सु॒ता नास॑त्या वृ॒क्तब॑र्हिषः । आ या॑तᳪं᳭ रुद्रवर्तनी । तं प्र॒त्नथा॒ऽयं वे॒नः ।। ५ ८ ।।",
     "iast": "dasrā̭ yu̱vāka̭vaḥ su̱tā nāsa̭tyā vṛ̱ktaba̭rhiṣaḥ | ā yā̭taᳪṃ᳭ rudravartanī | taṃ pra̱tnathā̱'yaṃ ve̱naḥ || 5 8 ||"

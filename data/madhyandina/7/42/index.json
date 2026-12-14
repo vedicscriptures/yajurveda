@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 42
+    },
     "number": 42,
     "text": "चि॒त्रं दे॒वाना॒मुदगा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः ।\nआप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्ष॒ᳪं᳭ सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च॒ स्वाहा॑ ।। ४२ ।।",
     "iast": "ci̱traṃ de̱vānā̱mudagā̱danī̭ka̱ṃ cakṣṷrmi̱trasya̱ varṷṇasyā̱gneḥ |\nāprā̱ dyāvā̭pṛthi̱vī a̱ntari̭kṣa̱ᳪṃ᳭ sūrya̭ ā̱tmā jaga̭tasta̱sthuṣa̭śca̱ svāhā̭ || 42 ||"

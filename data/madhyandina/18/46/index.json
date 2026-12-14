@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 46
+    },
     "number": 46,
     "text": "यास्ते॑ अग्ने॒ सूर्ये॒ रुचो॒ दिव॑मात॒न्वन्ति॑ र॒श्मिभि॑: ।\nताभि॑र्नो अ॒द्य सर्वा॑भी रु॒चे जना॑य नस्कृधि ।। ४६ ।।",
     "iast": "yāstḙ agne̱ sūrye̱ ruco̱ diva̭māta̱nvanti̭ ra̱śmibhi̭: |\ntābhi̭rno a̱dya sarvā̭bhī ru̱ce janā̭ya naskṛdhi || 46 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 114
+    },
     "number": 114,
     "text": "आप्या॑यस्व मदिन्तम॒ सोम॒ विश्वे॑भिर॒ᳪं᳭शुभि॑: । भवा॑ नः स॒प्रथ॑स्तम॒: सखा॑ वृ॒धे ।। ११४ ।।",
     "iast": "āpyā̭yasva madintama̱ soma̱ viśvḙbhira̱ᳪṃ᳭śubhi̭: | bhavā̭ naḥ sa̱pratha̭stama̱: sakhā̭ vṛ̱dhe || 114 ||"

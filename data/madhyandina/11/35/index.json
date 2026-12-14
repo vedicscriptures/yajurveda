@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 35
+    },
     "number": 35,
     "text": "सीद॑ होत॒: स्व उ॑ लो॒के चि॑कि॒त्वान्सा॒दया॑ य॒ज्ञᳪं᳭ सु॑कृ॒तस्य॒ योनौ॑ ।\nदे॒वा॒वीर्दे॒वान्ह॒विषा॑ यजा॒स्यग्ने॑ बृ॒हद्यज॑माने॒ वयो॑ धाः ।। ३५ ।।",
     "iast": "sīda̭ hota̱: sva ṷ lo̱ke ci̭ki̱tvānsā̱dayā̭ ya̱jñaᳪṃ᳭ sṷkṛ̱tasya̱ yonaṷ |\nde̱vā̱vīrde̱vānha̱viṣā̭ yajā̱syagnḙ bṛ̱hadyaja̭māne̱ vayo̭ dhāḥ || 35 ||"

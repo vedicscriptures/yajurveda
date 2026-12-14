@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 23
+    },
     "number": 23,
     "text": "नमो॑ विसृ॒जद्भ्यो॒ विध्य॑द्भ्यश्च वो॒ नमो॒ नम॑: स्व॒पद्भ्यो॒ जाग्र॑द्भ्यश्च वो॒ नमो॒ नम॒: शया॑नेभ्य॒ आसी॑नेभ्यश्च वो॒ नमो॒ नम॒स्तिष्ठ॑द्भ्यो॒ धाव॑द्भ्यश्च वो॒ नम॑: ।। २३ ।।",
     "iast": "namo̭ visṛ̱jadbhyo̱ vidhya̭dbhyaśca vo̱ namo̱ nama̭: sva̱padbhyo̱ jāgra̭dbhyaśca vo̱ namo̱ nama̱: śayā̭nebhya̱ āsī̭nebhyaśca vo̱ namo̱ nama̱stiṣṭha̭dbhyo̱ dhāva̭dbhyaśca vo̱ nama̭: || 23 ||"

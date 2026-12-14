@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 54
+    },
     "number": 54,
     "text": "दे॒वेभ्यो॒ हि प्र॑थ॒मं य॒ज्ञिये॑भ्योऽमृत॒त्वᳪं᳭ सु॒वसि॑ भा॒गमु॑त्त॒मम् ।\nआदिद्दा॒मान॑ᳪं᳭ सवित॒र्व्यू॒र्णुषेऽनूची॒ना जी॑वि॒ता मानु॑षेभ्यः ।। ५४ ।।",
     "iast": "de̱vebhyo̱ hi pra̭tha̱maṃ ya̱jñiyḙbhyo'mṛta̱tvaᳪṃ᳭ su̱vasi̭ bhā̱gamṷtta̱mam |\nādiddā̱māna̭ᳪṃ᳭ savita̱rvyū̱rṇuṣe'nūcī̱nā jī̭vi̱tā mānṷṣebhyaḥ || 54 ||"

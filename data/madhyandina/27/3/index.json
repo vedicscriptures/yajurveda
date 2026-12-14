@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 27,
+        "mantra": 3
+    },
     "number": 3,
     "text": "त्वाम॑ग्ने वृणते ब्राह्म॒णा इ॒मे शि॒वो अ॑ग्ने सं॒वर॑णे भवा नः ।\nस॒प॒त्न॒हा नो॑ अभिमाति॒जिच्च॒ स्वे गये॑ गागृ॒ह्यप्र॑युच्छन् ।। ३ ।।",
     "iast": "tvāma̭gne vṛṇate brāhma̱ṇā i̱me śi̱vo a̭gne sa̱ṃvara̭ṇe bhavā naḥ |\nsa̱pa̱tna̱hā no̭ abhimāti̱jicca̱ sve gayḙ gāgṛ̱hyapra̭yucchan || 3 ||"

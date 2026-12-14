@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 64
+    },
     "number": 64,
     "text": "उ॒द्ग्रा॒भं च॑ निग्रा॒भं च॒ ब्रह्म॑ दे॒वा अ॑वीवृधन् ।\nअधा॑ स॒पत्ना॑निन्द्रा॒ग्नी मे॑ विषू॒चीना॒न्व्य॒स्यताम् ।। ६४ ।।",
     "iast": "u̱dgrā̱bhaṃ ca̭ nigrā̱bhaṃ ca̱ brahma̭ de̱vā a̭vīvṛdhan |\nadhā̭ sa̱patnā̭nindrā̱gnī mḙ viṣū̱cīnā̱nvya̱syatām || 64 ||"

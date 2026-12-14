@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 14,
+        "mantra": 19
+    },
     "number": 19,
     "text": "पृ॒थि॒वी छन्दो॒ ऽन्तरि॑क्षं॒ छन्दो॒ द्यौ॒श्छन्द॒: समा॒श्छन्दो॒ नक्ष॑त्राणि॒ छन्दो॒ वाक् छन्दो॒ मन॒श्छन्द॑:\nकृ॒षिश्छन्दो॒ हिर॑ण्यं॒ छन्दो॒ गौश्छन्दो॒ ऽजाश्छन्दो ऽश्व॒श्छन्द॑: ।। १९ ।।",
     "iast": "pṛ̱thi̱vī chando̱ 'ntari̭kṣa̱ṃ chando̱ dyau̱śchanda̱: samā̱śchando̱ nakṣa̭trāṇi̱ chando̱ vāk chando̱ mana̱śchanda̭:\nkṛ̱ṣiśchando̱ hira̭ṇya̱ṃ chando̱ gauśchando̱ 'jāśchando 'śva̱śchanda̭: || 19 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 62
+    },
     "number": 62,
     "text": "येऽन्ने॑षु वि॒विध्य॑न्ति॒ पात्रे॑षु॒ पिब॑तो॒ जना॑न् । तेषा॑ᳪं᳭ सहस्रयोज॒नेऽव॒ धन्वा॑नि तन्मसि ।। ६२ ।।",
     "iast": "ye'nnḙṣu vi̱vidhya̭nti̱ pātrḙṣu̱ piba̭to̱ janā̭n | teṣā̭ᳪṃ᳭ sahasrayoja̱ne'va̱ dhanvā̭ni tanmasi || 62 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 54
+    },
     "number": 54,
     "text": "रु॒द्राः स॒ᳪं᳭सृज्य॑ पृथि॒वीं बृ॒हज्ज्योति॒: समी॑धिरे । तेषां॑ भा॒नुरज॑स्र॒ इच्छु॒क्रो दे॒वेषु॑ रोचते ।। ५४ ।।",
     "iast": "ru̱drāḥ sa̱ᳪṃ᳭sṛjya̭ pṛthi̱vīṃ bṛ̱hajjyoti̱: samī̭dhire | teṣā̭ṃ bhā̱nuraja̭sra̱ icchu̱kro de̱veṣṷ rocate || 54 ||"

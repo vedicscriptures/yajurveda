@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 35,
+        "mantra": 17
+    },
     "number": 17,
     "text": "आयु॑ष्मानग्ने ह॒विषा॑ वृधा॒नो घृ॒तप्र॑तीको घृ॒तयो॑निरेधि ।\nघृ॒तं पी॒त्वा मधु॒ चारु॒ गव्यं॑ पि॒तेव॑ पु॒त्रम॒भि र॑क्षतादि॒मान्त्स्वाहा॑ ।। १७ ।।",
     "iast": "āyṷṣmānagne ha̱viṣā̭ vṛdhā̱no ghṛ̱tapra̭tīko ghṛ̱tayo̭niredhi |\nghṛ̱taṃ pī̱tvā madhu̱ cāru̱ gavya̭ṃ pi̱teva̭ pu̱trama̱bhi ra̭kṣatādi̱māntsvāhā̭ || 17 ||"

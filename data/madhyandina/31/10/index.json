@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 10
+    },
     "number": 10,
     "text": "यत्पुरु॑षं॒ व्यद॑धुः कति॒धा व्य॑कल्पयन् ।\nमुखं॒ किम॑स्यासी॒त् किं बा॒हू किमू॒रू पादा॑ उच्येते ।। १० ।।",
     "iast": "yatpurṷṣa̱ṃ vyada̭dhuḥ kati̱dhā vya̭kalpayan |\nmukha̱ṃ kima̭syāsī̱t kiṃ bā̱hū kimū̱rū pādā̭ ucyete || 10 ||"

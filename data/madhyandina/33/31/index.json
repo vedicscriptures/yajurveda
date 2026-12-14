@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 31
+    },
     "number": 31,
     "text": "उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तव॑: । दृ॒शे विश्वा॑य॒ सूर्य॒ᳪं᳭ स्वाहा ।। ३१ ।।",
     "iast": "udu̱ tyaṃ jā̱tavḙdasaṃ de̱vaṃ va̭hanti ke̱tava̭: | dṛ̱śe viśvā̭ya̱ sūrya̱ᳪṃ᳭ svāhā || 31 ||"

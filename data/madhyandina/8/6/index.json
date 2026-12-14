@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 6
+    },
     "number": 6,
     "text": "वा॒मम॒द्य स॑वितर्वा॒ममु॒ श्वो दि॒वे दि॑वे वा॒मम॒स्मभ्य॑ᳪं᳭  सावीः ।\nवा॒मस्य॒ हि क्षय॑स्य देव॒ भूरे॑र॒या धि॒या वा॑म॒भाज॑: स्याम ।। ६ ।।",
     "iast": "vā̱mama̱dya sa̭vitarvā̱mamu̱ śvo di̱ve di̭ve vā̱mama̱smabhya̭ᳪṃ᳭  sāvīḥ |\nvā̱masya̱ hi kṣaya̭sya deva̱ bhūrḙra̱yā dhi̱yā vā̭ma̱bhāja̭: syāma || 6 ||"

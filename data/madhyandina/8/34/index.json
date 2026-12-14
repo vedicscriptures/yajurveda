@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 34
+    },
     "number": 34,
     "text": "यु॒क्ष्वा हि के॒शिना॒ हरी॒ वृष॑णा कक्ष्य॒प्रा । अथा॑ न इन्द्र सोमपा गि॒रामुप॑श्रुतिं चर ।\nउ॒प॒या॒मगृ॑हीतो॒ऽसीन्द्रा॑य त्वा षोड॒शिन॑ ए॒ष ते॒ योनि॒रिन्द्रा॑य त्वा षोड॒शिने॑ ।। ३४ ।।",
     "iast": "yu̱kṣvā hi ke̱śinā̱ harī̱ vṛṣa̭ṇā kakṣya̱prā | athā̭ na indra somapā gi̱rāmupa̭śrutiṃ cara |\nu̱pa̱yā̱magṛ̭hīto̱'sīndrā̭ya tvā ṣoḍa̱śina̭ e̱ṣa te̱ yoni̱rindrā̭ya tvā ṣoḍa̱śinḙ || 34 ||"

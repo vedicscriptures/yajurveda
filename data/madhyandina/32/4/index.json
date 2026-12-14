@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 32,
+        "mantra": 4
+    },
     "number": 4,
     "text": "ए॒षो ह॑ दे॒वः प्र॒दिशोऽनु॒ सर्वा॒: पूर्वो॑ ह जा॒तः स उ॒ गर्भे॑ अ॒न्तः ।\nस ए॒व जा॒तः स ज॑नि॒ष्यमा॑णः प्र॒त्यङ् जना॑स्तिष्ठति स॒र्वतो॑मुखः ।। ४ ।।",
     "iast": "e̱ṣo ha̭ de̱vaḥ pra̱diśo'nu̱ sarvā̱: pūrvo̭ ha jā̱taḥ sa u̱ garbhḙ a̱ntaḥ |\nsa e̱va jā̱taḥ sa ja̭ni̱ṣyamā̭ṇaḥ pra̱tyaṅ janā̭stiṣṭhati sa̱rvato̭mukhaḥ || 4 ||"

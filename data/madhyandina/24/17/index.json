@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 17
+    },
     "number": 17,
     "text": "उ॒क्ताः स॑ञ्च॒रा एता॑ ऐन्द्रा॒ग्नाः प्रा॑शृ॒ङ्गा मा॑हे॒न्द्रा ब॑हुरू॒पा वै॑श्वकर्म॒णाः ।। १७ ।।",
     "iast": "u̱ktāḥ sa̭ñca̱rā etā̭ aindrā̱gnāḥ prā̭śṛ̱ṅgā mā̭he̱ndrā ba̭hurū̱pā vai̭śvakarma̱ṇāḥ || 17 ||"

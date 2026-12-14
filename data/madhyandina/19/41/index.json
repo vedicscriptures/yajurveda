@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 41
+    },
     "number": 41,
     "text": "यत्ते॑ प॒वित्र॑म॒र्चिष्यग्ने॒ वित॑तमन्त॒रा । ब्रह्म॒ तेन॑ पुनातु मा ।। ४१ ।।",
     "iast": "yattḙ pa̱vitra̭ma̱rciṣyagne̱ vita̭tamanta̱rā | brahma̱ tena̭ punātu mā || 41 ||"

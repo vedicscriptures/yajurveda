@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 45
+    },
     "number": 45,
     "text": "अव॑सृष्टा॒ परा॑ पत॒ शर॑व्ये॒ ब्रह्म॑सᳪं᳭शिते ।\nगच्छा॒मित्रा॒न् प्र प॑द्यस्व॒ माऽमीषां॒ कं च॒नोच्छि॑षः ।। ४५ ।।",
     "iast": "ava̭sṛṣṭā̱ parā̭ pata̱ śara̭vye̱ brahma̭saᳪṃ᳭śite |\ngacchā̱mitrā̱n pra pa̭dyasva̱ mā'mīṣā̱ṃ kaṃ ca̱nocchi̭ṣaḥ || 45 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 81
+    },
     "number": 81,
     "text": "इ॒मा उ॑ त्वा पुरूवसो॒ गिरो॑ वर्धन्तु॒ या मम॑ ।\nपा॒व॒कव॑र्णा॒: शुच॑यो विप॒श्चितो॒ऽभि स्तोमै॑रनूषत ।। ८१ ।।",
     "iast": "i̱mā ṷ tvā purūvaso̱ giro̭ vardhantu̱ yā mama̭ |\npā̱va̱kava̭rṇā̱: śuca̭yo vipa̱ścito̱'bhi stomai̭ranūṣata || 81 ||"

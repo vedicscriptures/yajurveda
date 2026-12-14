@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 25,
+        "mantra": 22
+    },
     "number": 22,
     "text": "श॒तमिन्नु श॒रदो॒ अन्ति॑ देवा॒ यत्रा॑ नश्च॒क्रा ज॒रसं॑ त॒नूना॑म् ।\nपु॒त्रासो॒ यत्र॑ पि॒तरो॒ भव॑न्ति॒ मा नो॑ म॒ध्या री॑रिष॒तायु॒र्गन्तो॑: ।। २२ ।।",
     "iast": "śa̱taminnu śa̱rado̱ anti̭ devā̱ yatrā̭ naśca̱krā ja̱rasa̭ṃ ta̱nūnā̭m |\npu̱trāso̱ yatra̭ pi̱taro̱ bhava̭nti̱ mā no̭ ma̱dhyā rī̭riṣa̱tāyu̱rganto̭: || 22 ||"

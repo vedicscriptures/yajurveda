@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 25
+    },
     "number": 25,
     "text": "अह्ने॑ पा॒राव॑ता॒नाल॑भते॒ रात्र्यै॑ सीचा॒पूर॑होरा॒त्रयो॑: स॒न्धिभ्यो॑ ज॒तूर्मासे॑भ्यो दात्यौ॒हान्त्सं॑वत्स॒राय॑ मह॒तः सु॑प॒र्णान् ।।",
     "source_note": "The source identifies the mantra in its heading and omits the terminal number.",

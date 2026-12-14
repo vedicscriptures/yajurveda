@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 19
+    },
     "number": 19,
     "text": "गाव॒ उपा॑वताव॒तं म॒ही य॒ज्ञस्य॑ र॒प्सुदा॑ । उ॒भा कर्णा॑ हिर॒ण्यया॑ ।। १९ ।।",
     "iast": "gāva̱ upā̭vatāva̱taṃ ma̱hī ya̱jñasya̭ ra̱psudā̭ | u̱bhā karṇā̭ hira̱ṇyayā̭ || 19 ||"

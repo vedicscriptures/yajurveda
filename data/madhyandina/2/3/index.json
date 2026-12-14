@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 3
+    },
     "number": 3,
     "text": "ग॒न्ध॒र्वस्त्वा॑ वि॒श्वाव॑सुः॒ परि॑दधातु॒ विश्व॒स्यारि॑ष्टयै॒ यज॑मानस्य परि॒धिर॑स्य॒ग्निरि॒ड ई॑डि॒तः । इन्द्र॑स्य बा॒हुर॑सि॒ दक्षि॑णो॒ विश्व॒स्यारि॑ष्ट॒यै॒ यज॑मानस्य परि॒धिर॑स्य॒ग्निरि॒ड ई॑डि॒तः। मि॒त्रावरु॑णौ त्वोत्तर॒तः परि॑धत्तां ध्रु॒वेण॒ धर्म॑णा विश्व॒स्यारि॑ष्ट॒यै॒ यज॑मानस्य परि॒धिर॑स्य॒ग्निरि॒ड ई॑डि॒तः ।। ३ ।।",
     "iast": "ga̱ndha̱rvastvā̭ vi̱śvāva̭su̱ḥ pari̭dadhātu̱ viśva̱syāri̭ṣṭayai̱ yaja̭mānasya pari̱dhira̭sya̱gniri̱ḍa ī̭ḍi̱taḥ | indra̭sya bā̱hura̭si̱ dakṣi̭ṇo̱ viśva̱syāri̭ṣṭa̱yai̱ yaja̭mānasya pari̱dhira̭sya̱gniri̱ḍa ī̭ḍi̱taḥ| mi̱trāvarṷṇau tvottara̱taḥ pari̭dhattāṃ dhru̱veṇa̱ dharma̭ṇā viśva̱syāri̭ṣṭa̱yai̱ yaja̭mānasya pari̱dhira̭sya̱gniri̱ḍa ī̭ḍi̱taḥ || 3 ||"

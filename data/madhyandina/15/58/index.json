@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 58
+    },
     "number": 58,
     "text": "प॒र॒मे॒ष्ठी त्वा॑ सादयतु दि॒वस्पृ॒ष्ठे ज्योति॑ष्मतीम् । विश्व॑स्मै प्रा॒णाया॑पा॒नाय॑ व्या॒नाय॒ विश्वं॒ ज्योति॑र्यच्छ ।\nसूर्य॒स्तेऽधि॑पति॒स्तया॑ दे॒वत॑याऽङ्गिर॒स्वद् ध्रु॒वा सी॑द ।। ५८ ।।",
     "iast": "pa̱ra̱me̱ṣṭhī tvā̭ sādayatu di̱vaspṛ̱ṣṭhe jyoti̭ṣmatīm | viśva̭smai prā̱ṇāyā̭pā̱nāya̭ vyā̱nāya̱ viśva̱ṃ jyoti̭ryaccha |\nsūrya̱ste'dhi̭pati̱stayā̭ de̱vata̭yā'ṅgira̱svad dhru̱vā sī̭da || 58 ||"

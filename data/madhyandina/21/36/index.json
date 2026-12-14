@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 36
+    },
     "number": 36,
     "text": "होता॑ यक्ष॒द्दैव्या॒ होता॑रा भि॒षजा॒ऽश्विनेन्द्रं॒ न जागृ॑वि॒ दिवा॒ नक्तं॒ न भे॑ष॒जै: शूष॒ᳪं᳭ सर॑स्वती भि॒षक् सीसे॑न दुह इन्द्रि॒यं पय॒: सोम॑: परि॒स्रुता॑ घृ॒तं मधु॒ व्यन्त्वाज्य॑स्य॒ होत॒र्यज॑ ।। ३६ ।।",
     "iast": "hotā̭ yakṣa̱ddaivyā̱ hotā̭rā bhi̱ṣajā̱'śvinendra̱ṃ na jāgṛ̭vi̱ divā̱ nakta̱ṃ na bhḙṣa̱jai: śūṣa̱ᳪṃ᳭ sara̭svatī bhi̱ṣak sīsḙna duha indri̱yaṃ paya̱: soma̭: pari̱srutā̭ ghṛ̱taṃ madhu̱ vyantvājya̭sya̱ hota̱ryaja̭ || 36 ||"

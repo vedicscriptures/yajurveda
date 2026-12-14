@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 28,
+        "mantra": 18
+    },
     "number": 18,
     "text": "दे॒वीस्ति॒स्रस्ति॒स्रो दे॒वीः पति॒मिन्द्र॑मवर्धयन् ।\nअस्पृ॑क्ष॒द्भार॑ती॒ दिव॑ᳪं᳭ रु॒द्रैर्य॒ज्ञᳪं᳭ सर॑स्व॒तीडा॑ वसु॑मती गृ॒हान् व॑सु॒वने॑ वसु॒धेय॑स्य व्यन्तु॒ यज॑ ।। १८ ।।",
     "iast": "de̱vīsti̱srasti̱sro de̱vīḥ pati̱mindra̭mavardhayan |\naspṛ̭kṣa̱dbhāra̭tī̱ diva̭ᳪṃ᳭ ru̱drairya̱jñaᳪṃ᳭ sara̭sva̱tīḍā̭ vasṷmatī gṛ̱hān va̭su̱vanḙ vasu̱dheya̭sya vyantu̱ yaja̭ || 18 ||"

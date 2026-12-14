@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 29,
+        "mantra": 7
+    },
     "number": 7,
     "text": "प्र॒थ॒मा वा॑ᳪं᳭ सर॒थिना॑ सु॒वर्णा॑ देवौ॒ पश्य॑न्तौ॒ भुव॑नानि॒ विश्वा॑ ।\nअपि॑प्रयं॒ चोद॑ना वां॒ मिमा॑ना॒ होता॑रा॒ ज्योति॑: प्र॒दिशा॑ दि॒शन्ता॑ ।। ७ ।।",
     "iast": "pra̱tha̱mā vā̭ᳪṃ᳭ sara̱thinā̭ su̱varṇā̭ devau̱ paśya̭ntau̱ bhuva̭nāni̱ viśvā̭ |\napi̭praya̱ṃ coda̭nā vā̱ṃ mimā̭nā̱ hotā̭rā̱ jyoti̭: pra̱diśā̭ di̱śantā̭ || 7 ||"

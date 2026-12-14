@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 46
+    },
     "number": 46,
     "text": "सूर्य॑ एका॒की च॑रति च॒न्द्रमा॑ जायते॒ पुन॑: । अ॒ग्निर्हि॒मस्य॑ भेष॒जं भूमि॑रा॒वप॑नं म॒हत् ।। ४६ ।।",
     "iast": "sūrya̭ ekā̱kī ca̭rati ca̱ndramā̭ jāyate̱ puna̭: | a̱gnirhi̱masya̭ bheṣa̱jaṃ bhūmi̭rā̱vapa̭naṃ ma̱hat || 46 ||"

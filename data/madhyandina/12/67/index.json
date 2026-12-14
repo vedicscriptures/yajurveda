@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 67
+    },
     "number": 67,
     "text": "सीरा॑ युञ्जन्ति क॒वयो॑ यु॒गा वि त॑न्वते॒ पृथ॑क् । धीरा॑ दे॒वेषु॑ सुम्न॒या ।। ६७ ।।",
     "iast": "sīrā̭ yuñjanti ka̱vayo̭ yu̱gā vi ta̭nvate̱ pṛtha̭k | dhīrā̭ de̱veṣṷ sumna̱yā || 67 ||"

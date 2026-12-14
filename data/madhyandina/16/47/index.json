@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 47
+    },
     "number": 47,
     "text": "द्रापे॒ अन्ध॑सस्पते॒ दरि॑द्र॒ नील॑लोहित ।\nआ॒सां प्र॒जाना॑मे॒षां प॑शू॒नां मा भे॒र्मा रो॒ङ्मो च॑ न॒: किंच॒नाम॑मत् ।। ४७ ।।",
     "iast": "drāpe̱ andha̭saspate̱ dari̭dra̱ nīla̭lohita |\nā̱sāṃ pra̱jānā̭me̱ṣāṃ pa̭śū̱nāṃ mā bhe̱rmā ro̱ṅmo ca̭ na̱: kiṃca̱nāma̭mat || 47 ||"

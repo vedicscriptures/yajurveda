@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 15,
+        "mantra": 38
+    },
     "number": 38,
     "text": "भ॒द्रो नो॑ अ॒ग्निराहु॑तो भ॒द्रा रा॒तिः सु॑भग भ॒द्रो अ॑ध्व॒रः । भ॒द्रा उ॒त प्रश॑स्तयः ।। ३८ ।।",
     "iast": "bha̱dro no̭ a̱gnirāhṷto bha̱drā rā̱tiḥ sṷbhaga bha̱dro a̭dhva̱raḥ | bha̱drā u̱ta praśa̭stayaḥ || 38 ||"

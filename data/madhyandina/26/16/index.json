@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 26,
+        "mantra": 16
+    },
     "number": 16,
     "text": "उ॒च्चा ते॑ जा॒तमन्ध॑सो दि॒वि सद्भूम्या द॑दे । उ॒ग्रᳪं᳭ शर्म॒ महि॒ श्रव॑: ।। १६ ।।",
     "iast": "u̱ccā tḙ jā̱tamandha̭so di̱vi sadbhūmyā da̭de | u̱graᳪṃ᳭ śarma̱ mahi̱ śrava̭: || 16 ||"

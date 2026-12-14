@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 21
+    },
     "number": 21,
     "text": "वे॒दो॒ऽसि॒ येन॒ त्वं दे॑व वेद दे॒वेभ्यो॑ वे॒दोऽभ॑व॒स्तेन॒ मह्यं॑ वे॒दो भू॑याः ।\nदेवा॑ गातुविदो गा॒तुं वि॒त्त्वा गा॒तुमि॑त ।\nमन॑सस्पत इ॒मं दे॑व य॒ज्ञᳪं᳭ स्वाहा॒ वाते॑ धाः ।। २१ ।।",
     "iast": "ve̱do̱'si̱ yena̱ tvaṃ dḙva veda de̱vebhyo̭ ve̱do'bha̭va̱stena̱ mahya̭ṃ ve̱do bhṷ̄yāḥ |\ndevā̭ gātuvido gā̱tuṃ vi̱ttvā gā̱tumi̭ta |\nmana̭saspata i̱maṃ dḙva ya̱jñaᳪṃ᳭ svāhā̱ vātḙ dhāḥ || 21 ||"

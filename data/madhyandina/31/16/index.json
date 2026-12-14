@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 16
+    },
     "number": 16,
     "text": "य॒ज्ञेन॑ य॒ज्ञम॑यजन्त दे॒वास्तानि॒ धर्मा॑णि प्रथ॒मान्या॑सन् ।\nते ह॒ नाकं॑ महि॒मान॑: सचन्त॒ यत्र॒ पूर्वे॑ सा॒ध्याः सन्ति॑ दे॒वाः ।। १६ ।।",
     "iast": "ya̱jñena̭ ya̱jñama̭yajanta de̱vāstāni̱ dharmā̭ṇi pratha̱mānyā̭san |\nte ha̱ nāka̭ṃ mahi̱māna̭: sacanta̱ yatra̱ pūrvḙ sā̱dhyāḥ santi̭ de̱vāḥ || 16 ||"

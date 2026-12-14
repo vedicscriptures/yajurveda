@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 7
+    },
     "number": 7,
     "text": "यद्वातो॑ अ॒पो अ॑गनीगन्प्रि॒यामिन्द्र॑स्य त॒न्व॒म् । ए॒तᳪं᳭ स्तो॑तर॒नेन॑ प॒था पुन॒रश्व॒माव॑र्तयासि नः ।। ७ ।।",
     "iast": "yadvāto̭ a̱po a̭ganīganpri̱yāmindra̭sya ta̱nva̱m | e̱taᳪṃ᳭ sto̭tara̱nena̭ pa̱thā puna̱raśva̱māva̭rtayāsi naḥ || 7 ||"

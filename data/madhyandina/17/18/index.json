@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 18
+    },
     "number": 18,
     "text": "किᳪं᳭ स्वि॑दासीदधि॒ष्ठान॑मा॒रम्भ॑णं कत॒मत्स्वि॑त्क॒थाऽऽसी॑त् ।\nयतो॒ भूमिं॑ ज॒नय॑न् वि॒श्वक॑र्मा॒ वि द्यामौर्णो॑न्महि॒ना वि॒श्वच॑क्षाः ।। १८ ।।",
     "iast": "kiᳪṃ᳭ svi̭dāsīdadhi̱ṣṭhāna̭mā̱rambha̭ṇaṃ kata̱matsvi̭tka̱thā''sī̭t |\nyato̱ bhūmi̭ṃ ja̱naya̭n vi̱śvaka̭rmā̱ vi dyāmaurṇo̭nmahi̱nā vi̱śvaca̭kṣāḥ || 18 ||"

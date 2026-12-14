@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 47
+    },
     "number": 47,
     "text": "अ॒यᳪं᳭ सो अ॒ग्निर्यस्मि॒न्त्सोम॒मिन्द्र॑: सु॒तं द॒धे ज॒ठरे॑ वावशा॒नः ।\nस॒ह॒स्रियं॒ वाज॒मत्यं॒ न सप्ति॑ᳪं᳭ सस॒वान्त्सन्त्स्तू॑यसे जातवेदः ।। ४७ ।।",
     "iast": "a̱yaᳪṃ᳭ so a̱gniryasmi̱ntsoma̱mindra̭: su̱taṃ da̱dhe ja̱ṭharḙ vāvaśā̱naḥ |\nsa̱ha̱sriya̱ṃ vāja̱matya̱ṃ na sapti̭ᳪṃ᳭ sasa̱vāntsantstṷ̄yase jātavedaḥ || 47 ||"

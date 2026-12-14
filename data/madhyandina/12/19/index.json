@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 19
+    },
     "number": 19,
     "text": "वि॒द्मा ते॑ अग्ने त्रे॒धा त्र॒याणि॑ वि॒द्मा ते॒ धाम॒ विभृ॑ता पुरु॒त्रा ।\nवि॒द्मा ते॒ नाम॑ पर॒मं गुहा॒ यद्वि॒द्मा तमुत्सं॒ यत॑ आज॒गन्थ॑ ।। १९ ।।",
     "iast": "vi̱dmā tḙ agne tre̱dhā tra̱yāṇi̭ vi̱dmā te̱ dhāma̱ vibhṛ̭tā puru̱trā |\nvi̱dmā te̱ nāma̭ para̱maṃ guhā̱ yadvi̱dmā tamutsa̱ṃ yata̭ āja̱gantha̭ || 19 ||"

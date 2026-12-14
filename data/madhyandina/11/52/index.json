@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 52
+    },
     "number": 52,
     "text": "तस्मा॒ अरं॑ गमाम वो॒ यस्य॒ क्षया॑य॒ जिन्व॑थ । आपो॑ ज॒नय॑था च नः ।। ५२ ।।",
     "iast": "tasmā̱ ara̭ṃ gamāma vo̱ yasya̱ kṣayā̭ya̱ jinva̭tha | āpo̭ ja̱naya̭thā ca naḥ || 52 ||"

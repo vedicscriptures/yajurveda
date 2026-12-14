@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 59
+    },
     "number": 59,
     "text": "भे॒ष॒जम॑सि भेष॒जं गवेऽश्वा॑य॒ पुरु॑षाय भेष॒जम् । सु॒खं मे॒षाय॑ मेष्यै ।। ५९ ।।",
     "iast": "bhe̱ṣa̱jama̭si bheṣa̱jaṃ gave'śvā̭ya̱ purṷṣāya bheṣa̱jam | su̱khaṃ me̱ṣāya̭ meṣyai || 59 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 14
+    },
     "number": 14,
     "text": "त्वे अ॑ग्ने स्वाहुत प्रि॒यास॑: सन्तु सू॒रय॑: ।\nय॒न्तारो॒ ये म॒घवा॑नो॒ जना॑नामू॒र्वान् दय॑न्त॒ गोना॑म् ।। १४ ।।",
     "iast": "tve a̭gne svāhuta pri̱yāsa̭: santu sū̱raya̭: |\nya̱ntāro̱ ye ma̱ghavā̭no̱ janā̭nāmū̱rvān daya̭nta̱ gonā̭m || 14 ||"

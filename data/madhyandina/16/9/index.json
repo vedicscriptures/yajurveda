@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 9
+    },
     "number": 9,
     "text": "प्रमु॑ञ्च॒ धन्व॑न॒स्त्वमु॒भयो॒रार्त्न्यो॒र्ज्याम् । याश्च॑ ते॒ हस्त॒ इष॑व॒: परा॒ ता भ॑गवो वप ।। ९ ।।",
     "iast": "pramṷñca̱ dhanva̭na̱stvamu̱bhayo̱rārtnyo̱rjyām | yāśca̭ te̱ hasta̱ iṣa̭va̱: parā̱ tā bha̭gavo vapa || 9 ||"

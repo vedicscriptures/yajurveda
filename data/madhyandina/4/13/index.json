@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 4,
+        "mantra": 13
+    },
     "number": 13,
     "text": "इ॒यं ते॑ य॒ज्ञिया॑ त॒नूर॒पो मु॑ञ्चामि॒ न प्र॒जाम् । अ॒jहो॒मुचः॒ स्वाहा॑कृताः पृथि॒वीमा वि॑शत पृथि॒व्या सम्भ॑व ।। १३ ।।",
     "source_note": "The pinned transcription has a Latin j in अ॒jहो॒मुचः॒.",

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 46
+    },
     "number": 46,
     "text": "ये न॑: स॒पत्ना॒ अप॒ ते भ॑वन्त्विन्द्रा॒ग्निभ्या॒मव॑ बाधामहे॒ तान् ।\nवस॑वो रु॒द्रा आ॑दि॒त्या उ॑परि॒स्पृशं॑ मो॒ग्रं चेत्ता॑रमधिरा॒जम॑क्रन् ।। ४६ ।।",
     "iast": "ye na̭: sa̱patnā̱ apa̱ te bha̭vantvindrā̱gnibhyā̱mava̭ bādhāmahe̱ tān |\nvasa̭vo ru̱drā ā̭di̱tyā ṷpari̱spṛśa̭ṃ mo̱graṃ cettā̭ramadhirā̱jama̭kran || 46 ||"

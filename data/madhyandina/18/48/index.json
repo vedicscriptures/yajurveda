@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 48
+    },
     "number": 48,
     "text": "रुचं॑ नो धेहि ब्राह्म॒णेषु॒ रुच॒ᳪं᳭ राज॑सु नस्कृधि । रुचं॒ विश्ये॑षु शू॒द्रेषु॒ मयि॑ धेहि रु॒चा रुच॑म् ।। ४८ ।।",
     "iast": "ruca̭ṃ no dhehi brāhma̱ṇeṣu̱ ruca̱ᳪṃ᳭ rāja̭su naskṛdhi | ruca̱ṃ viśyḙṣu śū̱dreṣu̱ mayi̭ dhehi ru̱cā ruca̭m || 48 ||"

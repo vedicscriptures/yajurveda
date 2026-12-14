@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 56
+    },
     "number": 56,
     "text": "दे॒वो दे॒वैर्वन॒स्पति॒र्हिर॑ण्यपर्णो अ॒श्विभ्या॒ᳪं᳭ सर॑स्वत्या सुपिप्प॒ल इन्द्रा॑य पच्यते॒ मधु॑ ।\nओजो॒ न जू॒तिर्ऋ॑ष॒भो न भामं॒ वन॒स्पति॑र्नो॒ दध॑दिन्द्रि॒याणि॑ वसु॒वने॑ वसु॒धेय॑स्य व्यन्तु॒ यज॑ ।। ५६ ।।",
     "iast": "de̱vo de̱vairvana̱spati̱rhira̭ṇyaparṇo a̱śvibhyā̱ᳪṃ᳭ sara̭svatyā supippa̱la indrā̭ya pacyate̱ madhṷ |\nojo̱ na jū̱tirṛ̭ṣa̱bho na bhāma̱ṃ vana̱spati̭rno̱ dadha̭dindri̱yāṇi̭ vasu̱vanḙ vasu̱dheya̭sya vyantu̱ yaja̭ || 56 ||"

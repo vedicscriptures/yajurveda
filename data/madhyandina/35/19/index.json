@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 35,
+        "mantra": 19
+    },
     "number": 19,
     "text": "क्र॒व्याद॑म॒ग्निं प्र हि॑णोमि दू॒रं य॑म॒राज्यं॑ गच्छतु रिप्रवा॒हः ।\nइहै॒वायमित॑रो जा॒तवे॑दा दे॒वेभ्यो॑ ह॒व्यं व॑हतु प्रजा॒नन् ।। १९ ।।",
     "iast": "kra̱vyāda̭ma̱gniṃ pra hi̭ṇomi dū̱raṃ ya̭ma̱rājya̭ṃ gacchatu ripravā̱haḥ |\nihai̱vāyamita̭ro jā̱tavḙdā de̱vebhyo̭ ha̱vyaṃ va̭hatu prajā̱nan || 19 ||"

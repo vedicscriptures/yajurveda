@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 54
+    },
     "number": 54,
     "text": "पञ्च॒ दिशो॒ दैवी॑र्य॒ज्ञम॑वन्तु दे॒वीरपाम॑तिं॒ दुर्म॑तिं॒ बाध॑मानाः ।\nरा॒यस्पोषे॑ य॒ज्ञप॑तिमा॒भज॑न्ती रा॒यस्पोषे॒ अधि॑ य॒ज्ञो अ॑स्थात् ।। ५४ ।।",
     "iast": "pañca̱ diśo̱ daivī̭rya̱jñama̭vantu de̱vīrapāma̭ti̱ṃ durma̭ti̱ṃ bādha̭mānāḥ |\nrā̱yaspoṣḙ ya̱jñapa̭timā̱bhaja̭ntī rā̱yaspoṣe̱ adhi̭ ya̱jño a̭sthāt || 54 ||"

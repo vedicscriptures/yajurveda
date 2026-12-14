@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 67
+    },
     "number": 67,
     "text": "ये चे॒ह पि॒तरो॒ ये च॒ नेह याँश्च॑ वि॒द्म याँ२।। उ॑ च॒ न प्र॑वि॒द्म ।\nत्वं वे॑त्थ॒ यति॒ ते जा॑तवेदः स्व॒धाभि॑र्य॒ज्ञँᳪं᳭ सुकृ॑तं जुषस्व ।। ६७ ।।",
     "iast": "ye ce̱ha pi̱taro̱ ye ca̱ neha yām̐śca̭ vi̱dma yām̐2|| ṷ ca̱ na pra̭vi̱dma |\ntvaṃ vḙttha̱ yati̱ te jā̭tavedaḥ sva̱dhābhi̭rya̱jñam̐ᳪṃ᳭ sukṛ̭taṃ juṣasva || 67 ||"

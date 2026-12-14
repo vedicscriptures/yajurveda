@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 17
+    },
     "number": 17,
     "text": "यद्ग्रामे॒ यदर॑ण्ये॒ यत्स॒भायां॒ यदि॑न्द्रि॒ये ।\nयच्छू॒द्रे यदर्ये॒ यदेन॑श्चकृ॒मा व॒यं यदेक॒स्याधि॒ धर्म॑णि॒ तस्या॑व॒यज॑नमसि ।। १७ ।।",
     "iast": "yadgrāme̱ yadara̭ṇye̱ yatsa̱bhāyā̱ṃ yadi̭ndri̱ye |\nyacchū̱dre yadarye̱ yadena̭ścakṛ̱mā va̱yaṃ yadeka̱syādhi̱ dharma̭ṇi̱ tasyā̭va̱yaja̭namasi || 17 ||"

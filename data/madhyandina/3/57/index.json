@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 57
+    },
     "number": 57,
     "text": "ए॒ष ते॑ रुद्र भा॒गः स॒ह स्वस्राम्बि॑कया॒ तं जु॑षस्व॒ स्वाहै॒ष ते॑ रुद्र भा॒ग आ॒खुस्ते॑ प॒शुः ।। ५७ ।।",
     "iast": "e̱ṣa tḙ rudra bhā̱gaḥ sa̱ha svasrāmbi̭kayā̱ taṃ jṷṣasva̱ svāhai̱ṣa tḙ rudra bhā̱ga ā̱khustḙ pa̱śuḥ || 57 ||"

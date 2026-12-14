@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 29
+    },
     "number": 29,
     "text": "यद्दे॒वासो॑ ल॒लाम॑गुं॒ प्र वि॑ष्टी॒मिन॒मावि॑षुः । स॒क्थ्ना दे॑दिश्यते॒ नारी॑ स॒त्यस्या॑क्षि॒भुवो॒ यथा॑ ।। २९ ।।",
     "iast": "yadde̱vāso̭ la̱lāma̭gu̱ṃ pra vi̭ṣṭī̱mina̱māvi̭ṣuḥ | sa̱kthnā dḙdiśyate̱ nārī̭ sa̱tyasyā̭kṣi̱bhuvo̱ yathā̭ || 29 ||"

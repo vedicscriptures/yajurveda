@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 31
+    },
     "number": 31,
     "text": "महि॑ त्री॒णामवो॑ऽस्तु द्यु॒क्षं मि॒त्रस्या॑र्य॒म्णः । दु॑रा॒धर्षं॒ वरु॑णस्य ।। ३१ ।।",
     "iast": "mahi̭ trī̱ṇāmavo̭'stu dyu̱kṣaṃ mi̱trasyā̭rya̱mṇaḥ | dṷrā̱dharṣa̱ṃ varṷṇasya || 31 ||"

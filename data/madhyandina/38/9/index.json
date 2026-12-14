@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 38,
+        "mantra": 9
+    },
     "number": 9,
     "text": "य॒माय॒ त्वाऽङ्गि॑रस्वते पितृ॒मते॒ स्वाहा॑ । स्वाहा॑ घ॒र्माय॒ स्वाहा॑ घ॒र्मः पि॒त्रे ।। ९ ।।",
     "iast": "ya̱māya̱ tvā'ṅgi̭rasvate pitṛ̱mate̱ svāhā̭ | svāhā̭ gha̱rmāya̱ svāhā̭ gha̱rmaḥ pi̱tre || 9 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 67
+    },
     "number": 67,
     "text": "अनु॑ ते॒ शुष्मं॑ तु॒रय॑न्तमीयतुः क्षो॒णी शिशुं॒ न मा॒तरा॑ ।\nविश्वा॑स्ते॒ स्पृध॑: श्नथयन्त म॒न्यवे॑ वृ॒त्रं यदि॑न्द्र॒ तूर्व॑सि ।। ६७ ।।",
     "iast": "anṷ te̱ śuṣma̭ṃ tu̱raya̭ntamīyatuḥ kṣo̱ṇī śiśu̱ṃ na mā̱tarā̭ |\nviśvā̭ste̱ spṛdha̭: śnathayanta ma̱nyavḙ vṛ̱traṃ yadi̭ndra̱ tūrva̭si || 67 ||"

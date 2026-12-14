@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 62
+    },
     "number": 62,
     "text": "मि॒त्रस्य॑ चर्षणी॒धृतोऽवो॑ दे॒वस्य॑ सान॒सि । द्यु॒म्नं चि॒त्रश्र॑वस्तमम् ।। ६२ ।।",
     "iast": "mi̱trasya̭ carṣaṇī̱dhṛto'vo̭ de̱vasya̭ sāna̱si | dyu̱mnaṃ ci̱traśra̭vastamam || 62 ||"

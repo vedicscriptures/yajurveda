@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 10
+    },
     "number": 10,
     "text": "विश्वे॑भिः सो॒म्यं मध्वग्न॒ इन्द्रे॑ण वा॒युना॑ । पिबा॑ मि॒त्रस्य॒ धाम॑भिः ।। १० ।।",
     "iast": "viśvḙbhiḥ so̱myaṃ madhvagna̱ indrḙṇa vā̱yunā̭ | pibā̭ mi̱trasya̱ dhāma̭bhiḥ || 10 ||"

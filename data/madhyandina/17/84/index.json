@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 84
+    },
     "number": 84,
     "text": "ई॒दृक्षा॑स एता॒दृक्षा॑स ऊ॒ षु ण॑: स॒दृक्षा॑स॒: प्रति॑सदृक्षास॒ एत॑न ।\nमि॒तास॑श्च॒ सम्मि॑तासो नो अ॒द्य सभ॑रसो मरुतो य॒ज्ञे अ॒स्मिन् ।। ८४ ।।",
     "iast": "ī̱dṛkṣā̭sa etā̱dṛkṣā̭sa ū̱ ṣu ṇa̭: sa̱dṛkṣā̭sa̱: prati̭sadṛkṣāsa̱ eta̭na |\nmi̱tāsa̭śca̱ sammi̭tāso no a̱dya sabha̭raso maruto ya̱jñe a̱smin || 84 ||"

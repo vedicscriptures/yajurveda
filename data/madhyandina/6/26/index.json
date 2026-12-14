@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 6,
+        "mantra": 26
+    },
     "number": 26,
     "text": "सोम॑ राज॒न् विश्वा॒स्त्वं प्र॒जा उ॒पाव॑रोह विश्वा॒स्त्वां प्र॒जा उ॒पाव॑रोहन्तु ।\nशृ॒णोत्व॒ग्निः स॒मिधा॑ ह॒वं मे॑ शृण्व॒न्त्वापो॑ धि॒षणा॑श्च दे॒वीः ।\nश्रोता॑ ग्रावाणो वि॒दुषो॒ न य॒ज्ञं शृ॒णोतु॑ दे॒वः स॑वि॒ता हवं॑ मे॒ स्वाहा॑ ।। २६ ।।",
     "iast": "soma̭ rāja̱n viśvā̱stvaṃ pra̱jā u̱pāva̭roha viśvā̱stvāṃ pra̱jā u̱pāva̭rohantu |\nśṛ̱ṇotva̱gniḥ sa̱midhā̭ ha̱vaṃ mḙ śṛṇva̱ntvāpo̭ dhi̱ṣaṇā̭śca de̱vīḥ |\nśrotā̭ grāvāṇo vi̱duṣo̱ na ya̱jñaṃ śṛ̱ṇotṷ de̱vaḥ sa̭vi̱tā hava̭ṃ me̱ svāhā̭ || 26 ||"

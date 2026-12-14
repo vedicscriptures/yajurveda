@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 55
+    },
     "number": 55,
     "text": "इन्द्र॑श्च म॒रुत॑श्च क्र॒यायो॒पोत्थि॒तो ऽसु॑रः प॒ण्यमा॑नो मि॒त्रः क्री॒तो विष्णु॑: शिपिवि॒ष्ट ऊ॒रावास॑न्नो॒ विष्णु॑र्न॒रन्धि॑षः ।। ५५ ।।",
     "iast": "indra̭śca ma̱ruta̭śca kra̱yāyo̱potthi̱to 'sṷraḥ pa̱ṇyamā̭no mi̱traḥ krī̱to viṣṇṷ: śipivi̱ṣṭa ū̱rāvāsa̭nno̱ viṣṇṷrna̱randhi̭ṣaḥ || 55 ||"

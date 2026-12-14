@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 48
+    },
     "number": 48,
     "text": "यत्र॑ बा॒णाः स॒म्पत॑न्ति कुमा॒रा वि॑शि॒खा इ॑व ।\nतन्न॒ इन्द्रो॒ बृह॒स्पति॒रदि॑ति॒: शर्म॑ यच्छतु वि॒श्वाहा॒ शर्म॑ यच्छतु ।। ४८ ।।",
     "iast": "yatra̭ bā̱ṇāḥ sa̱mpata̭nti kumā̱rā vi̭śi̱khā i̭va |\ntanna̱ indro̱ bṛha̱spati̱radi̭ti̱: śarma̭ yacchatu vi̱śvāhā̱ śarma̭ yacchatu || 48 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 26,
+        "mantra": 18
+    },
     "number": 18,
     "text": "ए॒ना विश्वा॑न्य॒र्य आ द्यु॒म्नानि॒ मानु॑षाणाम् । सिषा॑सन्तो वनामहे ।। १८ ।।",
     "iast": "e̱nā viśvā̭nya̱rya ā dyu̱mnāni̱ mānṷṣāṇām | siṣā̭santo vanāmahe || 18 ||"

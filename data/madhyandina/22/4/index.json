@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 22,
+        "mantra": 4
+    },
     "number": 4,
     "text": "स्व॒गा त्वा॑ दे॒वेभ्य॑: प्र॒जाप॑तये॒ ब्रह्म॒न्नश्वं॑ भ॒न्त्स्यामि॑ दे॒वेभ्य॑: प्र॒जाप॑तये॒ तेन॑ राध्यासम् ।\nतं ब॑धान दे॒वेभ्य॑: प्र॒जाप॑तये॒ तेन॑ राध्नुहि ।। ४ ।।",
     "iast": "sva̱gā tvā̭ de̱vebhya̭: pra̱jāpa̭taye̱ brahma̱nnaśva̭ṃ bha̱ntsyāmi̭ de̱vebhya̭: pra̱jāpa̭taye̱ tena̭ rādhyāsam |\ntaṃ ba̭dhāna de̱vebhya̭: pra̱jāpa̭taye̱ tena̭ rādhnuhi || 4 ||"

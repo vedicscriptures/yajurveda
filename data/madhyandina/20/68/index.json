@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 68
+    },
     "number": 68,
     "text": "यम॒श्विना॒ सर॑स्वती ह॒विषेन्द्र॒मव॑र्धयन् ।\nस बि॑भेद ब॒लं म॒घं नमु॑चावासु॒रे सचा॑ ।। ६८ ।।",
     "iast": "yama̱śvinā̱ sara̭svatī ha̱viṣendra̱mava̭rdhayan |\nsa bi̭bheda ba̱laṃ ma̱ghaṃ namṷcāvāsu̱re sacā̭ || 68 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 21,
+        "mantra": 60
+    },
     "number": 60,
     "text": "सू॒प॒स्था अ॒द्य दे॒वो वन॒स्पति॑रभवद॒श्विभ्यां॒ छागे॑न॒ सर॑स्वत्यै मे॒षेणेन्द्रा॑य ऋष॒भेणाक्षँ॒स्तान् मे॑द॒स्तः प्रति॑ पच॒तागृ॑भीष॒तावी॑वृधन्त पुरो॒डाशै॒रपु॑र॒श्विना॒ सर॑स्व॒तीन्द्र॑: सु॒त्रामा॑ सुरासो॒मान् ।। ६०।।",
     "iast": "sū̱pa̱sthā a̱dya de̱vo vana̱spati̭rabhavada̱śvibhyā̱ṃ chāgḙna̱ sara̭svatyai me̱ṣeṇendrā̭ya ṛṣa̱bheṇākṣa̱m̐stān mḙda̱staḥ prati̭ paca̱tāgṛ̭bhīṣa̱tāvī̭vṛdhanta puro̱ḍāśai̱rapṷra̱śvinā̱ sara̭sva̱tīndra̭: su̱trāmā̭ surāso̱mān || 60||"

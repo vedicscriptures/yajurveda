@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 55
+    },
     "number": 55,
     "text": "बर्हि॑षदः पितर ऊ॒त्यर्वागि॒मा वो॑ ह॒व्या च॑कृमा जु॒षध्व॑म् ।\nत आ ग॒ताव॑सा॒ शन्त॑मे॒नाथा॑ न॒: शं योर॑र॒पो द॑धात ।। ५५ ।।",
     "iast": "barhi̭ṣadaḥ pitara ū̱tyarvāgi̱mā vo̭ ha̱vyā ca̭kṛmā ju̱ṣadhva̭m |\nta ā ga̱tāva̭sā̱ śanta̭me̱nāthā̭ na̱: śaṃ yora̭ra̱po da̭dhāta || 55 ||"

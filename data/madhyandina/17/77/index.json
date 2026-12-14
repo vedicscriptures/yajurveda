@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 77
+    },
     "number": 77,
     "text": "तम॒द्याश्वं॒ न स्तोमै॒: क्रतुं॒ न भ॒द्रᳪं᳭ हृ॑दि॒स्पृश॑म् । ऋ॒ध्यामा॑ त॒ ओहै॑: ।। ७७ ।।",
     "iast": "tama̱dyāśva̱ṃ na stomai̱: kratu̱ṃ na bha̱draᳪṃ᳭ hṛ̭di̱spṛśa̭m | ṛ̱dhyāmā̭ ta̱ ohai̭: || 77 ||"

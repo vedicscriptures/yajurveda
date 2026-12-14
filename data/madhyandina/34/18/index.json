@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 18
+    },
     "number": 18,
     "text": "इ॒च्छन्ति॑ त्वा सो॒म्यास॒: सखा॑यः सु॒न्वन्ति॒ सोमं॒ दध॑ति॒ प्रया॑ᳪं᳭सि ।\nतिति॑क्षन्ते अ॒भिश॑स्तिं॒ जना॑ना॒मिन्द्र॒ त्वदा कश्च॒न हि प्र॑के॒तः ।। १८ ।।",
     "iast": "i̱cchanti̭ tvā so̱myāsa̱: sakhā̭yaḥ su̱nvanti̱ soma̱ṃ dadha̭ti̱ prayā̭ᳪṃ᳭si |\ntiti̭kṣante a̱bhiśa̭sti̱ṃ janā̭nā̱mindra̱ tvadā kaśca̱na hi pra̭ke̱taḥ || 18 ||"

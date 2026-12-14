@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 33
+    },
     "number": 33,
     "text": "आ ति॑ष्ठ वृत्रह॒न्रथं॑ यु॒क्ता ते॒ ब्रह्म॑णा॒ हरी॑ । अ॒र्वा॒चीन॒ᳪं᳭  सु ते॒ मनो॒ ग्रावा॑ कृणोतु व॒ग्नुना॑ ।\nउ॒प॒या॒मगृ॑हीतो॒ऽसीन्द्रा॑य त्वा षोड॒शिन॑ ए॒ष ते॒ योनि॒रिन्द्रा॑य त्वा षोड॒शिने॑ ।। ३३ ।।",
     "iast": "ā ti̭ṣṭha vṛtraha̱nratha̭ṃ yu̱ktā te̱ brahma̭ṇā̱ harī̭ | a̱rvā̱cīna̱ᳪṃ᳭  su te̱ mano̱ grāvā̭ kṛṇotu va̱gnunā̭ |\nu̱pa̱yā̱magṛ̭hīto̱'sīndrā̭ya tvā ṣoḍa̱śina̭ e̱ṣa te̱ yoni̱rindrā̭ya tvā ṣoḍa̱śinḙ || 33 ||"

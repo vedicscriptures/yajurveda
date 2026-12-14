@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 16
+    },
     "number": 16,
     "text": "अ॒न्तर॑ग्ने रु॒चा त्वमु॒खायाः॒ सद॑ने॒ स्वे । तस्या॒स्त्वᳪं᳭ हर॑सा॒ तप॒ञ्जात॑वेदः शि॒वो भ॑व ।। १६ ।।",
     "iast": "a̱ntara̭gne ru̱cā tvamu̱khāyā̱ḥ sada̭ne̱ sve | tasyā̱stvaᳪṃ᳭ hara̭sā̱ tapa̱ñjāta̭vedaḥ śi̱vo bha̭va || 16 ||"

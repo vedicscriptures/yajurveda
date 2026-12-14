@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 29,
+        "mantra": 14
+    },
     "number": 14,
     "text": "असि॑ य॒मो अस्या॑दि॒त्यो अ॑र्व॒न्नसि॑ त्रि॒तो गुह्ये॑न व्र॒तेन॑ ।\nअसि॒ सोमे॑न स॒मया॒ विपृ॑क्त आ॒हुस्ते॒ त्रीणि॑ दि॒वि बन्ध॑नानि ।। १४ ।।",
     "iast": "asi̭ ya̱mo asyā̭di̱tyo a̭rva̱nnasi̭ tri̱to guhyḙna vra̱tena̭ |\nasi̱ somḙna sa̱mayā̱ vipṛ̭kta ā̱huste̱ trīṇi̭ di̱vi bandha̭nāni || 14 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 37,
+        "mantra": 16
+    },
     "number": 16,
     "text": "ध॒र्ता दि॒वो विभा॑ति॒ तप॑सस्पृथि॒व्यां ध॒र्ता दे॒वो दे॒वाना॒मम॑र्त्यस्तपो॒जाः ।\nवाच॑म॒स्मे नि य॑च्छ देवा॒युव॑म् ।। १६ ।।",
     "iast": "dha̱rtā di̱vo vibhā̭ti̱ tapa̭saspṛthi̱vyāṃ dha̱rtā de̱vo de̱vānā̱mama̭rtyastapo̱jāḥ |\nvāca̭ma̱sme ni ya̭ccha devā̱yuva̭m || 16 ||"

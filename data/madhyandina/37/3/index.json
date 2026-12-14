@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 37,
+        "mantra": 3
+    },
     "number": 3,
     "text": "देवी॑ द्यावापृथिवी म॒खस्य॑ वाम॒द्य शिरो॑ राध्यासं देव॒यज॑ने पृथि॒व्याः ।\nम॒खाय॑ त्वा म॒खस्य॑ त्वा शी॒र्ष्णे ।। ३ ।।",
     "iast": "devī̭ dyāvāpṛthivī ma̱khasya̭ vāma̱dya śiro̭ rādhyāsaṃ deva̱yaja̭ne pṛthi̱vyāḥ |\nma̱khāya̭ tvā ma̱khasya̭ tvā śī̱rṣṇe || 3 ||"

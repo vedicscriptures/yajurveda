@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 41
+    },
     "number": 41,
     "text": "इन्द्र॑स्य॒ वृष्णो॒ वरु॑णस्य॒ राज्ञ॑ आदि॒त्यानां॑ म॒रुता॒ᳪं᳭ शर्ध॑ उ॒ग्रम् ।\nम॒हाम॑नसां भुवनच्य॒वानां॒ घोषो॑ दे॒वानां॒ जय॑ता॒मुद॑स्थात् ।। ४१ ।।",
     "iast": "indra̭sya̱ vṛṣṇo̱ varṷṇasya̱ rājña̭ ādi̱tyānā̭ṃ ma̱rutā̱ᳪṃ᳭ śardha̭ u̱gram |\nma̱hāma̭nasāṃ bhuvanacya̱vānā̱ṃ ghoṣo̭ de̱vānā̱ṃ jaya̭tā̱muda̭sthāt || 41 ||"

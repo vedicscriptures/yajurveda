@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 42
+    },
     "number": 42,
     "text": "दैव्या॑ अध्व॒र्यव॒स्त्वाच्छ्य॑न्तु॒ वि च॑ शासतु । गात्रा॑णि पर्व॒शस्ते॒ सिमा॑: कृण्वन्तु॒ शम्य॑न्तीः ।। ४२ ।।",
     "iast": "daivyā̭ adhva̱ryava̱stvācchya̭ntu̱ vi ca̭ śāsatu | gātrā̭ṇi parva̱śaste̱ simā̭: kṛṇvantu̱ śamya̭ntīḥ || 42 ||"

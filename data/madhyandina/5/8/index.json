@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 8
+    },
     "number": 8,
     "text": "या ते॑ अग्नेऽयःश॒या त॒नूर्वर्षि॑ष्ठा गह्वरे॒ष्ठा । उ॒ग्रं वचो॒ अपा॑वधीत्त्वे॒षं वचो॒ अपा॑वधी॒त्स्वाहा॑ ।\nया ते॑ अग्ने रजःश॒या त॒नूर्वर्षि॑ष्ठा गह्वरे॒ष्ठा । उ॒ग्रं वचो॒ अपा॑वधीत्त्वे॒षं वचो॒ अपा॑वधी॒त्स्वाहा॑ ।\nया ते॑ अग्ने हरिश॒या त॒नूर्वर्षि॑ष्ठा गह्वरे॒ष्ठा । उ॒ग्रं वचो॒ अपा॑वधीत्त्वे॒षं वचो॒ अपा॑वधी॒त्स्वाहा॑ ।। ८ ।।",
     "iast": "yā tḙ agne'yaḥśa̱yā ta̱nūrvarṣi̭ṣṭhā gahvare̱ṣṭhā | u̱graṃ vaco̱ apā̭vadhīttve̱ṣaṃ vaco̱ apā̭vadhī̱tsvāhā̭ |\nyā tḙ agne rajaḥśa̱yā ta̱nūrvarṣi̭ṣṭhā gahvare̱ṣṭhā | u̱graṃ vaco̱ apā̭vadhīttve̱ṣaṃ vaco̱ apā̭vadhī̱tsvāhā̭ |\nyā tḙ agne hariśa̱yā ta̱nūrvarṣi̭ṣṭhā gahvare̱ṣṭhā | u̱graṃ vaco̱ apā̭vadhīttve̱ṣaṃ vaco̱ apā̭vadhī̱tsvāhā̭ || 8 ||"

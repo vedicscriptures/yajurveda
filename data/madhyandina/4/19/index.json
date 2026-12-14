@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 4,
+        "mantra": 19
+    },
     "number": 19,
     "text": "चिद॑सि म॒नासि॒ धीर॑सि॒ दक्षि॑णासि क्ष॒त्रिया॑सि य॒ज्ञिया॒स्यदि॑तिरस्युभयतःशी॒र्ष्णी ।\nसा न॒: सुप्रा॑ची॒ सुप्र॑तीच्येधि मि॒त्रस्त्वा॑ प॒दि ब॑ध्नीतां पू॒षाऽध्व॑नस्पा॒त्विन्द्रा॒याध्य॑क्षाय ।। १९ ।।",
     "iast": "cida̭si ma̱nāsi̱ dhīra̭si̱ dakṣi̭ṇāsi kṣa̱triyā̭si ya̱jñiyā̱syadi̭tirasyubhayataḥśī̱rṣṇī |\nsā na̱: suprā̭cī̱ supra̭tīcyedhi mi̱trastvā̭ pa̱di ba̭dhnītāṃ pū̱ṣā'dhva̭naspā̱tvindrā̱yādhya̭kṣāya || 19 ||"

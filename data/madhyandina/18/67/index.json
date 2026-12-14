@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 67
+    },
     "number": 67,
     "text": "ऋचो॒ नामा॑स्मि॒ यजू॑ᳪं᳭षि॒ नामा॑स्मि॒ सामा॑नि॒ नामा॑स्मि ।\nये अ॒ग्नय॒: पाञ्च॑जन्या अ॒स्यां पृ॑थि॒व्यामधि॑ ।\nतेषा॑मसि॒ त्वमु॑त्त॒मः प्र नो॑ जी॒वात॑वे सुव ।। ६७ ।।",
     "iast": "ṛco̱ nāmā̭smi̱ yajṷ̄ᳪṃ᳭ṣi̱ nāmā̭smi̱ sāmā̭ni̱ nāmā̭smi |\nye a̱gnaya̱: pāñca̭janyā a̱syāṃ pṛ̭thi̱vyāmadhi̭ |\nteṣā̭masi̱ tvamṷtta̱maḥ pra no̭ jī̱vāta̭ve suva || 67 ||"

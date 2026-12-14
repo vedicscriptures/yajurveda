@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 1
+    },
     "number": 1,
     "text": "यज्जाग्र॑तो दू॒रमु॒दैति॒ दैवं॒ तदु॑ सु॒प्तस्य॒ तथै॒वैति॑ ।\nदू॒र॒ङ्ग॒मं ज्योति॑षां॒ ज्योति॒रेकं॒ तन्मे॒ मन॑: शि॒वस॑ङ्कल्पमस्तु ।। १ ।।",
     "iast": "yajjāgra̭to dū̱ramu̱daiti̱ daiva̱ṃ tadṷ su̱ptasya̱ tathai̱vaiti̭ |\ndū̱ra̱ṅga̱maṃ jyoti̭ṣā̱ṃ jyoti̱reka̱ṃ tanme̱ mana̭: śi̱vasa̭ṅkalpamastu || 1 ||"

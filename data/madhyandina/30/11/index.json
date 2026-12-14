@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 30,
+        "mantra": 11
+    },
     "number": 11,
     "text": "अर्मे॑भ्यो हस्ति॒पं ज॒वाया॑श्व॒पं पुष्ट्यै॑ गोपा॒लं वी॒र्या॒याविपा॒लं तेज॑सेऽजपा॒लमिरा॑यै की॒नाशं॑ की॒लाला॑य सुराका॒रं भ॒द्राय॑ गृह॒पᳪं᳭ श्रेय॑से वित्त॒धमाध्य॑क्ष्यायानुक्ष॒त्तार॑म् ।। ११ ।।",
     "iast": "armḙbhyo hasti̱paṃ ja̱vāyā̭śva̱paṃ puṣṭyai̭ gopā̱laṃ vī̱ryā̱yāvipā̱laṃ teja̭se'japā̱lamirā̭yai kī̱nāśa̭ṃ kī̱lālā̭ya surākā̱raṃ bha̱drāya̭ gṛha̱paᳪṃ᳭ śreya̭se vitta̱dhamādhya̭kṣyāyānukṣa̱ttāra̭m || 11 ||"

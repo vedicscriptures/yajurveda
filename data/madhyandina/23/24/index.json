@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 23,
+        "mantra": 24
+    },
     "number": 24,
     "text": "मा॒ता च॑ ते पि॒ता च॒ तेऽग्रं॑ वृ॒क्षस्य॑ रोहतः । प्रति॑ला॒मीति॑ ते पि॒ता ग॒भे मु॒ष्टिम॑तᳪं᳭सयत् ।। २४ ।।",
     "iast": "mā̱tā ca̭ te pi̱tā ca̱ te'gra̭ṃ vṛ̱kṣasya̭ rohataḥ | prati̭lā̱mīti̭ te pi̱tā ga̱bhe mu̱ṣṭima̭taᳪṃ᳭sayat || 24 ||"

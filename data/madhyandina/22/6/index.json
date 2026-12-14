@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 22,
+        "mantra": 6
+    },
     "number": 6,
     "text": "अ॒ग्नये॒ स्वाहा॒ सोमा॑य॒ स्वाहा॒ ऽपां मोदा॑य॒ स्वाहा॑ सवि॒त्रे स्वाहा॑ वा॒यवे॒ स्वाहा॒ विष्ण॑वे॒ स्वाहेन्द्रा॑य॒ स्वाहा॒ बृह॒स्पत॑ये॒ स्वाहा॑ मि॒त्राय॒ स्वाहा॒ वरु॑णाय॒ स्वाहा॑ ।। ६ ।।",
     "iast": "a̱gnaye̱ svāhā̱ somā̭ya̱ svāhā̱ 'pāṃ modā̭ya̱ svāhā̭ savi̱tre svāhā̭ vā̱yave̱ svāhā̱ viṣṇa̭ve̱ svāhendrā̭ya̱ svāhā̱ bṛha̱spata̭ye̱ svāhā̭ mi̱trāya̱ svāhā̱ varṷṇāya̱ svāhā̭ || 6 ||"

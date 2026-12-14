@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 71
+    },
     "number": 71,
     "text": "स॒वि॒ता वरु॑णो दध॒द्यज॑मानाय दा॒शुषे॑ ।\nआद॑त्त॒ नमु॑चे॒र्वसु॑ सु॒त्रामा॒ बल॑मिन्द्रि॒यम् ।। ७१ ।।",
     "iast": "sa̱vi̱tā varṷṇo dadha̱dyaja̭mānāya dā̱śuṣḙ |\nāda̭tta̱ namṷce̱rvasṷ su̱trāmā̱ bala̭mindri̱yam || 71 ||"

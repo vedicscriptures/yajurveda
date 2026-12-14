@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 4,
+        "mantra": 26
+    },
     "number": 26,
     "text": "शु॒क्रं त्वा॑ शु॒क्रेण॑ क्रीणामि च॒न्द्रं च॒न्द्रेणा॒मृत॑म॒मृते॑न । स॒ग्मे ते॒ गोर॒स्मे ते॑ च॒न्द्राणि॑ तप॑सस्त॒नूर॑सि प्र॒जाप॑ते॒र्वर्ण॑: पर॒मेण॑ क्रीयसे सहस्रपो॒षं पु॑षेयम् ।। २६ ।।",
     "iast": "śu̱kraṃ tvā̭ śu̱kreṇa̭ krīṇāmi ca̱ndraṃ ca̱ndreṇā̱mṛta̭ma̱mṛtḙna | sa̱gme te̱ gora̱sme tḙ ca̱ndrāṇi̭ tapa̭sasta̱nūra̭si pra̱jāpa̭te̱rvarṇa̭: para̱meṇa̭ krīyase sahasrapo̱ṣaṃ pṷṣeyam || 26 ||"

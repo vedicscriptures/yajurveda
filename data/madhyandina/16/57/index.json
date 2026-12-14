@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 57
+    },
     "number": 57,
     "text": "नील॑ग्रीवाः शिति॒कण्ठा॑: श॒र्वा अ॒धः क्ष॑माच॒राः । तेषा॑ᳪं᳭ सहस्रयोज॒नेऽव॒ धन्वा॑नि तन्मसि ।। ५७ ।।",
     "iast": "nīla̭grīvāḥ śiti̱kaṇṭhā̭: śa̱rvā a̱dhaḥ kṣa̭māca̱rāḥ | teṣā̭ᳪṃ᳭ sahasrayoja̱ne'va̱ dhanvā̭ni tanmasi || 57 ||"

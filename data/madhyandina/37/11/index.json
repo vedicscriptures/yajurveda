@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 37,
+        "mantra": 11
+    },
     "number": 11,
     "text": "य॒माय॑ त्वा म॒खाय॑ त्वा॒ सूर्य॑स्य त्वा॒ तप॑से । दे॒वस्त्वा॑ सवि॒ता मध्वा॑नक्तु पृथि॒व्याः स॒ᳪं᳭स्पृश॑स्पाहि । अ॒र्चिर॑सि शो॒चिर॑सि॒ तपो॑ऽसि ।। ११ ।।",
     "iast": "ya̱māya̭ tvā ma̱khāya̭ tvā̱ sūrya̭sya tvā̱ tapa̭se | de̱vastvā̭ savi̱tā madhvā̭naktu pṛthi̱vyāḥ sa̱ᳪṃ᳭spṛśa̭spāhi | a̱rcira̭si śo̱cira̭si̱ tapo̭'si || 11 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 24
+    },
     "number": 24,
     "text": "बृ॒हन्निदि॒ध्म ए॑षां॒ भूरि॑ श॒स्तं पृ॒थुः स्वरु॑: । येषा॒मिन्द्रो॒ युवा॒ सखा॑ ।। २४ ।।",
     "iast": "bṛ̱hannidi̱dhma ḙṣā̱ṃ bhūri̭ śa̱staṃ pṛ̱thuḥ svarṷ: | yeṣā̱mindro̱ yuvā̱ sakhā̭ || 24 ||"

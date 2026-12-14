@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 31,
+        "mantra": 1
+    },
     "number": 1,
     "text": "स॒हस्र॑शीर्षा॒ पुरु॑षः सहस्रा॒क्षः स॒हस्र॑पात् ।\nस भूमि॑ᳪं᳭ स॒र्वत॑: स्पृ॒त्वाऽत्य॑तिष्ठद्दशाङ्गु॒॒लम् ।। १ ।।",
     "iast": "sa̱hasra̭śīrṣā̱ purṷṣaḥ sahasrā̱kṣaḥ sa̱hasra̭pāt |\nsa bhūmi̭ᳪṃ᳭ sa̱rvata̭: spṛ̱tvā'tya̭tiṣṭhaddaśāṅgu̱̱lam || 1 ||"

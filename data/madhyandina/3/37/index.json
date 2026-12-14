@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 37
+    },
     "number": 37,
     "text": "भूर्भुव॒: स्व॒: सुप्र॒जाः प्र॒जाभि॑: स्याᳪं᳭ सु॒वीरो॑ वी॒रैः सु॒पोष॒: पोषै॑: ।\nनर्य॑ प्र॒जां मे॑ पाहि शᳪं᳭स्य॑ प॒शून्मे॑ पा॒ह्यथ॑र्य पि॒तुं मे॑ पाहि ।। ३७ ।।",
     "iast": "bhūrbhuva̱: sva̱: supra̱jāḥ pra̱jābhi̭: syāᳪṃ᳭ su̱vīro̭ vī̱raiḥ su̱poṣa̱: poṣai̭: |\nnarya̭ pra̱jāṃ mḙ pāhi śaᳪṃ᳭sya̭ pa̱śūnmḙ pā̱hyatha̭rya pi̱tuṃ mḙ pāhi || 37 ||"

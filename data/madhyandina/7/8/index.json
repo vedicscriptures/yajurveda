@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 8
+    },
     "number": 8,
     "text": "इन्द्र॑वायू इ॒मे सु॒ता उप॒ प्रयो॑भि॒राग॑तम् । इन्द॑वो वामु॒शन्ति॒ हि ।\nउ॒प॒या॒मगृ॑हीतोऽसि वा॒यव॑ इन्द्रवा॒युभ्यां॑ त्वै॒ष ते॒ योनि॑: स॒जोषो॑भ्यां त्वा ।। ८ ।।",
     "iast": "indra̭vāyū i̱me su̱tā upa̱ prayo̭bhi̱rāga̭tam | inda̭vo vāmu̱śanti̱ hi |\nu̱pa̱yā̱magṛ̭hīto'si vā̱yava̭ indravā̱yubhyā̭ṃ tvai̱ṣa te̱ yoni̭: sa̱joṣo̭bhyāṃ tvā || 8 ||"

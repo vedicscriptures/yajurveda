@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 27,
+        "mantra": 42
+    },
     "number": 42,
     "text": "य॒ज्ञा य॑ज्ञा वो अ॒ग्नये॑ गि॒रा गि॑रा च॒ दक्ष॑से ।\nप्र प्र॑ व॒यम॒मृतं॑ जा॒तवे॑दसं प्रि॒यं मि॒त्रं न श॑ᳪं᳭सिषम् ।। ४२ ।।",
     "iast": "ya̱jñā ya̭jñā vo a̱gnayḙ gi̱rā gi̭rā ca̱ dakṣa̭se |\npra pra̭ va̱yama̱mṛta̭ṃ jā̱tavḙdasaṃ pri̱yaṃ mi̱traṃ na śa̭ᳪṃ᳭siṣam || 42 ||"

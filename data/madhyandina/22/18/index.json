@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 22,
+        "mantra": 18
+    },
     "number": 18,
     "text": "अजी॑जनो॒ हि प॑वमान॒ सूर्यं॑ वि॒धारे॒ शक्म॑ना॒ पय॑: । गोजी॑रया॒ रᳪं᳭ह॑माण॒: पुर॑न्ध्या ।। १८ ।।",
     "iast": "ajī̭jano̱ hi pa̭vamāna̱ sūrya̭ṃ vi̱dhāre̱ śakma̭nā̱ paya̭: | gojī̭rayā̱ raᳪṃ᳭ha̭māṇa̱: pura̭ndhyā || 18 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 3
+    },
     "number": 3,
     "text": "यामिषुं॑ गिरिशन्त॒ हस्ते॑ बि॒भर्ष्यस्त॑वे । शि॒वां गि॑रित्र॒ तां कु॑रु॒ मा हि॑ᳪं᳭सी॒: पुरु॑षं॒ जग॑त् ।। ३ ।।",
     "iast": "yāmiṣṷṃ giriśanta̱ hastḙ bi̱bharṣyasta̭ve | śi̱vāṃ gi̭ritra̱ tāṃ kṷru̱ mā hi̭ᳪṃ᳭sī̱: purṷṣa̱ṃ jaga̭t || 3 ||"

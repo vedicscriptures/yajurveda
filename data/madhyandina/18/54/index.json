@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 54
+    },
     "number": 54,
     "text": "दि॒वो मू॒र्धाऽसि॑ पृथि॒व्या नाभि॒रूर्ग॒पामोष॑धीनाम् । वि॒श्वायु॒: शर्म॑ स॒प्रथा॒ नम॑स्प॒थे ।। ५४ ।।",
     "iast": "di̱vo mū̱rdhā'si̭ pṛthi̱vyā nābhi̱rūrga̱pāmoṣa̭dhīnām | vi̱śvāyu̱: śarma̭ sa̱prathā̱ nama̭spa̱the || 54 ||"

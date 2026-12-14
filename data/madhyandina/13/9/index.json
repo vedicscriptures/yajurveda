@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 13,
+        "mantra": 9
+    },
     "number": 9,
     "text": "कृ॒णु॒ष्व पाज॒: प्रसि॑तिं॒ न पृ॒थ्वीं या॒हि राजे॒वाम॑वाँ॒२ इभे॑न ।\nतृ॒ष्वीमनु॒ प्रसि॑तिं द्रूणा॒नोऽस्ता॑सि॒ विध्य॑ र॒क्षस॒स्तपि॑ष्ठैः ।। ९ ।।",
     "iast": "kṛ̱ṇu̱ṣva pāja̱: prasi̭ti̱ṃ na pṛ̱thvīṃ yā̱hi rāje̱vāma̭vā̱m̐2 ibhḙna |\ntṛ̱ṣvīmanu̱ prasi̭tiṃ drūṇā̱no'stā̭si̱ vidhya̭ ra̱kṣasa̱stapi̭ṣṭhaiḥ || 9 ||"

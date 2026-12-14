@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 35,
+        "mantra": 1
+    },
     "number": 1,
     "text": "अपे॒तो य॑न्तु प॒णयोऽसु॑म्ना देवपी॒यव॑: । अ॒स्य लो॒कः सु॒ताव॑तः ।\nद्युभि॒रहो॑भिर॒क्तुभि॒र्व्य॒क्तं य॒मो द॑दात्वव॒सान॑मस्मै ।। १ ।।",
     "iast": "ape̱to ya̭ntu pa̱ṇayo'sṷmnā devapī̱yava̭: | a̱sya lo̱kaḥ su̱tāva̭taḥ |\ndyubhi̱raho̭bhira̱ktubhi̱rvya̱ktaṃ ya̱mo da̭dātvava̱sāna̭masmai || 1 ||"

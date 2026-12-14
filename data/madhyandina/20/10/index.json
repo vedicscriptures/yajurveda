@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 10
+    },
     "number": 10,
     "text": "प्रति॑ क्ष॒त्रे प्रति॑ तिष्ठामि रा॒ष्ट्रे प्रत्यश्वे॑षु॒ प्रति॑ तिष्ठामि॒ गोषु॑ ।\nप्रत्यङ्गे॑षु॒ प्रति॑ तिष्ठाम्या॒त्मन् प्रति॑ प्रा॒णेषु॒ प्रति॑तिष्ठामि पु॒ष्टे प्रति॒ द्यावा॑पृथि॒व्योः प्रति॑ तिष्ठामि य॒ज्ञे।। १ ०।।",
     "iast": "prati̭ kṣa̱tre prati̭ tiṣṭhāmi rā̱ṣṭre pratyaśvḙṣu̱ prati̭ tiṣṭhāmi̱ goṣṷ |\npratyaṅgḙṣu̱ prati̭ tiṣṭhāmyā̱tman prati̭ prā̱ṇeṣu̱ prati̭tiṣṭhāmi pu̱ṣṭe prati̱ dyāvā̭pṛthi̱vyoḥ prati̭ tiṣṭhāmi ya̱jñe|| 1 0||"

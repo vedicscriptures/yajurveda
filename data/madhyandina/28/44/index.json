@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 28,
+        "mantra": 44
+    },
     "number": 44,
     "text": "दे॒वं ब॒र्हिर्वारि॑तीनां दे॒वमिन्द्रं॑ वयो॒धसं॑ दे॒वं दे॒वम॑वर्धयत् ।\nक॒कुभा॒ छन्द॑सेन्द्रि॒यं यश॒ इन्द्रे॒ वयो॒ दध॑द्वसु॒वने॑ वसु॒धेय॑स्य वेतु॒ यज॑ ।। ४४ ।।",
     "iast": "de̱vaṃ ba̱rhirvāri̭tīnāṃ de̱vamindra̭ṃ vayo̱dhasa̭ṃ de̱vaṃ de̱vama̭vardhayat |\nka̱kubhā̱ chanda̭sendri̱yaṃ yaśa̱ indre̱ vayo̱ dadha̭dvasu̱vanḙ vasu̱dheya̭sya vetu̱ yaja̭ || 44 ||"

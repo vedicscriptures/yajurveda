@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 90
+    },
     "number": 90,
     "text": "व॒यं नाम॒ प्र ब्र॑वामा घृ॒तस्या॒स्मिन् य॒ज्ञे धा॑रयामा॒ नमो॑भिः ।\nउप॑ ब्र॒ह्मा शृ॑णवच्छ॒स्यमा॑नं॒ चतु॑:शृङ्गो॒ऽवमीद्गौ॒र ए॒तत् ।। ९० ।।",
     "iast": "va̱yaṃ nāma̱ pra bra̭vāmā ghṛ̱tasyā̱smin ya̱jñe dhā̭rayāmā̱ namo̭bhiḥ |\nupa̭ bra̱hmā śṛ̭ṇavaccha̱syamā̭na̱ṃ catṷ:śṛṅgo̱'vamīdgau̱ra e̱tat || 90 ||"

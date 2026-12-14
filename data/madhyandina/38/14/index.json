@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 38,
+        "mantra": 14
+    },
     "number": 14,
     "text": "इ॒षे पि॑न्वस्वो॒र्जे पि॑न्वस्व॒ ब्रह्म॑णे पिन्वस्व क्ष॒त्राय॑ पिन्वस्व॒ द्यावा॑पृथि॒वीभ्यां॑ पिन्वस्व ।\nधर्मा॑सि सु॒धर्मामे॑न्य॒स्मे नृ॒म्णानि॑ धारय॒ ब्रह्म॑ धारय क्ष॒त्रं धा॑रय॒ विशं॑ धारय ।। १४ ।।",
     "iast": "i̱ṣe pi̭nvasvo̱rje pi̭nvasva̱ brahma̭ṇe pinvasva kṣa̱trāya̭ pinvasva̱ dyāvā̭pṛthi̱vībhyā̭ṃ pinvasva |\ndharmā̭si su̱dharmāmḙnya̱sme nṛ̱mṇāni̭ dhāraya̱ brahma̭ dhāraya kṣa̱traṃ dhā̭raya̱ viśa̭ṃ dhāraya || 14 ||"

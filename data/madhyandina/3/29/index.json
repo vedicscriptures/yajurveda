@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 29
+    },
     "number": 29,
     "text": "यो रे॒वान्यो अ॑मीव॒हा व॑सु॒वित्पु॑ष्टि॒वर्द्ध॑नः । स न॑: सिषक्तु॒ यस्तु॒रः ।। २९ ।।",
     "iast": "yo re̱vānyo a̭mīva̱hā va̭su̱vitpṷṣṭi̱varddha̭naḥ | sa na̭: siṣaktu̱ yastu̱raḥ || 29 ||"

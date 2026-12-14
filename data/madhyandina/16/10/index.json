@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 10
+    },
     "number": 10,
     "text": "विज्यं॒ धनु॑: कप॒र्दिनो॒ विश॑ल्यो॒ बाण॑वाँ२ उ॒त । अने॑शन्नस्य॒ या इष॑व आ॒भुर॑स्य निषङ्ग॒धिः ।। १०।।",
     "iast": "vijya̱ṃ dhanṷ: kapa̱rdino̱ viśa̭lyo̱ bāṇa̭vām̐2 u̱ta | anḙśannasya̱ yā iṣa̭va ā̱bhura̭sya niṣaṅga̱dhiḥ || 10||"

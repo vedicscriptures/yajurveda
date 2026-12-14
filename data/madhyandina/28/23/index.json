@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 28,
+        "mantra": 23
+    },
     "number": 23,
     "text": "अ॒ग्निम॒द्य होता॑रमवृणीता॒यं यज॑मान॒: पच॒न्पक्ती॒: पच॑न्पुरो॒डाशं॑ ब॒ध्नन्निन्द्रा॑य॒ छाग॑म् ।\nसू॒प॒स्था अ॒द्य दे॒वो वन॒स्पति॑रभव॒दिन्द्रा॑य॒ छागे॑न । अघ॒त्तं मे॑द॒स्तः प्रति॑ पच॒ताग्र॑भी॒दवी॑वृधत्पुरो॒डाशे॑न ।\nत्वाम॒द्य ऋ॑षे ।। २३ ।।",
     "iast": "a̱gnima̱dya hotā̭ramavṛṇītā̱yaṃ yaja̭māna̱: paca̱npaktī̱: paca̭npuro̱ḍāśa̭ṃ ba̱dhnannindrā̭ya̱ chāga̭m |\nsū̱pa̱sthā a̱dya de̱vo vana̱spati̭rabhava̱dindrā̭ya̱ chāgḙna | agha̱ttaṃ mḙda̱staḥ prati̭ paca̱tāgra̭bhī̱davī̭vṛdhatpuro̱ḍāśḙna |\ntvāma̱dya ṛ̭ṣe || 23 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 72
+    },
     "number": 72,
     "text": "सु॒प॒र्णो॒ऽसि ग॒रुत्मा॑न् पृ॒ष्ठे पृ॑थि॒व्याः सी॑द ।\nभा॒साऽन्तरि॑क्ष॒मापृ॑ण॒ ज्योति॑षा॒ दिव॒मुत्त॑भान॒ तेज॑सा॒ दिश॒ उद्दृ॑ᳪं᳭ह ।। ७२ ।।",
     "iast": "su̱pa̱rṇo̱'si ga̱rutmā̭n pṛ̱ṣṭhe pṛ̭thi̱vyāḥ sī̭da |\nbhā̱sā'ntari̭kṣa̱māpṛ̭ṇa̱ jyoti̭ṣā̱ diva̱mutta̭bhāna̱ teja̭sā̱ diśa̱ uddṛ̭ᳪṃ᳭ha || 72 ||"

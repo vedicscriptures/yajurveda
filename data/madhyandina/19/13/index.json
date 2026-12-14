@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 13
+    },
     "number": 13,
     "text": "दी॒क्षायै॑ रू॒पᳪं᳭ शष्पा॑णि प्राय॒णीय॑स्य॒ तोक्मा॑नि । क्र॒यस्य॑ रू॒पᳪं᳭ सोम॑स्य ला॒जाः सो॑मा॒ᳪं᳭शवो॒ मधु॑ ।। १३ ।।",
     "iast": "dī̱kṣāyai̭ rū̱paᳪṃ᳭ śaṣpā̭ṇi prāya̱ṇīya̭sya̱ tokmā̭ni | kra̱yasya̭ rū̱paᳪṃ᳭ soma̭sya lā̱jāḥ so̭mā̱ᳪṃ᳭śavo̱ madhṷ || 13 ||"

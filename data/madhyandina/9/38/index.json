@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 9,
+        "mantra": 38
+    },
     "number": 38,
     "text": "दे॒वस्य॑ त्वा सवि॒तुः प्र॑स॒वेऽश्विनो॑र्बा॒हुभ्यां॑ पू॒ष्णो हस्ता॑भ्याम् । उ॒पा॒ᳪं᳭शोर्वी॒र्ये॒ण जुहोमि ह॒तᳪं᳭ रक्ष॒: स्वाहा॒\nरक्ष॑सां त्वा व॒धायाव॑धिष्म॒ रक्षोऽव॑धिष्मा॒मुम॒सौ ह॒तः ।। ३८ ।।",
     "iast": "de̱vasya̭ tvā savi̱tuḥ pra̭sa̱ve'śvino̭rbā̱hubhyā̭ṃ pū̱ṣṇo hastā̭bhyām | u̱pā̱ᳪṃ᳭śorvī̱rye̱ṇa juhomi ha̱taᳪṃ᳭ rakṣa̱: svāhā̱\nrakṣa̭sāṃ tvā va̱dhāyāva̭dhiṣma̱ rakṣo'va̭dhiṣmā̱muma̱sau ha̱taḥ || 38 ||"

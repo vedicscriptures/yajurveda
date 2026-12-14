@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 82
+    },
     "number": 82,
     "text": "उच्छुष्मा॒ ओष॑धीनां॒ गावो॑ गो॒ष्ठादि॑वेरते ।\nधन॑ᳪं᳭ सनि॒ष्यन्ती॑नामा॒त्मानं॒ तव॑ पूरुष ।। ८२ ।।",
     "iast": "ucchuṣmā̱ oṣa̭dhīnā̱ṃ gāvo̭ go̱ṣṭhādi̭verate |\ndhana̭ᳪṃ᳭ sani̱ṣyantī̭nāmā̱tmāna̱ṃ tava̭ pūruṣa || 82 ||"

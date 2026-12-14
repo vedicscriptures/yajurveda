@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 5,
+        "mantra": 31
+    },
     "number": 31,
     "text": "वि॒भूर॑सि प्र॒वाह॑णो॒ वह्नि॑रसि हव्य॒वाह॑नः । श्वा॒त्रो॒ऽसि॒ प्रचे॑तास्तु॒थो॑ऽसि वि॒श्ववे॑दाः ।। ३१ ।।",
     "iast": "vi̱bhūra̭si pra̱vāha̭ṇo̱ vahni̭rasi havya̱vāha̭naḥ | śvā̱tro̱'si̱ pracḙtāstu̱tho̭'si vi̱śvavḙdāḥ || 31 ||"

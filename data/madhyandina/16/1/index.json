@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 16,
+        "mantra": 1
+    },
     "number": 1,
     "text": "नम॑स्ते रुद्र म॒न्यव॑ उ॒तो त॒ इष॑वे॒ नम॑: । बा॒हुभ्या॑मु॒त ते॒ नम॑: ।। १ ।।",
     "iast": "nama̭ste rudra ma̱nyava̭ u̱to ta̱ iṣa̭ve̱ nama̭: | bā̱hubhyā̭mu̱ta te̱ nama̭: || 1 ||"

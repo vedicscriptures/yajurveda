@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 24,
+        "mantra": 35
+    },
     "number": 35,
     "text": "पु॒रु॒ष॒मृ॒गश्च॒न्द्रम॑सो गो॒धा काल॑का दार्वाघा॒टस्ते वन॒स्पती॑नां कृक॒वाकु॑: सावि॒त्रो ह॒ᳪं᳭सो वात॑स्य ना॒क्रो मक॑रः कुली॒पय॒स्तेऽकू॑पारस्य ह्रि॒यै शल्य॑कः ।। ३५ ।।",
     "iast": "pu̱ru̱ṣa̱mṛ̱gaśca̱ndrama̭so go̱dhā kāla̭kā dārvāghā̱ṭaste vana̱spatī̭nāṃ kṛka̱vākṷ: sāvi̱tro ha̱ᳪṃ᳭so vāta̭sya nā̱kro maka̭raḥ kulī̱paya̱ste'kṷ̄pārasya hri̱yai śalya̭kaḥ || 35 ||"

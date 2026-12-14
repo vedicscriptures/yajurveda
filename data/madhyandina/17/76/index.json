@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 76
+    },
     "number": 76,
     "text": "प्रेद्धो॑ अग्ने दीदिहि पु॒रो नोऽज॑स्रया सू॒र्म्या॒ यविष्ठ ।\nत्वाᳪं᳭ शश्व॑न्त॒ उप॑ यन्ति॒ वाजा॑: ।। ७६ ।।",
     "iast": "preddho̭ agne dīdihi pu̱ro no'ja̭srayā sū̱rmyā̱ yaviṣṭha |\ntvāᳪṃ᳭ śaśva̭nta̱ upa̭ yanti̱ vājā̭: || 76 ||"

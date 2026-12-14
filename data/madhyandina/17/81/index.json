@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 17,
+        "mantra": 81
+    },
     "number": 81,
     "text": "ई॒दृङ् चा॑न्या॒दृङ् च॑ स॒दृङ् च॑ प्रति॑सदृङ् च॑ ।\nमि॒तश्च॒ सम्मि॑तश्च॒ सभ॑राः ।। ८१ ।।",
     "iast": "ī̱dṛṅ cā̭nyā̱dṛṅ ca̭ sa̱dṛṅ ca̭ prati̭sadṛṅ ca̭ |\nmi̱taśca̱ sammi̭taśca̱ sabha̭rāḥ || 81 ||"

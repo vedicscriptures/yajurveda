@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 3,
+        "mantra": 23
+    },
     "number": 23,
     "text": "राज॑न्तमध्व॒राणां॑ गो॒पामृ॒तस्य॒ दीदि॑विम् । वर्ध॑मान॒ᳪं᳭ स्वे दमे॑ ।। २३ ।।",
     "iast": "rāja̭ntamadhva̱rāṇā̭ṃ go̱pāmṛ̱tasya̱ dīdi̭vim | vardha̭māna̱ᳪṃ᳭ sve damḙ || 23 ||"

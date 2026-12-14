@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 60
+    },
     "number": 60,
     "text": "दे॒वान्दिव॑मगन्य॒ज्ञस्ततो॑ मा॒ द्रवि॑णमष्टु मनु॒ष्या॒न॒न्तरि॑क्षमगन्य॒ज्ञस्ततो॑ मा॒ द्रवि॑णमष्टु\nपि॒तॄन्पृ॑थि॒वीम॑गन्य॒ज्ञस्ततो॑ मा॒ द्रवि॑णमष्टु॒ यं कं च॑ लो॒कमग॑न्य॒ज्ञस्ततो॑ मे भ॒द्रम॑भूत् ।। ६०।।",
     "iast": "de̱vāndiva̭maganya̱jñastato̭ mā̱ dravi̭ṇamaṣṭu manu̱ṣyā̱na̱ntari̭kṣamaganya̱jñastato̭ mā̱ dravi̭ṇamaṣṭu\npi̱tṝnpṛ̭thi̱vīma̭ganya̱jñastato̭ mā̱ dravi̭ṇamaṣṭu̱ yaṃ kaṃ ca̭ lo̱kamaga̭nya̱jñastato̭ me bha̱drama̭bhūt || 60||"

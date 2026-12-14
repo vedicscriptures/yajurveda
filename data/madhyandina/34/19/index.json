@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 19
+    },
     "number": 19,
     "text": "न ते॑ दू॒रे प॑र॒मा चि॒द्रजा॒ᳪं᳭स्या तु प्र या॑हि हरिवो॒ हरि॑भ्याम् ।\nस्थि॒राय॒ वृष्णे॒ सव॑ना कृ॒तेमा यु॒क्ता ग्रावा॑णः समिधा॒ने अग्नौ ।। १९ ।।",
     "iast": "na tḙ dū̱re pa̭ra̱mā ci̱drajā̱ᳪṃ᳭syā tu pra yā̭hi harivo̱ hari̭bhyām |\nsthi̱rāya̱ vṛṣṇe̱ sava̭nā kṛ̱temā yu̱ktā grāvā̭ṇaḥ samidhā̱ne agnau || 19 ||"

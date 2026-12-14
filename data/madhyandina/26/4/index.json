@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 26,
+        "mantra": 4
+    },
     "number": 4,
     "text": "इन्द्र॒ गोम॑न्नि॒हा या॑हि॒ पिबा॒ सोम॑ᳪं᳭ शतक्रतो । वि॒द्यद्भि॒र्ग्राव॑भिः सु॒तम् ।\nउ॒प॒या॒मगृ॑हीतो॒ऽसीन्द्रा॑य त्वा॒ गोम॑त ए॒ष ते॒ योनि॒रिन्द्रा॑य त्वा॒ गोम॑ते ।। ४ ।।",
     "iast": "indra̱ goma̭nni̱hā yā̭hi̱ pibā̱ soma̭ᳪṃ᳭ śatakrato | vi̱dyadbhi̱rgrāva̭bhiḥ su̱tam |\nu̱pa̱yā̱magṛ̭hīto̱'sīndrā̭ya tvā̱ goma̭ta e̱ṣa te̱ yoni̱rindrā̭ya tvā̱ goma̭te || 4 ||"

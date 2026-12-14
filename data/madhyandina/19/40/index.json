@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 40
+    },
     "number": 40,
     "text": "प॒वित्रे॑ण पुनीहि मा शु॒क्रेण॑ देव॒ दीद्य॑त् । अग्ने॒ क्रत्वा॒ क्रतूँ॒२।।रनु॑ ।। ४० ।।",
     "iast": "pa̱vitrḙṇa punīhi mā śu̱kreṇa̭ deva̱ dīdya̭t | agne̱ kratvā̱ kratū̱m̐2||ranṷ || 40 ||"

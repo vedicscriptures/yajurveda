@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 20,
+        "mantra": 65
+    },
     "number": 65,
     "text": "ऋ॒तु॒थेन्द्रो॒ वन॒स्पति॑: शशमा॒नः प॑रि॒स्रुता॑ ।\nकी॒लाल॑म॒श्विभ्यां॒ मधु॑ दु॒हे धे॒नुः सर॑स्वती ।। ६५ ।।",
     "iast": "ṛ̱tu̱thendro̱ vana̱spati̭: śaśamā̱naḥ pa̭ri̱srutā̭ |\nkī̱lāla̭ma̱śvibhyā̱ṃ madhṷ du̱he dhe̱nuḥ sara̭svatī || 65 ||"

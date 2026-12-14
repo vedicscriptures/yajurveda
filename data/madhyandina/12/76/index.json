@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 76
+    },
     "number": 76,
     "text": "श॒तं वो॑ अम्ब॒ धामा॑नि स॒हस्र॑मु॒त वो॒ रुह॑: । अधा॑ शतक्रत्वो यू॒यमि॒मं मे॑ अग॒दं कृ॑त ।। ७६ ।।",
     "iast": "śa̱taṃ vo̭ amba̱ dhāmā̭ni sa̱hasra̭mu̱ta vo̱ ruha̭: | adhā̭ śatakratvo yū̱yami̱maṃ mḙ aga̱daṃ kṛ̭ta || 76 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 22,
+        "mantra": 10
+    },
     "number": 10,
     "text": "हिर॑ण्यपाणिमू॒तये॑ सवि॒तार॒मुप॑ ह्वये । स चेत्ता॑ दे॒वता॑ प॒दम् ।। १० ।।",
     "iast": "hira̭ṇyapāṇimū̱tayḙ savi̱tāra̱mupa̭ hvaye | sa cettā̭ de̱vatā̭ pa̱dam || 10 ||"

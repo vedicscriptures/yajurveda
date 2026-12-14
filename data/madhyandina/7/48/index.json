@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 48
+    },
     "number": 48,
     "text": "को॑ऽदा॒त्कस्मा॑ अदा॒त्कामो॑ऽदा॒त्कामा॑यादात्  कामो॑ दा॒ता काम॑: प्रतिग्रही॒ता कामै॒तत्ते॑ ।। ४८ ।।",
     "iast": "ko̭'dā̱tkasmā̭ adā̱tkāmo̭'dā̱tkāmā̭yādāt  kāmo̭ dā̱tā kāma̭: pratigrahī̱tā kāmai̱tattḙ || 48 ||"

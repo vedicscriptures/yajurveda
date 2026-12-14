@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 19,
+        "mantra": 14
+    },
     "number": 14,
     "text": "आ॒ति॒थ्य॒रू॒पं मास॑रं महावी॒रस्य॑ न॒ग्नहु॑: । रू॒पमु॑प॒सदा॑मे॒तत्ति॒स्रो रात्री॒: सुराऽऽसु॑ता ।। १४ ।।",
     "iast": "ā̱ti̱thya̱rū̱paṃ māsa̭raṃ mahāvī̱rasya̭ na̱gnahṷ: | rū̱pamṷpa̱sadā̭me̱tatti̱sro rātrī̱: surā''sṷtā || 14 ||"

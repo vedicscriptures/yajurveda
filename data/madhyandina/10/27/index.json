@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 10,
+        "mantra": 27
+    },
     "number": 27,
     "text": "निष॑साद धृ॒तव्र॑तो॒ वरु॑णः प॒स्त्यास्वा । साम्रा॑ज्याय सु॒क्रतु॑: ।। २७ ।।",
     "iast": "niṣa̭sāda dhṛ̱tavra̭to̱ varṷṇaḥ pa̱styāsvā | sāmrā̭jyāya su̱kratṷ: || 27 ||"

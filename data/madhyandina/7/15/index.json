@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 7,
+        "mantra": 15
+    },
     "number": 15,
     "text": "स प्र॑थ॒मो बृह॒स्पति॑श्चिकि॒त्वाँस्तस्मा॒ इन्द्रा॑य सु॒तमा जु॑होत॒ स्वाहा॑ ।\nतृ॒म्पन्तु॒ होत्रा॒ मध्वो॒ याः स्वि॑ष्टा॒ याः सुप्री॑ता॒: सुहु॑ता॒ यत्स्वाहाऽया॑ड॒ग्नीत् ।। १५ ।।",
     "iast": "sa pra̭tha̱mo bṛha̱spati̭ściki̱tvām̐stasmā̱ indrā̭ya su̱tamā jṷhota̱ svāhā̭ |\ntṛ̱mpantu̱ hotrā̱ madhvo̱ yāḥ svi̭ṣṭā̱ yāḥ suprī̭tā̱: suhṷtā̱ yatsvāhā'yā̭ḍa̱gnīt || 15 ||"

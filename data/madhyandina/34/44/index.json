@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 44
+    },
     "number": 44,
     "text": "तद्विप्रा॑सो विप॒न्यवो॑ जागृ॒वाᳪं᳭स॒: समि॑न्धते । विष्णो॒र्यत्प॑र॒मं प॒दम् ।। ४४ ।।",
     "iast": "tadviprā̭so vipa̱nyavo̭ jāgṛ̱vāᳪṃ᳭sa̱: sami̭ndhate | viṣṇo̱ryatpa̭ra̱maṃ pa̱dam || 44 ||"

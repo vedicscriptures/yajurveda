@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 82
+    },
     "number": 82,
     "text": "यस्या॒यं विश्व॒ आर्यो॒ दास॑: शेवधि॒पा अ॒रिः ।\nति॒रश्चि॑द॒र्ये रु॒शमे॒ पवी॑रवि॒ तुभ्येत्सो अ॑ज्यते र॒यिः ।। ८२ ।।",
     "iast": "yasyā̱yaṃ viśva̱ āryo̱ dāsa̭: śevadhi̱pā a̱riḥ |\nti̱raści̭da̱rye ru̱śame̱ pavī̭ravi̱ tubhyetso a̭jyate ra̱yiḥ || 82 ||"

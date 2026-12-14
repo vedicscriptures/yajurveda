@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 36,
+        "mantra": 19
+    },
     "number": 19,
     "text": "दृते॒ दृᳪं᳭ह॑ मा । ज्योक्ते॑ स॒न्दृशि॑ जीव्यासं॒ ज्योक्ते॑ स॒न्दृशि॑ जीव्यासम् ।। १९ ।।",
     "iast": "dṛte̱ dṛᳪṃ᳭ha̭ mā | jyoktḙ sa̱ndṛśi̭ jīvyāsa̱ṃ jyoktḙ sa̱ndṛśi̭ jīvyāsam || 19 ||"

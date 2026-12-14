@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 34,
+        "mantra": 58
+    },
     "number": 58,
     "text": "ब्रह्म॑णस्पते॒ त्वम॒स्य य॒न्ता सू॒क्तस्य॑ बोधि॒ तन॑यं च जिन्व ।\nविश्वं॒ तद्भ॒द्रं यदव॑न्ति दे॒वा बृ॒हद्व॑देम वि॒दथे॑ सु॒वीरा॑: ।।\nय इ॒मा विश्वा॑ वि॒श्वक॑र्मा॒ यो न॑: पि॒ता ऽन्न॑प॒तेऽन्न॑स्य नो देहि ।। ५८ ।।",
     "iast": "brahma̭ṇaspate̱ tvama̱sya ya̱ntā sū̱ktasya̭ bodhi̱ tana̭yaṃ ca jinva |\nviśva̱ṃ tadbha̱draṃ yadava̭nti de̱vā bṛ̱hadva̭dema vi̱dathḙ su̱vīrā̭: ||\nya i̱mā viśvā̭ vi̱śvaka̭rmā̱ yo na̭: pi̱tā 'nna̭pa̱te'nna̭sya no dehi || 58 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 12,
+        "mantra": 43
+    },
     "number": 43,
     "text": "स बो॑धि सू॒रिर्म॒घवा॒ वसु॑पते॒ वसु॑दावन् । यु॒यो॒ध्यस्मद् द्वेषा॑ᳪं᳭सि वि॒श्वक॑र्मणे॒ स्वाहा॑ ।। ४३ ।।",
     "iast": "sa bo̭dhi sū̱rirma̱ghavā̱ vasṷpate̱ vasṷdāvan | yu̱yo̱dhyasmad dveṣā̭ᳪṃ᳭si vi̱śvaka̭rmaṇe̱ svāhā̭ || 43 ||"

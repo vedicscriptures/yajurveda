@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 11,
+        "mantra": 44
+    },
     "number": 44,
     "text": "स्थि॒रो भ॑व वी॒ड्व॒ङ्ग आ॒शुर्भ॑व वा॒ज्य॒र्वन् । पृ॒थुर्भ॑व सु॒षद॒स्त्वम॒ग्नेः पु॑रीष॒वाह॑णः ।। ४४ ।।",
     "iast": "sthi̱ro bha̭va vī̱ḍva̱ṅga ā̱śurbha̭va vā̱jya̱rvan | pṛ̱thurbha̭va su̱ṣada̱stvama̱gneḥ pṷrīṣa̱vāha̭ṇaḥ || 44 ||"

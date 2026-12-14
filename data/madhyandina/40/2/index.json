@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 40,
+        "mantra": 2
+    },
     "number": 2,
     "text": "कु॒र्वन्ने॒वेह कर्मा॑णि जिजीवि॒षेच्छ॒तᳪं᳭ समा॑: ।\nए॒वं त्वयि॒ नान्यथे॒तो॒ऽस्ति॒ न कर्म॑ लिप्यते॒ नरे॑ ।। २ ।।",
     "iast": "ku̱rvanne̱veha karmā̭ṇi jijīvi̱ṣeccha̱taᳪṃ᳭ samā̭: |\ne̱vaṃ tvayi̱ nānyathe̱to̱'sti̱ na karma̭ lipyate̱ narḙ || 2 ||"

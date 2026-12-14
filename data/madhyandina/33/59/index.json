@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 33,
+        "mantra": 59
+    },
     "number": 59,
     "text": "वि॒दद्यदी॑ स॒रमा॑ रु॒ग्णमद्रे॒र्महि॒ पाथ॑: पू॒र्व्यᳪं᳭ स॒ध्र्य॒क्कः ।\nअग्रं॑ नयत्सु॒पद्यक्ष॑राणा॒मच्छा॒ रवं॑ प्रथ॒मा जा॑न॒ती गा॑त् ।। ५९ ।।",
     "iast": "vi̱dadyadī̭ sa̱ramā̭ ru̱gṇamadre̱rmahi̱ pātha̭: pū̱rvyaᳪṃ᳭ sa̱dhrya̱kkaḥ |\nagra̭ṃ nayatsu̱padyakṣa̭rāṇā̱macchā̱ rava̭ṃ pratha̱mā jā̭na̱tī gā̭t || 59 ||"

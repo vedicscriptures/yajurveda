@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 43
+    },
     "number": 43,
     "text": "इडे॒ रन्ते॒ हव्ये॒ काम्ये॒ चन्द्रे॒ ज्योतेऽदि॑ते॒ सर॑स्वति॒ महि॒ विश्रु॑ति ।\nए॒ता ते॑ अघ्न्ये॒ नामा॑नि दे॒वेभ्यो॑ मा सु॒कृतं॑ ब्रूतात् ।। ४३ ।।",
     "iast": "iḍe̱ rante̱ havye̱ kāmye̱ candre̱ jyote'di̭te̱ sara̭svati̱ mahi̱ viśrṷti |\ne̱tā tḙ aghnye̱ nāmā̭ni de̱vebhyo̭ mā su̱kṛta̭ṃ brūtāt || 43 ||"

@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 8,
+        "mantra": 54
+    },
     "number": 54,
     "text": "प॒र॒मे॒ष्ठ्य॒भिधी॑तः प्र॒जाप॑तिर्वा॒चि व्याहृ॑तायामन्धो॒ अच्छे॑तः । स॑वि॒ता स॒न्यां वि॒श्वक॑र्मा दी॒क्षायां॑ पू॒षा सो॑म॒क्रय॑ण्याम् ।। ५४ ।।",
     "iast": "pa̱ra̱me̱ṣṭhya̱bhidhī̭taḥ pra̱jāpa̭tirvā̱ci vyāhṛ̭tāyāmandho̱ acchḙtaḥ | sa̭vi̱tā sa̱nyāṃ vi̱śvaka̭rmā dī̱kṣāyā̭ṃ pū̱ṣā so̭ma̱kraya̭ṇyām || 54 ||"

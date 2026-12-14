@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 2,
+        "mantra": 34
+    },
     "number": 34,
     "text": "ऊर्जं॒ वह॑न्तीर॒मृतं॑ घृ॒तं पय॑: की॒लालं॑ परि॒स्रुत॑म् । स्व॒धा स्थ॑ त॒र्पय॑त मे पि॒तॄन् ।। ३४।।",
     "iast": "ūrja̱ṃ vaha̭ntīra̱mṛta̭ṃ ghṛ̱taṃ paya̭: kī̱lāla̭ṃ pari̱sruta̭m | sva̱dhā stha̭ ta̱rpaya̭ta me pi̱tṝn || 34||"

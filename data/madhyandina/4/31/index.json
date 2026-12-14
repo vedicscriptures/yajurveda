@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 4,
+        "mantra": 31
+    },
     "number": 31,
     "text": "वने॑षु॒ व्यन्तरि॑क्षं ततान॒ वाज॒मर्व॑त्सु॒ पय॑ उ॒स्रिया॑सु । हृ॒त्सु क्रतुं॒ वरु॑णो वि॒क्ष्व॒ग्निं दि॒वि सूर्य॑मदधा॒त् सोम॒मद्रौ॑ ।। ३१ ।।",
     "iast": "vanḙṣu̱ vyantari̭kṣaṃ tatāna̱ vāja̱marva̭tsu̱ paya̭ u̱sriyā̭su | hṛ̱tsu kratu̱ṃ varṷṇo vi̱kṣva̱gniṃ di̱vi sūrya̭madadhā̱t soma̱madraṷ || 31 ||"

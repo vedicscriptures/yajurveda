@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "yajurveda",
+        "recension": "madhyandina",
+        "adhyaya": 18,
+        "mantra": 76
+    },
     "number": 76,
     "text": "धा॒म॒च्छद॒ग्निरिन्द्रो॑ ब्र॒ह्मा दे॒वो बृह॒स्पति॑: । सचे॑तसो॒ विश्वे॑दे॒वा य॒ज्ञं प्राव॑न्तु नः शु॒भे ।। ७६ ।।",
     "iast": "dhā̱ma̱cchada̱gnirindro̭ bra̱hmā de̱vo bṛha̱spati̭: | sacḙtaso̱ viśvḙde̱vā ya̱jñaṃ prāva̭ntu naḥ śu̱bhe || 76 ||"
